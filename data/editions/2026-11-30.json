@@ -1,0 +1,2472 @@
+{
+ "date": "2026-11-30",
+ "written_at": "2026-12-01T02:45:55.189Z",
+ "the_day": "Anthropic reported a theoretical attack on post-quantum encryption and delayed its next model, OpenAI proposed shared limits on superintelligence, Google added an AI-training opt-out for Search history, and Cursor became Grok Build.",
+ "companies": [
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "items": [
+    {
+     "headline": "Anthropic says Claude found theoretical attack on post-quantum encryption math",
+     "points": [
+      "Anthropic says unreleased Claude models found a theoretical quantum attack on the math behind the ML-KEM and ML-DSA encryption standards.",
+      "Anthropic says there is no immediate threat, and The Hacker News says the attack is far from practical.",
+      "Elon Musk had spread rumors that an AI lab broke RSA-2048. Wccftech says the paper's leaked title suggests that is not what happened."
+     ],
+     "reported_at": "2026-12-01T02:29:00.000Z",
+     "x_keywords": "post-quantum",
+     "for_you": "",
+     "kind": "Research",
+     "status": "reported",
+     "continuing": false,
+     "outlets": [
+      "Reuters",
+      "Bloomberg.com",
+      "WSJ",
+      "CBS News",
+      "NBC News",
+      "NPR",
+      "Scientific American",
+      "The Hacker News",
+      "WIRED",
+      "Business Insider",
+      "The Guardian",
+      "R&D World",
+      "CoinDesk",
+      "The Morning Call",
+      "WILX",
+      "Bozeman Daily Chronicle",
+      "Oskaloosa Herald",
+      "Ynetnews",
+      "Yahoo Finance",
+      "Politico",
+      "New York Post",
+      "Benzinga",
+      "Insurance Business",
+      "Wccftech"
+     ],
+     "sources": [
+      {
+       "source": "Reuters",
+       "title": "EXCLUSIVE: Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+       "link": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+       "published": "2026-11-30T15:01:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Bloomberg.com",
+       "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+       "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+       "published": "2026-12-01T00:58:00.000Z",
+       "official": false
+      },
+      {
+       "source": "WSJ",
+       "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+       "link": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+       "published": "2026-12-01T00:14:00.000Z",
+       "official": false
+      },
+      {
+       "source": "CBS News",
+       "title": "Anthropic says unreleased Claude models found theoretical way to crack internet encryption",
+       "link": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+       "published": "2026-12-01T01:56:10.000Z",
+       "official": false
+      },
+      {
+       "source": "NBC News",
+       "title": "Anthropic discovers theoretical attack on encryption designed to resist quantum computers",
+       "link": "https://www.nbcnews.com/tech/security/anthropic-discovers-theoretical-attack-post-quantum-encryption-sources-rcna612068",
+       "published": "2026-11-30T21:51:00.000Z",
+       "official": false
+      },
+      {
+       "source": "NPR",
+       "title": "Anthropic has found a theoretical way to crack advanced encryption",
+       "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+       "published": "2026-11-30T20:10:35.000Z",
+       "official": false
+      },
+      {
+       "source": "Scientific American",
+       "title": "Anthropic AI challenges the math behind quantum-safe encryption",
+       "link": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+       "published": "2026-11-30T22:50:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Hacker News",
+       "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+       "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+       "published": "2026-12-01T02:29:00.000Z",
+       "official": false
+      },
+      {
+       "source": "WIRED",
+       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+       "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+       "published": "2026-11-30T18:02:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Business Insider",
+       "title": "AI didn't break encryption, but Anthropic says it found a potential weak spot",
+       "link": "https://www.businessinsider.com/ai-encryption-post-quantum-cryptography-internet-secrets-safe-rsa-anthropic-2026-11",
+       "published": "2026-12-01T01:16:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Guardian",
+       "title": "Anthropic says it has cracked form of advanced data protection encryption",
+       "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+       "published": "2026-11-30T18:30:00.000Z",
+       "official": false
+      },
+      {
+       "source": "WSJ",
+       "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+       "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4",
+       "published": "2026-11-30T22:57:00.000Z",
+       "official": false
+      },
+      {
+       "source": "R&D World",
+       "title": "Anthropic's Claude finds attack on post-quantum cryptography",
+       "link": "https://www.rdworldonline.com/anthropic-claude-quantum-attack-lattice-encryption/",
+       "published": "2026-12-01T00:27:46.000Z",
+       "official": false
+      },
+      {
+       "source": "CoinDesk",
+       "title": "Anthropic confirms major cryptography advance, dismisses fears of immediate security threat",
+       "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+       "published": "2026-11-30T23:29:27.000Z",
+       "official": false
+      },
+      {
+       "source": "CoinDesk",
+       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+       "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+       "published": "2026-11-30T21:07:04.000Z",
+       "official": false
+      },
+      {
+       "source": "The Morning Call",
+       "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+       "link": "https://www.mcall.com/2026/11/30/anthropic-encryption/",
+       "published": "2026-12-01T01:01:48.000Z",
+       "official": false
+      },
+      {
+       "source": "WILX",
+       "title": "Anthropic says it found theoretical way to crack encryption that protects the internet",
+       "link": "https://www.wilx.com/2026/12/01/anthropic-says-it-found-theoretical-way-crack-encryption-that-protects-internet/",
+       "published": "2026-12-01T00:46:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Bozeman Daily Chronicle",
+       "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+       "link": "https://www.bozemandailychronicle.com/wire/business/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet/article_00a11012-7e58-51ba-afa1-14d9f31004a2.html",
+       "published": "2026-12-01T00:23:35.000Z",
+       "official": false
+      },
+      {
+       "source": "Oskaloosa Herald",
+       "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+       "link": "https://www.oskaloosa.com/news/national_news/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet/article_20584816-daaf-502f-bc78-e2e0424a7491.html",
+       "published": "2026-12-01T00:23:35.000Z",
+       "official": false
+      },
+      {
+       "source": "Ynetnews",
+       "title": "Anthropic’s AI casts doubt on encryption designed to withstand quantum computers",
+       "link": "https://www.ynetnews.com/tech-and-digital/article/sy6mnss1mx",
+       "published": "2026-12-01T02:11:05.000Z",
+       "official": false
+      },
+      {
+       "source": "Yahoo Finance",
+       "title": "Anthropic Finds Cryptography Weaknesses With No Immediate Threat",
+       "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-finds-cryptography-weaknesses-no-002436891.html",
+       "published": "2026-12-01T00:24:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Politico",
+       "title": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
+       "link": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734",
+       "published": "2026-12-01T01:32:00.000Z",
+       "official": false
+      },
+      {
+       "source": "New York Post",
+       "title": "Anthropic finally reveals bombshell AI cybersecurity news - here’s what it means",
+       "link": "https://nypost.com/2026/11/30/us-news/anthropic-finally-reveals-bombshell-ai-cybersecurity-news-heres-what-it-means/",
+       "published": "2026-12-01T01:05:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Benzinga",
+       "title": "Did Anthropic Just Find A Way to Break the Internet’s Encryption? Cryptographers Reveal What AI’s Latest",
+       "link": "https://www.benzinga.com/markets/tech/26/11/63732487/anthropic-cryptography-quantum-encryption",
+       "published": "2026-12-01T02:20:19.000Z",
+       "official": false
+      },
+      {
+       "source": "Insurance Business",
+       "title": "Anthropic reportedly breaks heavy duty encryption standard, raising new questions for cyber insurers",
+       "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/anthropic-reportedly-breaks-heavy-duty-encryption-standard-raising-new-questions-for-cyber-insurers-599357.aspx",
+       "published": "2026-11-30T23:36:41.000Z",
+       "official": false
+      },
+      {
+       "source": "Wccftech",
+       "title": "Elon Musk Said He ‘Heard’ Anthropic Cracked 2048-Bit RSA Encryption, But The Upcoming Paper’s Leaked Title Suggests Otherwise",
+       "link": "https://wccftech.com/elon-musk-said-he-heard-anthropic-cracked-2048-bit-rsa-encryption-but-the-upcoming-papers-leaked-title-suggests-otherwise/",
+       "published": "2026-11-30T16:32:59.000Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic delays next model at least six weeks, urges AI speed limit",
+     "points": [
+      "Amodei says Anthropic is delaying its next model by at least six weeks over safety and security concerns.",
+      "AP and Ars Technica describe a delay to training, while CNN describes a pause in releasing advanced models.",
+      "Reuters and MacRumors report that Amodei laid out a plan for a legal 'speed limit' on AI improving itself and wants rivals to follow."
+     ],
+     "reported_at": "2026-12-01T01:51:35.000Z",
+     "x_keywords": "speed limit",
+     "for_you": "Claude users and developers should not expect Anthropic's next model for at least six weeks.",
+     "kind": "Safety",
+     "status": "reported",
+     "continuing": false,
+     "outlets": [
+      "AP News",
+      "Reuters",
+      "TechCrunch",
+      "Ars Technica",
+      "Forbes",
+      "CNN",
+      "Semafor",
+      "Axios",
+      "Bloomberg.com",
+      "MacRumors",
+      "CBS News",
+      "Fortune",
+      "KGW",
+      "wandtv.com",
+      "Delco Times",
+      "Al Jazeera",
+      "CASRAI",
+      "SFist"
+     ],
+     "sources": [
+      {
+       "source": "AP News",
+       "title": "Anthropic delays the training of its latest AI model over safety concerns",
+       "link": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+       "published": "2026-11-30T22:00:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Reuters",
+       "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+       "link": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+       "published": "2026-11-30T17:25:04.000Z",
+       "official": false
+      },
+      {
+       "source": "TechCrunch",
+       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+       "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+       "published": "2026-11-30T15:59:45.000Z",
+       "official": false
+      },
+      {
+       "source": "Ars Technica",
+       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+       "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+       "published": "2026-11-30T17:22:08.000Z",
+       "official": false
+      },
+      {
+       "source": "Forbes",
+       "title": "Anthropic Delaying Next Model By At Least 6 Weeks, Amodei Says",
+       "link": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-delaying-next-model-by-at-least-6-weeks-amodei-says/",
+       "published": "2026-11-30T14:43:08.000Z",
+       "official": false
+      },
+      {
+       "source": "CNN",
+       "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+       "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+       "published": "2026-11-30T16:47:07.000Z",
+       "official": false
+      },
+      {
+       "source": "Semafor",
+       "title": "Anthropic CEO Dario Amodei calls for AI ‘speed limit’",
+       "link": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+       "published": "2026-11-30T22:25:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Axios",
+       "title": "Anthropic CEO delays model training, urges AI guardrails",
+       "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+       "published": "2026-11-30T22:13:23.000Z",
+       "official": false
+      },
+      {
+       "source": "Bloomberg.com",
+       "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+       "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+       "published": "2026-11-30T19:32:22.000Z",
+       "official": false
+      },
+      {
+       "source": "MacRumors",
+       "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+       "link": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+       "published": "2026-11-30T23:53:04.000Z",
+       "official": false
+      },
+      {
+       "source": "CBS News",
+       "title": "Anthropic delays next AI model for safety reasons",
+       "link": "https://www.cbsnews.com/video/anthropic-delays-next-ai-model-for-safety-reasons/",
+       "published": "2026-11-30T22:14:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Fortune",
+       "title": "Anthropic hits pause on the release of its next AI model, but its shares jump on the news",
+       "link": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/",
+       "published": "2026-11-30T15:33:00.000Z",
+       "official": false
+      },
+      {
+       "source": "KGW",
+       "title": "Anthropic delays next AI models over safety and security concerns",
+       "link": "https://www.kgw.com/video/money/business/anthropic-delays-next-ai-models-over-safety-and-security-concerns/283-82e92d55-2182-41b8-beac-af174ae3fcb6",
+       "published": "2026-12-01T00:36:00.000Z",
+       "official": false
+      },
+      {
+       "source": "wandtv.com",
+       "title": "Anthropic pumps brakes on advanced AI model release",
+       "link": "https://www.wandtv.com/video/2026/11/30/anthropic-pumps-brakes-advanced-ai-model-release/",
+       "published": "2026-11-30T23:07:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Delco Times",
+       "title": "Anthropic delays the training of its latest AI model over safety concerns",
+       "link": "https://www.delcotimes.com/2026/11/30/anthropic-ai-model/",
+       "published": "2026-11-30T22:46:18.000Z",
+       "official": false
+      },
+      {
+       "source": "Al Jazeera",
+       "title": "Anthropic delays AI model release to focus on safer technology",
+       "link": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+       "published": "2026-11-30T18:26:08.000Z",
+       "official": false
+      },
+      {
+       "source": "CASRAI",
+       "title": "Anthropic Delays Next AI Model 6 Weeks for Safety",
+       "link": "https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026",
+       "published": "2026-12-01T01:28:27.000Z",
+       "official": false
+      },
+      {
+       "source": "SFist",
+       "title": "Day Around the Bay: Anthropic Delaying the Training of New Model Out of Safety Concern",
+       "link": "https://sfist.com/2026/11/30/anthropic-delaying-the-training-of-new-model-out-of-safety-concern/",
+       "published": "2026-12-01T01:51:35.000Z",
+       "official": false
+      },
+      {
+       "source": "Bloomberg.com",
+       "title": "Watch Anthropic Delays New Model, Urges Rules to Slow AI Development",
+       "link": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+       "published": "2026-11-30T22:02:28.000Z",
+       "official": false
+      }
+     ]
+    }
+   ],
+   "quiet_line": "Nothing new from Anthropic today.",
+   "coverage_only": false
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "items": [
+    {
+     "headline": "Google adds setting to keep Search history out of AI training",
+     "points": [
+      "A new control lets users opt out of AI model training while keeping their Search, Maps and Shopping history.",
+      "Google says the setting is rolling out now. Android Central reports it will reach users soon."
+     ],
+     "reported_at": "2026-11-30T20:06:13.000Z",
+     "x_keywords": "model training",
+     "for_you": "If you keep Search history on, you can soon stop Google from using it for AI training without deleting it.",
+     "kind": "Policy",
+     "status": "official",
+     "continuing": false,
+     "outlets": [
+      "Android Central"
+     ],
+     "sources": [
+      {
+       "source": "Google",
+       "title": "We're rolling out a new model training control for Search Services History.",
+       "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+       "published": "2026-11-30T15:00:00.000Z",
+       "official": true
+      },
+      {
+       "source": "Android Central",
+       "title": "You can soon block Google's AI from training on your Search history",
+       "link": "https://www.androidcentral.com/apps-software/ai/you-can-soon-block-googles-ai-from-training-on-your-search-history",
+       "published": "2026-11-30T20:06:13.000Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "headline": "Google says viral account lockouts were a mistake, not Gemini-related",
+     "points": [
+      "The Economic Times and NewsBytes report Google said the accounts were disabled by mistake and that Gemini and Antigravity were not the cause.",
+      "Sundar Pichai said Antigravity did not cause the lockout. Pasquale Pillitteri reports Google then expanded SMS verification.",
+      "Gadget Bridge still warns that using Gemini subscriptions in third-party coding tools can lead to bans."
+     ],
+     "reported_at": "2026-11-30T15:31:26.000Z",
+     "x_keywords": "account",
+     "for_you": "Google says Gemini and Antigravity did not cause the recent lockouts, but outlets still report bans for using Gemini subscriptions in third-party tools.",
+     "kind": "Policy",
+     "status": "reported",
+     "continuing": true,
+     "outlets": [
+      "The Economic Times",
+      "NewsBytes",
+      "MLQ.ai",
+      "Pasquale Pillitteri",
+      "Gadget Bridge"
+     ],
+     "sources": [
+      {
+       "source": "The Economic Times",
+       "title": "Account disabling was mistake, not linked to Gemini and Antigravity: Google",
+       "link": "https://m.economictimes.com/tech/technology/account-disabling-was-mistake-not-linked-to-gemini-and-antigravity-google/articleshow/136283348.cms",
+       "published": "2026-11-30T05:41:30.000Z",
+       "official": false
+      },
+      {
+       "source": "NewsBytes",
+       "title": "Google addresses account suspension concerns, denies AI tools caused bans",
+       "link": "https://www.newsbytesapp.com/news/science/google-responds-to-account-suspension-debate-clarifies-ai-products-role/story",
+       "published": "2026-11-30T04:42:10.000Z",
+       "official": false
+      },
+      {
+       "source": "MLQ.ai",
+       "title": "Pichai says Antigravity didn't cause viral Google account lockout",
+       "link": "https://mlq.ai/news/google-says-viral-account-suspension-wasnt-about-gemini-expands-sms-fixes/",
+       "published": "2026-11-30T08:32:04.000Z",
+       "official": false
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "title": "Google Expands SMS Verification After Viral Ban, Antigravity Cleared",
+       "link": "https://pasqualepillitteri.it/en/news/37900/google-expands-sms-verification-after-viral-ban",
+       "published": "2026-11-30T15:31:26.000Z",
+       "official": false
+      },
+      {
+       "source": "Gadget Bridge",
+       "title": "Using Google Gemini Subscriptions With Third-Party Coding Tools Can Trigger Account Bans: What Developers Need to Know",
+       "link": "https://www.gadgetbridge.com/using-google-gemini-subscriptions-with-third-party-coding-tools-can-trigger-account-bans-what-developers-need-to-know/",
+       "published": "2026-11-30T11:01:10.000Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "headline": "Gemini Argon API input price reportedly rising to $4",
+     "points": [
+      "Unconfirmed: Wisevoter reports that the input price for the Gemini Argon API will rise to $4. None of today's sources includes a Google announcement.",
+      "Yesterday we set aside a single-source report that the price would double on December 1. Today a second outlet reports the increase."
+     ],
+     "reported_at": "2026-11-30T07:29:37.000Z",
+     "x_keywords": "Gemini API pricing",
+     "for_you": "Developers using Gemini Argon through the API should check Google's pricing page before budgeting on current rates.",
+     "kind": "Business",
+     "status": "unconfirmed",
+     "continuing": true,
+     "outlets": [
+      "Wisevoter"
+     ],
+     "sources": [
+      {
+       "source": "Wisevoter",
+       "title": "Gemini Argon API Prices to Rise to $4 Input",
+       "link": "https://wisevoter.com/world/2026/11/30/gemini-argon-api-price-increase-december",
+       "published": "2026-11-30T07:29:37.000Z",
+       "official": false
+      }
+     ]
+    }
+   ],
+   "quiet_line": "Nothing new from Google today.",
+   "coverage_only": false
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "items": [
+    {
+     "headline": "Condé Nast signs AI deal with Meta",
+     "points": [
+      "Press Gazette lists the Condé Nast deal with Meta in its weekly roundup of AI licensing deals and lawsuits.",
+      "NeoTeo reports the agreement is multi-year."
+     ],
+     "reported_at": "2026-12-01T01:15:25.000Z",
+     "x_keywords": "Condé Nast",
+     "for_you": "",
+     "kind": "Business",
+     "status": "reported",
+     "continuing": false,
+     "outlets": [
+      "Press Gazette",
+      "NeoTeo"
+     ],
+     "sources": [
+      {
+       "source": "Press Gazette",
+       "title": "Who's suing AI and who's signing latest: Conde Nast signs Meta deal and US newspapers sue Brave Software",
+       "link": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+       "published": "2026-11-30T16:09:59.000Z",
+       "official": false
+      },
+      {
+       "source": "NeoTeo",
+       "title": "Condé Nast-Meta AI deal is reported as multi-year",
+       "link": "https://www.neoteo.com/en/digiday-reports-conde-nast-signed-a-multi-year-ai-deal-with-meta",
+       "published": "2026-12-01T01:15:25.000Z",
+       "official": false
+      }
+     ]
+    }
+   ],
+   "quiet_line": "Nothing new from Meta today.",
+   "coverage_only": false
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "items": [
+    {
+     "headline": "OpenAI proposes shared safety standards and limits on superintelligence",
+     "points": [
+      "OpenAI published a proposal for shared AI safety standards meant to keep people in control as AI grows more capable.",
+      "Reports say it calls for 'evolving limits' tied to proven safeguards, and says OpenAI would stop rather than lose human control.",
+      "TechCrunch says it echoes Anthropic's call to pace AI but gives few details on where the limits would fall."
+     ],
+     "reported_at": "2026-12-01T02:17:56.000Z",
+     "x_keywords": "remain in control",
+     "for_you": "",
+     "kind": "Policy",
+     "status": "official",
+     "continuing": false,
+     "outlets": [
+      "CNBC",
+      "TechCrunch",
+      "Forbes",
+      "Interesting Engineering",
+      "Superpower Daily",
+      "Seeking Alpha",
+      "Anadolu Ajansı",
+      "Washington Examiner",
+      "Mashable",
+      "AFR",
+      "Yahoo",
+      "PYMNTS.com",
+      "Ticker News",
+      "Mezha.net",
+      "Benzinga",
+      "Kingy AI",
+      "Breakingthenews.net",
+      "The Next Web",
+      "BigGo Finance",
+      "Unite.AI",
+      "Startup Fortune",
+      "Marketing-Interactive",
+      "富途牛牛",
+      "36Kr",
+      "Investing.com"
+     ],
+     "sources": [
+      {
+       "source": "OpenAI",
+       "title": "People must remain in control of the future",
+       "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+       "published": "2026-11-30T00:00:00.000Z",
+       "official": true
+      },
+      {
+       "source": "CNBC",
+       "title": "OpenAI: AI should ensure that people remain in control of the future",
+       "link": "https://www.cnbc.com/video/2026/11/30/openai-ai-should-ensure-that-people-remain-in-control-of-the-future.html",
+       "published": "2026-11-30T19:23:31.000Z",
+       "official": false
+      },
+      {
+       "source": "TechCrunch",
+       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+       "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+       "published": "2026-11-30T21:17:40.000Z",
+       "official": false
+      },
+      {
+       "source": "Forbes",
+       "title": "Sam Altman Echoes Dario Amodei’s Call For Shared AI Safety Standards",
+       "link": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/altman-echoes-amodeis-calls-for-shared-safety-standards-on-chatgpt-anniversary/",
+       "published": "2026-11-30T20:19:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Interesting Engineering",
+       "title": "OpenAI says it would stop pursuing superintelligence if humans lose control",
+       "link": "https://interestingengineering.com/ai-robotics/openai-superintelligence-human-control-guardrails",
+       "published": "2026-11-30T19:38:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Superpower Daily",
+       "title": "OpenAI proposes limits on superintelligence tied to demonstrated safeguards",
+       "link": "https://superpowerdaily.com/posts/openai-proposes-limits-on-superintelligence-tied-to-demonstrated-safeguards",
+       "published": "2026-11-30T19:38:42.000Z",
+       "official": false
+      },
+      {
+       "source": "Seeking Alpha",
+       "title": "OpenAI co-founders call for 'evolving limits' on controlling AI",
+       "link": "https://seekingalpha.com/news/4677496-openai-co-founders-call-for-evolving-limits-on-controlling-ai",
+       "published": "2026-11-30T19:40:11.000Z",
+       "official": false
+      },
+      {
+       "source": "Anadolu Ajansı",
+       "title": "OpenAI proposes limits on superintelligence to preserve human control",
+       "link": "https://www.aa.com.tr/en/science-technology/openai-proposes-limits-on-superintelligence-to-preserve-human-control/4143342",
+       "published": "2026-11-30T20:59:31.000Z",
+       "official": false
+      },
+      {
+       "source": "Washington Examiner",
+       "title": "OpenAI leaders urge mutual guardrails so humans ‘remain in control of the future’",
+       "link": "https://www.washingtonexaminer.com/policy/technology/4818109/openai-leaders-guardrails-humanity-control-future/",
+       "published": "2026-11-30T22:52:44.000Z",
+       "official": false
+      },
+      {
+       "source": "Mashable",
+       "title": "On ChatGPT's 4th birthday, OpenAI joins Anthropic in calling for AI limits",
+       "link": "https://mashable.com/tech/openai-joins-antrhopic-in-calling-for-ai-limits",
+       "published": "2026-12-01T02:17:56.000Z",
+       "official": false
+      },
+      {
+       "source": "AFR",
+       "title": "Anthropic, OpenAI bosses urge speed limits on improving AI",
+       "link": "https://www.afr.com/world/north-america/anthropic-openai-ceos-urge-speed-limits-on-improving-ai-20261201-p61im8",
+       "published": "2026-11-30T20:14:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Yahoo",
+       "title": "Anthropic, OpenAI CEOs outline plans to rein in AI development",
+       "link": "https://www.yahoo.com/news/videos/anthropic-openai-ceos-outline-plans-214743492.html",
+       "published": "2026-11-30T21:47:43.000Z",
+       "official": false
+      },
+      {
+       "source": "PYMNTS.com",
+       "title": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
+       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-warns-ai-giants-must-curb-superintelligence-power-now/",
+       "published": "2026-11-30T22:21:56.000Z",
+       "official": false
+      },
+      {
+       "source": "Ticker News",
+       "title": "OpenAI proposes limits on superintelligent AI to keep control",
+       "link": "https://tickernews.co/openai-calls-for-strict-limits-on-superintelligent-ai/",
+       "published": "2026-11-30T22:34:41.000Z",
+       "official": false
+      },
+      {
+       "source": "Mezha.net",
+       "title": "OpenAI leaders propose evolving limits on superintelligence, with few details",
+       "link": "https://mezha.net/eng/news/mezha-d8378069e669a72063b3cd8d_openai_leaders_propose/",
+       "published": "2026-11-30T21:30:51.000Z",
+       "official": false
+      },
+      {
+       "source": "Benzinga",
+       "title": "Sam Altman Says OpenAI Won’t Sacrifice Human Control in Race to Build Superintelligent AI",
+       "link": "https://www.benzinga.com/markets/private-markets/26/11/63726751/sam-altman-says-openai-wont-sacrifice-human-control-in-race-to-build-superintelligent-ai",
+       "published": "2026-11-30T20:42:46.000Z",
+       "official": false
+      },
+      {
+       "source": "Kingy AI",
+       "title": "Sam Altman and Dario Amodei propose limits on superintelligence",
+       "link": "https://kingy.ai/blog/anthropic-claude-pretraining-delay/",
+       "published": "2026-11-30T22:47:29.000Z",
+       "official": false
+      },
+      {
+       "source": "Breakingthenews.net",
+       "title": "OpenAI calls for limits on superintelligence",
+       "link": "https://breakingthenews.net/Article/OpenAI-calls-for-limits-on-superintelligence/67667485",
+       "published": "2026-11-30T18:56:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Next Web",
+       "title": "OpenAI wants limits on how much smarter than people AI can get",
+       "link": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+       "published": "2026-11-30T19:19:13.000Z",
+       "official": false
+      },
+      {
+       "source": "BigGo Finance",
+       "title": "OpenAI Proposes Cap on Superintelligence Capabilities, Says It Would Rather Not Build Than Give Up Human Control",
+       "link": "https://finance.biggo.com/news/87824d60-73ba-47d5-8290-980edccc3e24",
+       "published": "2026-11-30T20:05:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Unite.AI",
+       "title": "OpenAI Proposes Shared Limits on Superintelligence Development",
+       "link": "https://www.unite.ai/openai-proposes-shared-limits-on-superintelligence-development/",
+       "published": "2026-11-30T19:18:01.000Z",
+       "official": false
+      },
+      {
+       "source": "Startup Fortune",
+       "title": "OpenAI Wants Superintelligence Limits but Hasn't Said Where They Fall",
+       "link": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/",
+       "published": "2026-12-01T01:55:44.000Z",
+       "official": false
+      },
+      {
+       "source": "Marketing-Interactive",
+       "title": "Anthropic and OpenAI call for limits on AI development as safety concerns mount",
+       "link": "https://www.marketing-interactive.com/anthropic-and-openai-call-for-limits-on-ai-development-as-safety-concerns-mount",
+       "published": "2026-12-01T01:41:54.000Z",
+       "official": false
+      },
+      {
+       "source": "富途牛牛",
+       "title": "Leaders of Anthropic and OpenAI Rarely Agree: AI Development Requires Stronger Regulatory Reins",
+       "link": "https://news.futunn.com/en/post/1006023779/leaders-of-anthropic-and-openai-rarely-agree-ai-development-requires",
+       "published": "2026-12-01T00:13:42.000Z",
+       "official": false
+      },
+      {
+       "source": "36Kr",
+       "title": "ChatGPT 4th Anniversary: Sam Altman Calls for Superintelligence Limits - Why Humanity Must Secure Control of Its AI-Powered Future",
+       "link": "https://eu.36kr.com/en/p/4092834672869897",
+       "published": "2026-12-01T00:42:47.000Z",
+       "official": false
+      },
+      {
+       "source": "36Kr",
+       "title": "Claude Announces New Model Training Postponement, ChatGPT Advises Halting Unnecessary Cutthroat AI Industry Rat Race",
+       "link": "https://eu.36kr.com/en/p/4092831969886723",
+       "published": "2026-12-01T00:42:47.000Z",
+       "official": false
+      },
+      {
+       "source": "Investing.com",
+       "title": "OpenAI calls for shared AI safety standards as Anthropic tightens safeguards",
+       "link": "https://www.investing.com/news/stock-market-news/openai-calls-for-shared-ai-safety-standards-as-anthropic-tightens-safeguards-5056617",
+       "published": "2026-11-30T19:34:35.000Z",
+       "official": false
+      }
+     ]
+    },
+    {
+     "headline": "Apple expands trade-secret claims against OpenAI to at least 481",
+     "points": [
+      "Bloomberg and Unite.AI report Apple wants to amend its lawsuit, raising the number of trade secrets it claims from 104 to at least 481.",
+      "Apple calls the 481 the 'tip' of the iceberg and alleges a former hardware VP cloned his work Mac before leaving."
+     ],
+     "reported_at": "2026-12-01T02:25:34.000Z",
+     "x_keywords": "trade secrets",
+     "for_you": "",
+     "kind": "Legal",
+     "status": "reported",
+     "continuing": true,
+     "outlets": [
+      "Bloomberg.com",
+      "9to5Mac",
+      "AppleInsider",
+      "Unite.AI",
+      "Superpower Daily",
+      "The Business Times",
+      "bloomingbit",
+      "RuntimeWire",
+      "The Defiant",
+      "شبكة تواصل الإخبارية",
+      "Mezha.net"
+     ],
+     "sources": [
+      {
+       "source": "Bloomberg.com",
+       "title": "Apple Alleges 481 Secrets Stolen by OpenAI Are ‘Tip’ of Iceberg",
+       "link": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+       "published": "2026-12-01T00:51:00.000Z",
+       "official": false
+      },
+      {
+       "source": "9to5Mac",
+       "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+       "link": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+       "published": "2026-11-30T23:20:00.000Z",
+       "official": false
+      },
+      {
+       "source": "AppleInsider",
+       "title": "Blatant theft of Apple's trade secrets by OpenAI detailed in latest suit filing",
+       "link": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing",
+       "published": "2026-11-30T22:59:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Unite.AI",
+       "title": "Apple Seeks to Amend OpenAI Lawsuit with 481 Asserted Trade Secrets",
+       "link": "https://www.unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets/",
+       "published": "2026-12-01T01:35:05.000Z",
+       "official": false
+      },
+      {
+       "source": "Superpower Daily",
+       "title": "Apple seeks to raise trade-secret claims against OpenAI from 104 to at least 481",
+       "link": "https://superpowerdaily.com/posts/apple-seeks-to-raise-trade-secret-claims-against-openai-from-104-to-at-least-481",
+       "published": "2026-12-01T02:10:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Business Times",
+       "title": "Apple alleges 481 secrets stolen by OpenAI are ‘tip’ of iceberg",
+       "link": "https://www.businesstimes.com.sg/international/global/apple-alleges-481-secrets-stolen-openai-are-tip-iceberg",
+       "published": "2026-12-01T01:21:00.000Z",
+       "official": false
+      },
+      {
+       "source": "bloomingbit",
+       "title": "Apple Says OpenAI Took at Least 481 Trade Secrets as AI Device Rivalry Escalates Legal Fight",
+       "link": "https://en.bloomingbit.io/feed/news/125569",
+       "published": "2026-12-01T01:10:30.000Z",
+       "official": false
+      },
+      {
+       "source": "RuntimeWire",
+       "title": "Apple alleges OpenAI stole at least 481 trade secrets in hiring drive",
+       "link": "https://runtimewire.com/article/apple-481-trade-secrets-openai-lawsuit",
+       "published": "2026-12-01T00:42:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Defiant",
+       "title": "Apple Seeks to Expand Its OpenAI Trade Secrets Lawsuit",
+       "link": "https://thedefiant.io/frontier/ai/apple-seeks-to-expand-its-openai-trade-secrets-lawsuit",
+       "published": "2026-12-01T00:29:58.000Z",
+       "official": false
+      },
+      {
+       "source": "شبكة تواصل الإخبارية",
+       "title": "‘Tip of the iceberg’: Apple claims OpenAI stole 481 trade secrets in talent raid",
+       "link": "https://twaslnews1.twaslnews.com/8579122/",
+       "published": "2026-12-01T02:25:34.000Z",
+       "official": false
+      },
+      {
+       "source": "Mezha.net",
+       "title": "Apple escalates OpenAI lawsuit, alleges former executive copied his work Mac",
+       "link": "https://mezha.net/eng/news/mezha-f909a29083cab9e04a1ad40f_apple_escalates_openai/",
+       "published": "2026-11-30T23:25:03.000Z",
+       "official": false
+      }
+     ]
+    }
+   ],
+   "quiet_line": "Nothing new from OpenAI today.",
+   "coverage_only": false
+  },
+  {
+   "id": "xai",
+   "name": "xAI",
+   "items": [
+    {
+     "headline": "Cursor is renamed Grok Build with a rewritten Agents Window",
+     "points": [
+      "SpaceX's AI unit has renamed its Cursor coding tool Grok Build and folded it into its Grok coding products.",
+      "MLQ.ai reports the company says the rewritten Agents Window is 3 to 10 times faster.",
+      "Digg reports that Grok Build will not be limited to Grok models."
+     ],
+     "reported_at": "2026-12-01T01:53:04.000Z",
+     "x_keywords": "Grok Build",
+     "for_you": "Cursor users will see the app become Grok Build, with a reworked Agents Window.",
+     "kind": "Launch",
+     "status": "reported",
+     "continuing": false,
+     "outlets": [
+      "The Information",
+      "Engadget",
+      "Business Insider",
+      "9to5Mac",
+      "The Decoder",
+      "MLQ.ai",
+      "TestingCatalog AI News",
+      "Digg",
+      "Startup Fortune",
+      "The Mac Observer",
+      "TeslaNorth.com",
+      "iClarified",
+      "Unite.AI",
+      "BigGo Finance",
+      "디지털투데이",
+      "FlipItMoney",
+      "BASENOR - Tesla Accessories",
+      "ProPakistani",
+      "FourWeekMBA"
+     ],
+     "sources": [
+      {
+       "source": "The Information",
+       "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
+       "link": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+       "published": "2026-11-30T22:12:00.000Z",
+       "official": false
+      },
+      {
+       "source": "Engadget",
+       "title": "Cursor Has Been Officially Grok-Ified",
+       "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+       "published": "2026-11-30T22:01:43.000Z",
+       "official": false
+      },
+      {
+       "source": "Business Insider",
+       "title": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding",
+       "link": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+       "published": "2026-11-30T23:08:00.000Z",
+       "official": false
+      },
+      {
+       "source": "9to5Mac",
+       "title": "SpaceX gives Cursor a new name and faster interface",
+       "link": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+       "published": "2026-11-30T18:56:00.000Z",
+       "official": false
+      },
+      {
+       "source": "The Decoder",
+       "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+       "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+       "published": "2026-11-30T20:00:35.000Z",
+       "official": false
+      },
+      {
+       "source": "MLQ.ai",
+       "title": "SpaceX rebrands Cursor as Grok Build and says the rewrite is 3-10x faster",
+       "link": "https://mlq.ai/news/spacex-rebrands-cursor-as-grok-build-and-says-the-rewrite-is-3-10x-faster/",
+       "published": "2026-11-30T19:57:10.000Z",
+       "official": false
+      },
+      {
+       "source": "TestingCatalog AI News",
+       "title": "Cursor becomes Grok Build with a rewritten Agents Window",
+       "link": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+       "published": "2026-11-30T21:21:33.000Z",
+       "official": false
+      },
+      {
+       "source": "Digg",
+       "title": "Cursor becomes Grok Build, but it’s not going Grok-only",
+       "link": "https://digg.com/ai/s65sufey",
+       "published": "2026-11-30T20:13:53.000Z",
+       "official": false
+      },
+      {
+       "source": "Startup Fortune",
+       "title": "Cursor Is Now Grok Build as SpaceX Folds Its Coding App Into Grok",
+       "link": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/",
+       "published": "2026-11-30T21:53:34.000Z",
+       "official": false
+      },
+      {
+       "source": "The Mac Observer",
+       "title": "SpaceX Renames Cursor to Grok Build With a Faster Interface and New Tools",
+       "link": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/",
+       "published": "2026-11-30T19:58:34.000Z",
+       "official": false
+      },
+      {
+       "source": "TeslaNorth.com",
+       "title": "Cursor Is Now Grok Build. Here’s What Changes for Developers",
+       "link": "https://teslanorth.com/2026/11/30/cursor-grok-build-rebrand-desktop-terminal/",
+       "published": "2026-11-30T19:32:06.000Z",
+       "official": false
+      },
+      {
+       "source": "iClarified",
+       "title": "SpaceX Renames Cursor to Grok Build and Revamps Its AI Coding Tools",
+       "link": "https://www.iclarified.com/103947/spacex-renames-cursor-to-grok-build-and-revamps-its-ai-coding-tools",
+       "published": "2026-11-30T19:29:51.000Z",
+       "official": false
+      },
+      {
+       "source": "Unite.AI",
+       "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window",
+       "link": "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
+       "published": "2026-11-30T20:14:03.000Z",
+       "official": false
+      },
+      {
+       "source": "BigGo Finance",
+       "title": "SpaceX Retires Cursor Brand, Launches Grok Build With 3x Faster Agent Interface",
+       "link": "https://finance.biggo.com/news/256a3d18-2d35-4bc2-806e-3a1a25280b76",
+       "published": "2026-11-30T23:35:00.000Z",
+       "official": false
+      },
+      {
+       "source": "디지털투데이",
+       "title": "SpaceX renames Cursor to Grok Build after acquisition, boosting speed threefold",
+       "link": "https://www.digitaltoday.co.kr/en/view/132798/spacex-renames-cursor-to-grok-build-after-acquisition-boosting-speed-threefold",
+       "published": "2026-11-30T23:30:55.000Z",
+       "official": false
+      },
+      {
+       "source": "FlipItMoney",
+       "title": "SpaceX renames Cursor to Grok Build to advance its proprietary AI coding tools",
+       "link": "https://flipit.money/flips/spacex-renames-cursor-to-grok-build-to-advance-its-proprietary-ai-coding-tools",
+       "published": "2026-12-01T01:53:04.000Z",
+       "official": false
+      },
+      {
+       "source": "BASENOR - Tesla Accessories",
+       "title": "SpaceX Unifies AI Coding Under Grok Build With Desktop and TUI Tools",
+       "link": "https://www.basenor.com/blogs/news/spacex-unifies-ai-coding-under-grok-build-with-desktop-and-tui-tools",
+       "published": "2026-12-01T00:05:56.000Z",
+       "official": false
+      },
+      {
+       "source": "ProPakistani",
+       "title": "Cursor Is Now Grok Build as SpaceX Unifies Its AI Coding Tools",
+       "link": "https://propakistani.pk/2026/12/01/cursor-is-now-grok-build-as-spacex-unifies-its-ai-coding-tools/",
+       "published": "2026-11-30T18:42:48.000Z",
+       "official": false
+      },
+      {
+       "source": "FourWeekMBA",
+       "title": "Cursor Is Now Grok Build, 3 Months After SpaceX’s $60B Deal",
+       "link": "https://fourweekmba.com/ai-cursor-is-now-grok-build-3-months-after-spacexs-60b-deal/",
+       "published": "2026-11-30T18:43:08.000Z",
+       "official": false
+      }
+     ]
+    }
+   ],
+   "quiet_line": "Nothing new from xAI today.",
+   "coverage_only": false
+  }
+ ],
+ "left_out": [
+  {
+   "reason": "Opinion and analysis",
+   "explanation": "These were explainers on the encryption finding, reviews of Meta's Muse shopping agent and AI glasses, ChatGPT fourth-birthday retrospectives, coding-tool walkthroughs, Google's own Black Friday and engineering essays, and investor columns.",
+   "items": [
+    {
+     "source": "Google",
+     "title": "What this year’s Black Friday trends say about how people shop",
+     "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+    },
+    {
+     "source": "Google",
+     "title": "How agents are reshaping software engineering",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+     "source": "HackerNoon",
+     "title": "I Run 5 Claude Code Agents at Once - Nothing Ships Until I Say So",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUUwUEc3NXVmSmx1Wk9RVGdtay1zVGY3RGI4R1MtQzFMaERfdF9Zc3NWVzJsOTdZYVROVWs1M2FWNGlTeVVLUDJKeDQxYm1PTDVkNkZkdm83RTBoNVRwVWRaWjhzQS1Pc1dvcjdvck5LSHZKU1ZleTN1eTRMRHFmRmhOaUtfM2RiT1hTR3hHMA?oc=5"
+    },
+    {
+     "source": "XDA",
+     "title": "I used Claude Code to create animated videos instead of learning After Effects, and the results impressed me",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFk3d19GNGFUMUpEX1ppTklLX0JfU0lPVERXOVlnbXNSVXRVOTJzelBncmoxRXFLc3BvdExoTWpIZUhYXzI1dUt1dF85OGlKUGJnRlF3bEtMaXdwSC15Zk1HZDFuX3plWXVkOWtBdFhpX19VX2pJWE56TjE2SWd1alhlSTE2a0Y2eExjVDBQcFdyUXFFbzV0Zks0WDJ4RFRaVEpZODFubEZIVmp5?oc=5"
+    },
+    {
+     "source": "Inc.com",
+     "title": "Anthropic’s CEO Wants to Write the Law Slowing Down Its Competition",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWtZRVVtQXJRbkVUckJ5T0w5SDJvYURJRkYzdGdxdjVyQ3RpNHdiX2wzWG5Pb1Y5MVVXUnBNblE1TG1UeGNpVzdoZjlFMm5sTmc2Q094UG5CWU8wMWpuSkZ3TnhZNlRFbWozTDIyTXlJcXkyTUZHbmFGa3BvTk9FVkRJdFViNjhEcFNMb0FCMmxsM3czdmtTd2lFeGRyR1FjcUNKSjVYdDA5Zw?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Anthropic and OpenAI both want limits on AI - here's what that means for investors",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTVQRjNfN3k5bFJTY05heVFOb3ZvVk93RTNOc2taQmlWQzZKOTRrT3U2VTZyVFMzUENzLUJtdVI5UjloLUpBaEQ2TlZSTS1qZHB3WVRVcUJncnVMLXgxZUdvZmlFaEczM3VKTnBsZDBXVVFoTWd4VDRzQ0FPNEtnY2xyeG9VNE9zbnlVOEl2RUI1Q0NhblNabTNSbk5vZGRhQ0hZU1VYUzBrZkMzMzVJRnJjR2NTZkF5d0ozTlVWM0xaTFpZaTFmUGpab3RqclJqY1E4?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s2aWhGOUozUmdYSjk1ZDB1TXhzZFF4Y25PZGtnZEtJR0FMOXA2UmhCa2owT0JBTHc4VFZCUXhOYzdPRUNLZ3lzbFJnSEVNay1fdTN2UGQxak9xTndjdi03QVlhNUZHZ0I4WHpya012NWtRakNSTzRqREw4Nk5TQUNQZUlBa2VJa0JjN1M1TjZUOUhNcHRVbElQV1lDVHlKVl83QzdYZkpHakRzU0s5aDgzYVFSbHg5UTVWQW5LWVdaTDdRZ1pZNnBSZmdLREdJUTZFeXlR?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5"
+    },
+    {
+     "source": "Android Headlines",
+     "title": "Anthropic and OpenAI Call for an AI Slowdown Just as Google’s Gemini Makes a Major Comeback",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmh3YW85S2ZobHpkNDRrX0pTNjJmazE4WENxRkhOS0VRNHJJMG51d3Z4SVVBSHN0a1RNYjFLTFpGVU5xdksweURhdVNmWFZQSi1yTzN1dW9na3RtUnQ2OUJCUzR4eGx6UlY3VUlwZ2YxN3hKVzNIbkhHN29sNmx6VGI5RmI3aXJzZS05QzhfVmlHNk9RTVVHTno3dVJqQ1VMZEZvYg?oc=5"
+    },
+    {
+     "source": "디지털투데이",
+     "title": "Google's Gemini narrows gap as OpenRouter spending shifts",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWFEbXNBeFBEOEx1MlBQcmx4MUxOMUh6b0RKbHBYNmpjaERxcThFdGREX0ZUdFJVX19hU0dPOGU3OG8tU3RqcWxLZHlmS3RHQWZYd1hENWFyb3ZVcDNyWk9mX2VyTGlJQk9kVFZCRWk1NzA5MEVVYnRmLUtLcmVPTk0tZlF1Ujh6RFJqRUhta2hVT2Z4U080?oc=5"
+    },
+    {
+     "source": "Google Cloud",
+     "title": "What’s new in AI infrastructure and orchestration in November",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5"
+    },
+    {
+     "source": "BGR",
+     "title": "Here's Why The Fitbit Air's AI Coach Is The Feature Users Dislike The Most",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qb3pDallCMF9WYVNUQlg2anJEZlMxZHdQRWQyTjNELXJqNnBvd3duZkJzcHYtUTdvV3pRaDZkOUx0RXRGTFpSX2FxZWc3ZXVCTTJ0OWxIQW4yOUVfRGRqLVpsb3RqX0twUlh6SjVLeVhLUQ?oc=5"
+    },
+    {
+     "source": "Analytics Insight",
+     "title": "How to Use Google Gemini for Business Operations and Workflow Automation",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTUtZXJSdVFLSG9JWUtvZ3NtVXJNUjRsWTZ4MlhCWXpZUWZmT2k2N3FUMUprd3d4VE56LVZEV1ViYUY2MDZ5LW1mdDJuRmplYkhwQ25ocEZRZEE4Qk5KS1VYRTRQWnpteEROS05nS1NNRmNrU1VqY0RlYWxWOE5ZTFBZRWVMcUh6SzdvZlFPQmJjU1FJc05seWIwQ2x2MGVXMDhlcG1IRjN1Z0NRU093Qkd30gG_AUFVX3lxTFAweTZ0TVJjN3ViMGs3aHhjNmxiNG5ua3ltcmtqeXpsSFhoZTk2WVRsZ3BNaWk2SlBJRjduNFYySG0yNGFyUVI4M2hFYkw0OGNFdlh3N1RkekhDUENKdWtQYzk0Y3lrUkpLR2J4NmhTRTJNd0paVURuc3ZkNGRPYzBacG5PcUM2Q3VNZlUtV1U3cnpOSWE4b3A3Y0h0SjBvSTczdUhOMTR2OGl1Q1ZQRTM2UTdORmVyNF9vWWdhQWFF?oc=5"
+    },
+    {
+     "source": "hi-Tech.ua",
+     "title": "Siri, Gemini, and Muse Are Reading Your Private Chats: How to Lock Them Down",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakpLNFEwNmEteXJ4R3Mtd0lpRTBVU2FNT2o5Y0JsVG5Ya1BtdzU3UHdGa2FvTVpXODcyTXJHVEFDVmxiUThBMW9qM1dYQ3QwQ3pDVjRMWVVvZFQzSUJfbDlFX2pvQkphWTJha04tOWliRC1uOFlna2FBR1pSS2xTVWtuSnVDWnJVZTlIUTg0VnE1alJtQm1lWDhJdnE?oc=5"
+    },
+    {
+     "source": "TIKR.com",
+     "title": "Sundar Pichai: Gemini Neon Set a “Day-1 Usage Record” on Paid APIs. That’s Great News for Alphabet’s Cloud",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0pQOFh6cXdLSEZNaGhGbWJiOG00aFVaemxzYkl6LWUzWnM3dEdBQlI0clhrQ1NFYWp2MFZKajZ5b3g1UVFwV1FJWVhnQ0N3clRVNUxEY0p5VFFnSEdaVDJ6enRrOW1HSjlDOWU3QUR4VDhiOTh6SzF3TG1sZlY2MmZ4YzBpVEl6bmVONWZPWkJiaGVobXVXM3pRVnBSSkxEU3ktRFUwVUtSWFFNZDFMYzJiUlVLZEl6M1pCcU9PTEF6dTF0WjhIQXJvd185NUJQUVl2UFdR?oc=5"
+    },
+    {
+     "source": "Howl.Link",
+     "title": "How Connecticut schools are managing students' access to AI as Google announces changes",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BWDBpYmNIc1p4bk84d1hISE9GOTM2SlJza1IyRi10R2hqZTA3M0RGOExJQ3NBTGZNUkln?oc=5"
+    },
+    {
+     "source": "Geeky Gadgets",
+     "title": "New Google Gemini 4 Neon Beats Claude Fable 5.2 in Coding Tests",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lbU1UcTMyek54VUhjYUFocEJETl9xbWNhVk5HbWRrdERvUS05dW81eGFNaVRkTHpsU2pxYnR1NUhDcmlBMURTX3VDZS1ZWXVudnlqaUhucVJGU0ZFa1h1THBKMHp5aUk?oc=5"
+    },
+    {
+     "source": "Chicago Tribune",
+     "title": "Tim King: A solution for AI’s PR problem",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlRlYU52cGJmdkUzWGcwN1BkX0JzcDA2RVhocFV3S21PaEgybDh4QUNMTzd2UEpWVUlEMmxseVRRaVdYRmljVzdMa3VzcWZOUVlmdXdSWGFYZFN0NFdnNmI3Sk92UTBUUDdvMmxiQXRNN0QtdTZnZFR3cUdpYTdKNzJTaW16MkMyVHdfdA?oc=5"
+    },
+    {
+     "source": "Ratopati",
+     "title": "Cybersecurity Experts Raise Concerns Over Gmail's AI Training Practices",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUHltZU9kcmdaSEdERnUteGxXYVNaR0hYaHZJTmxnNUp3UnlhNTIyVXI3ZG1HV280NWt5OW5UaEYzYVgxYjBmM1IySGwtVXlUVm5ZXzFqeThRempHbGpCSEZsV0NETGZ4UVZWVEx6Zlk4bU1ia1dxbG9UYi0wSVBpZHVLanZ3cHc?oc=5"
+    },
+    {
+     "source": "www.techtimes.co.uk",
+     "title": "Google Users Fear Losing 20 Years of Emails and Photos Over Suspected AI Violations",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmV0ckNvTjZQcDRQTFJEVG8xdXBrUk9CWVd5cGtxSHpUbU1Yd0tla2U1TmR1R0l3VHJzMGNLSUc1djVralFPMGtNVUxGMk96dGZZNjlFZHJvMlY2UGxjaVRCX1d1bEVveDZYdXJDNUdQYkU3Z0QtSFZyOURPN2FMU2tjbDlocS1OY1Zj?oc=5"
+    },
+    {
+     "source": "Search Engine Journal",
+     "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3JJTFVJclR1YVZyeFdEUmhNNm9waTNrZEtMa2NMUHk2eTFlUDZrbkZPNF9RTnlHLWdaZXBid0xNOUxFTUxzSXZwbDFqcXNJM0VQU2NsWkYyS003aVVzUF9PZ3VFbzFkSXl2QW1Nb0MyZFAyWDBiMDVOTlFobUZiNFVyMThLX1lXNkpHUHBuVUdweElVOXFlV01uSEszTlBEREVoR3Z6ZDM?oc=5"
+    },
+    {
+     "source": "Notebookcheck",
+     "title": "Siri, Gemini, Muse: Keep AI agents out of your chats",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdkVJdmlaQnRDUFg1a0VBdXY5Z0VwaG9FYktvR1NNd2pTWlota0FxSHRvbHBydktIVkNkQXotR28yRjlwOTVBV25GWmVpaFlVVkJsNHhxQ24yN0ZhOHJ2cmEzaExJYUFKMVdtbUFCSno3SWpXdlhNOHg0QUlzbl8wdGpFT3VTLTBua19rT0dqVjJKQ19hZFZnS21n?oc=5"
+    },
+    {
+     "source": "Geeky Gadgets",
+     "title": "Google Gemini 4 Neon Tests Show How DeepMind Scores the AI Yes-Man",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sMENtbDBuVFRQOE1zOGdwaUpOV1MxeGJUQmJ0Q01pQ18xUDd1ak04RGpiUV90ZWZjQ01QT01rVm1KeFpQWVozU2Vpa19ha0hKSDUyV09KRkR1QzNwbHdCZlVB?oc=5"
+    },
+    {
+     "source": "NeoTeo",
+     "title": "Meta AI leader Alexandr Wang warns of AI self-improvement",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9sdHQ1MWo2ZFBSbml6X1NQbFNpZHBjNVVLR0NsTEotemJjUUNXOHd5djhhWHdIbzF5SnBKcG1UUWp4ZElCdFZsN3M0SHFvNnE0eWsteU5KLXp6VEpabXdSUzhtZG9aN1B6dWVxQ3A1TXhEMkg2Rjg2cTdUZWtHQlRBXzdsQ1RUOFo4?oc=5"
+    },
+    {
+     "source": "CNET",
+     "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test - and Amazon blocked it entirely",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXYwSGxpVmJZU3R3MldHeWVYX3hCX3EzalpjR1ZpZDZGU3dwT0MzeWpUa041Zlp5SG1EYk1zbE50cDdER3hTZDdfQXVpbHY1OVRpRl9HVS1nNjdvNFFCSldCQW12Xy1lUnBmQjloVzdHcjNPYUV0SlhySkM3bzA2SV9BSU55TVNCSnhtalVFaWs?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "title": "I wore Meta AI glasses for a month. Here's what happened.",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeFpzeTlpTHFBcVc2OV9ONVhwUk83TTZZMkNMbWNRZU5JcHlGdnZEWjNVUkJudG45ZWNpMjNYMEV6Q3puUUpNaUttQ3hKX29NWWw0dmdCRk5YVEh3Yk9KY0lQV1NWNlRXMFZhSWRVSS1qV0swLTB5MUV4NzVZdnNxd2pfOUpZR2s?oc=5"
+    },
+    {
+     "source": "Techgenyz",
+     "title": "Meta Muse AI Agent Raises Major Signal Privacy Concerns",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tbDE0bDVpcFlIRXF5OW5kaGF6RWluTlVERVVLRk1qd3B2VldpUF8wVFFfV3VjVjAzVjJaSkhSYXpnd0VfRWx6Qm9kNU1aa0F4NzE0R05MN2UtQThWMUpEZU9VNUZSeW8?oc=5"
+    },
+    {
+     "source": "vr.org",
+     "title": "Best Smart Glasses 2026: AI and Camera Glasses Ranked",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hRnp4aU5aNjhvQVI1OXpLX1VaUTY3ME9oYlRzbEdBTS1GRm1sLUNUT3RJN2Z4OVNUNjBuSFZYcElQczBaMkF4Mg?oc=5"
+    },
+    {
+     "source": "Parametric Architecture",
+     "title": "5 Critical Risks in Meta AI Content Moderation Push",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fOTg2bUwxaTZkV3R0cnJnUmluNUE0UW16eFBCenV2UGx1bjhKWF9hLTlLZkZCek5lamRHMjBtREhiejc3LUZCN3htblFaMTdfQUYycngtZWpsV2NnLUpqcllhbkpubEplc2FEdFBfUDM0S3R1c0R1ZDhQdjYyemc?oc=5"
+    },
+    {
+     "source": "NeoTeo",
+     "title": "Meta AI chip depreciation: what 5.5 years changes",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUU2bU5PLVJ2X051TDA2RmQxSnBqb0JuMmI4NFI3Y09TWjE1X1NZRUxXLTEyVnRIUlVYTGFXYnUtNnJOVE9lSVUyaDEwTUNwYXpMcWNpN3YzdWJzbXhOVHprZVNXa3VIQzJ1WS1ZNFVBbXlla1hrbG5QT0VFN2g5TjE3SmNJYUU?oc=5"
+    },
+    {
+     "source": "www.techtimes.co.uk",
+     "title": "Mum Gives Meta's AI Agent Access to Her Gmail Account, Then Discovers It's Building Files on Her Children",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU19TUkRmZ29xbnFyMzU0ZEUxdGJma1RLTWo2LTloZHd3NmlRQUZCRXQ3T1BOSm5JSzFGeUhhVU9Lb01CQXJCVG1jOHBWXzQ1bElFWGdCQnR4R19sOUc5THhJRExhSDNiZkFxemx4VHotbHc0T05pNDUxbmlTOTZHZlZn?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Meta's Muse Tests AI Holiday Shopping",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSTZXcEZIcUhyM2oyTk5QbENEamlWZ2hyNE5POHB0c1NRZmdfWmFDZmxjbXB0QllJdEhFakpndEhNalhJTHg4UEFSSEktbWdQNnZJQXRsX1YwbU9KZDROR0htRTAyU1NzbGlfa0VQTWdXZkRfaXQ0LXZROHY2OXhPLU5QNjloWEdxNmc?oc=5"
+    },
+    {
+     "source": "Forbes",
+     "title": "How Meta’s AI Boss Alexandr Wang Became One Of The World’s Youngest Self-Made Billionaires",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHlvV2t4ak81MzhVa29xMWhSOUt3X0h0MXdQM3U4WjdDSGFBMTgya05VZEFlMjJfcFdhRmYtUm0wRkdXX2Y4UExWdEJ4dVNhWnh3WXVXeFlQeGF1eFRsUUd1aGE4MVgxUlVIM2lQWGk5WS1KTEdMZzJEQzJoNll6UWdRcFRCMTNqWnlVZ25yWmNUVE9sWXRReUNIM1luSkhxUzhXTGxUZG10NVpHYVYxZjQxUQ?oc=5"
+    },
+    {
+     "source": "Yahoo Tech",
+     "title": "Can an AI shopping assistant make Santa's job easier?",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVN3cWU0MVhVVE45U2plUHVyMFFudXFRdFNrNWE3Tm5CaXdzTkIyajdBdURsSWNzSjhtcDFmOU1ycEFmanVJRUtUWkNTRzROaDl1aXpDNmtPd1lOODRRVUlNMlcwV090RmZGellrSHZ4MnJlZUtrMUdtd1pjYm1zUVZ0WEJOX3hlM0tNcEwwTjJ2THdH?oc=5"
+    },
+    {
+     "source": "Inc.com",
+     "title": "OpenAI’s Chief Scientist Just Issued a Warning That Biopharma Leaders Need to Pay Attention to Now",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSXJZRDROUGtvUlBmTndJTXVEVHhtb1Z2VkRkTVVuVGZ3SER3eG9HWWNqbnA2ZHVWWEV4NlBOMXlIQlJnMUVqYlRYSGFhal90c3hzZ1lydWlZRkFyZjUyNFBzVEpVR2JJRGNMU2I2c2hlQXREZ0tVMjY5eWJJVVk1X2luc3ZnMDZ1SUhNT19jY01oU202d1VOa2F6MWtzUVcxWTFDenEyV3JZQXd3U2ZEVy1maHNXdS1mSkg3NU9fVGh1b3R1dDFZRTNzODRJOG4xM2w5dnN3?oc=5"
+    },
+    {
+     "source": "9to5Mac",
+     "title": "OpenAI’s dots are everything Siri AI should (and could) be",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1NFLXBaWkRfc1dHNVdBZVZrSmFtMnhpQXdZQUJKRDdfX1RPUVJua1ExWmhpam5wTmkzU0dBcHlZSlo2ZzFKYkExd2J2M0k1YU5GU04tMW1sVkpyMDV1NUxrbUpCR2dYd3h4c2pCcDl0dXhTdHF5ZVQ3TjVIQ0RSM3kxQThJYVJOMHcyZVBWTm0?oc=5"
+    },
+    {
+     "source": "Daily Journal",
+     "title": "OpenAI counterclaims against Apple could test state's noncompete ban",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDZnU3YtckxRRXFFSFNINEtxamhidzYzOVNVNW1xWU9EWWtLdFlieHVESzZmUUJ5WjNna0lYWTZfMXRRLUFSR3V2UUhsVXNsSC1YcXc3NEFoSGdERE1nQll3Z3M5T1NVdTNFdzI1VVRzOXVaNlpYTEVLTlZzQlROSE1rWVRtd1FHYjVSdE16VUE2dy03WS04b1dERzBvTlJBX0hmMzkwd3dfQlBMMm5DX3JR?oc=5"
+    },
+    {
+     "source": "The Business Journals",
+     "title": "How two New Mexico franchise owners use ChatGPT to streamline work",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2xzWmRadUxTWHZRZlA4amh3LWJuQmxpcVExb2pVcW1zcTZHUzRFaDVYS0RMc0JjWnh0bkZ0LTM1b2lLZTdaNXlweDZyVFFkZmEwQWJVZzJRX1ZQTDM3QWdEQ2ZQSzBNY0N1QU9qNTdDemg2LUhjSXR2WDlDQ0E3T1hyV1Z3UHRhdHZDRHp6Q2szYXZpRHozOGdCYw?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVUzSVVvZWFGT0JBTlptc1hwNnBjLTJHQXJFZG5PNDZjNmZWcC1jMU5TTWtONFJlbHV0MkpDME5KQWpadkVVZC1QazZ6N0FnT3pDZUN4VzFJRVZYeWtFbEFZRjVtVWM0V2pPazNKV3NncGdfWUZ5eEFqWlA5ckdxWXBYLVRaaU5JVEJtdk9jTGRmamlPNG9Dc2ltck1RdVV5YWxkcEFkUQ?oc=5"
+    },
+    {
+     "source": "WSMV",
+     "title": "This Day in History: OpenAI released ChatGPT in 2022",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1FqUnBsV0kwbFh5emtMSXEwM0FJMFVpbzJSa0piMGdIY0Nid3YxVTdfZWUza2YtVHhPY1dKX2R6QlR4YlNvcjNHNG1nRVNaajJ2a3RkaUZCLXJoZTRyYkQydkZ6dUNXdEtjWlpjOWI2bUhxWnp1Ty1UZ2hVcW5iTTM5MVVSZnJvV0RWMA?oc=5"
+    },
+    {
+     "source": "Law.com",
+     "title": "The Future of Law? Suits Against OpenAI Will Test Product Liability",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWlCTlhSbzlfUzYwc2VtdWJ6VWZyV21FYUU5NVduOHZCNGR2RjdZV3VIY3VQdDQtZURGd1JoQUQwOGFFMkNGek95ZHBZNmVxSElndlVpN0V6YXdYNGxSOG1tRjRld2g4UlIySFpCQmtwTXhKdHQ3OVVvSTgxVmw3NWtDREtvelYxNGh6bHRHWEF3dWVtR0hrNWhwN3V2Wk5IQ1prYzJRY3JfbVdQSnhxbk9uVkNjN19uSnc?oc=5"
+    },
+    {
+     "source": "Plagiarism Today",
+     "title": "Looking Back on Four Years of ChatGPT",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYm10bzZ3OVhxckxLQWphWmdsV3NkV3VveThxUlM3S2EtN0xVLV90Ui1FOE1jSlF2b1NTeEkyTXVaWlFHUlExN25jWjd4empUNXZYUUZJOFQxaC1NbWlmUmVDbWJiUUtQWm5DaGRFb09hS3lkRTJ6RDlUNXZrWjc2UmJ2ZzViSl8z0gGOAUFVX3lxTFB3U2lNYU1jcGtaMTVPVTlKaXI2S0NXQUUtX3VLWTZ2SVZfbE0tbTBpTjg2NDVJNEx2OXBMNGJNakdsYlRkT01RdGxtZ1MyVUJneTJLNkk5QTlnbUpKOWx0QW5JQVNrYWNYZlBhX3NvMWJHZmlTX0FSS3N3UDFISy1BMzVwVndkS3Q0NVc2V3c?oc=5"
+    },
+    {
+     "source": "Sequoia Capital",
+     "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcmRtVHRPNFZhdHVJaUpTWG02ZDAtOE1wSmxkeTZnVHhpWW9UWjlJcHlUeThHdTFkQVBSdkJPY2J5SVE0QUJGcTZBZFZxTTJXLWpKMkprVWxoU2F5M1VWZ1pVUC0tU0lqQ0oxUzhzTUVVLVQ5T2JWZXJnSExGOVh3M1RjY0J6WHFTM2VjZ0tqeFRsSlRsNmNNcjRYR2RnbDhiZjhjWFA0Z2tvcE9WeUZ0dmFONUJRX21DeW1qRmFnSmxJNE1xUHQxcFM1dFd3cFFQcHdIcjFOZU9wQ1dr?oc=5"
+    },
+    {
+     "source": "DesignRush",
+     "title": "ChatGPT Turns 4 With 1.2B Weekly Users: How Brands Should Split Ads and GEO",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOVpBOWo3OTY1QVRBQzh5dHZpc2tzME5YVnBKMTZhQkdxSkhUWS1BRlYtOWNhTVlTaUg1UU9wMWpyOTRJVFp2M2MtTnBSaHJPOGcwU3dPUmV3UkNhRjZNVDBjSEpJd3hVYmtuOVdpM0FodkdoQWhTR0lQV0NPc0xWa1kyeWJsSTVmZEkyZktaSzdDWHNtME4w?oc=5"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "title": "On this day: ChatGPT launches, changing the world of artificial intelligence forever",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Jd3RtVzUzbnc3VnEyTF9rZXBIUFhFYmFoemdhdEpvZU9oM3V1clJrSXk2OHpxZkhYVlVERlhOT3l2Q2dxSVkweGhFM1NhMmItT3EzWXBDMA?oc=5"
+    },
+    {
+     "source": "CRN",
+     "title": "The 10 Biggest AI Channel Moves Of 2026: OpenAI, Google, Anthropic, 7AI And More",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkcyZ3phVVdRSldjS0NnYXdxdkk2Rng2WnJ5STFzbEFzdVJ6NkJMZ2c3RDJ4U3NuWVVldExDS2otdUtKYl9QaWdXY0VOVmx0b2hINnBHT2NiUWlEOS1pUlR4TldsR0Itc0xkb2x1eTBZRWxyQU1FSTNpQXUwNGkxLUc1ZjAzR2JubEo1OHFJMFBVM1VZLV9yVUJzTFEyV2hobXpQTTM4LUxhdnZfM3c?oc=5"
+    },
+    {
+     "source": "36Kr",
+     "title": "Goodbye Cursor: The Wild West Era of AI Entrepreneurship Is Officially Over",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTjhsWlpKclpnWEN1aWU1c2FzX3FwRlJiSUtLY3F1Z2N0czBObjVnbHVEaHdhd0xnRXAzQkkwM3NTaDE5cUtaZ1VEbzcyazJJTVZv?oc=5"
+    },
+    {
+     "source": "Kingy AI",
+     "title": "Cursor is now Grok Build. We tested the Agents Window",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81bnV0OW41SlVPMm1RVXE1NGJSbW1RM1lxaHVWVDQyWl8yQ2pfVGZtSEx5RUZIR1dfamEtY2huVXJKNm42WjlZbndhbkxxVjNtOXRiWVp6V3JScmNrTUlHNHZIaV9oaS0zbWJB?oc=5"
+    },
+    {
+     "source": "FourWeekMBA",
+     "title": "Grok Beat ChatGPT at AI Checkout? Meta’s Muse Took 53%",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRGlrSHRYM25qN09NRjBkWGxPbndJa0xkRVlKWVVHWWVGRnExRDQxZ08zUkV4NllOWV9qa2ZNZVlWZ3ZXREdadnh2RXp3SkV0VlV1cndPNVpONWxMNl83aldJMkVGdHNvdXZxQlA5ck5YS1NwNlI3LVRDOFRnd3RIR2tiSzBKdw?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0NFOVFMSjdZRE9rYm9US0o4Z2ZTMzJRdGZpbGhkOU1YQzJ2cmw2NW5DcmNNZ2ZVUldSYWIyV2hNbzJONXFUV1dSZFlDLXNUUnYwRDg5b2U2UUdfaHFmTF9zOVlocVFFdGZZZWxUeThoWEJtTFN3UzFsUU9WaGczU3F4eXFZU1lDZ09HMUxtaDctSWlxNjJ1UmI5WWIwbENRSldfaGxiM2FtNWg0d0o5MTJPdw?oc=5"
+    },
+    {
+     "source": "Community Advocate",
+     "title": "Grok is not your agent: why AI can complicate real estate sales",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcHk3TVU2ZWd0UmpjSkktQ0dVR3NDaWhkOXBud1ItSUtzZy1rZnFnWll3b3U1Z1BuTzMzYXdKRGVzVUxveURlVzhNSDZiSk15aHJ3MmZMTU8tVFB4VHUtZEdBU0Nqd1FIaFpXUWRuTEdOLS1BT283d2xhUkpDS2NjVDBuZnVtejNtNFRtQkdjYm41MG55Ym9DWWJmZXpqVFFKLWdTbnBUTnZrZTlvMk9iZm1HZV9BV2lYVGZiQmFSS1FZSGlBR1FlYjVYSUQ1RVg0OE41UmpNd1ZCeTJDNmhXb2JzdDhacnRveGRhMjBQbw?oc=5"
+    },
+    {
+     "source": "YourStory.com",
+     "title": "Elon Musk's simple tip for using Grok better",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hd2k3ODhobzR4SFYzT1d2cUpYOWw4cWxfZEE3MlA5N3otQlhwME1QM2l4UTV6VjcwYl9CTVhtVzRkd3BDQXVKdFhhVnVITE1qZ2NsNjZ3WXlFREFkRENrMHJPZk9UU21sWUxNcDUwTElwUWx4SGpIa3dB?oc=5"
+    },
+    {
+     "source": "NextBigFuture.com",
+     "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5"
+    },
+    {
+     "source": "Dataconomy",
+     "title": "Grok Edges ChatGPT In Cyber Week AI Shopping Orders",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUd1WEZteXZuRVZWS2RMRnZuWXN3TXZDYjlrNWhSaU1SNnlGMVplNWVmUnVzUW8wS0pMU1Z4N1FnaXlibnNKUkVUOTNkM0RuNU5lclV0UTR3OUpkblVlSUx1eFNzdE1iR3c3SXUtSkVkUU5zTWtWWm9nTVFrSzlLVGpOWDBYbWZfRWtSMDhDZw?oc=5"
+    },
+    {
+     "source": "Benzinga",
+     "title": "FCC Chair Brendan Carr Says SpaceX’s Starship Is the Biggest Hurdle for Elon Musk’s Ambitious AI Satellite Plans",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVHFUb2twbW9SazJWRnNibFhQUW5sVHlLbXVtVTdhamswbHREcE05NVdKcTF1MFdhVHotZWZHUTdBakNMNXhGM05vZFZKMGc0Y3V0QUw5SFdIUjhXRWZqdlczVk4zTkcxQWhPemRyb3V2Q1ExTnd6NnZ0dktQbDRsWXVOdFJSb1RiZHNna191enppeThsd1ZGbEYwUV9Jdmd5cm9TNFNzOGhJMUQ3UXBOOC1CMzJiSXJGYklmdHFGUUlsRWxBc0owVzMyNDBXZlZFa1VLMkRIOWpWaG9qS1hHcWptX2FmNXJwNklmVTRxUzNLVUE?oc=5"
+    },
+    {
+     "source": "News9live",
+     "title": "RSA-2048 explained: What happens if AI cracks the internet’s security system?",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1UwSG9pdFJVTWdNRkotQjRtUmhBV3RYUzNUUE5FQ05aaEY2LV9YRFhIZkR3VEVsUHFabUxqV2piTlJod2pSYWYwbjNvUXpyT01WUmZ3UW5zdldaNFBjYUhza3F4UTZFSUZNOGVhclJQa2FlWkk4MkU3dDk2SFhBVEQ3MFdNMzRSMmhudGEwVDg1c1N0cnRWQTFTT3JDWlhDQVRNQXAzT19OSG5SSHpQaWdERXdTdTFBN3Q1d2RtbDV4MnAzVjdwTmpiRVDSAdIBQVVfeXFMTU01WXB6VHEwemdKTzNkY0hpaTJzSTBBSXhhbEVrNTMtZEEzSXZJb1VFaUYzQ3c0dFlkOUdmSENVR1V2eWF2cW9vcXVkTmxvckFlM1J2ZGlJenVDU0xiMjVxanVrM1ZzTHNxZ3FfZDk2Q21lajVHSUJxMzExMzFTU0hVVmI0eVJVQlRVTm5SUzh3Ny1oNzZIbUdwUlVzQ2tJNEpTSFFPY29QYkplb2VscVFqTGJpdVN0TmRLRjJPQlpuT3BSMXp6c0Q0eTF3WEtpejFn?oc=5"
+    },
+    {
+     "source": "Absolute Geeks",
+     "title": "Tesla Model Y Performance review: 0-100 in 3.5 seconds, and Grok had opinions the whole way",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcnkwSGcxdEtMQkdnbWNadWpuVzRXZnp1SF9sMDZ2QVNGSUFOb09rTWJFdkNfaU1HeVhkQ1FCblhFVUdpS3BnNGxiMlJ2WGtkMGp6UEpuMFBYOVpCNkJ4ampBLUVaREJZSXVVTmJTdTBjVkphdDVMb2NBV1ZJVktOQ3htNzJfbV8wdGZOMGlQYncwM0UzbW9sd3Zzc0pyd0kwYWJWd00wajk2WWd3TktBMGNQVTdpUWlTc2VOcHhjemFuUkM1M1dr?oc=5"
+    },
+    {
+     "source": "Social Samosa",
+     "title": "ChatGPT vs Grok: Where do the platforms fit into brand marketing?",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObHpKOE8wb0doVV9OaENHVUdfc05qM1lLM2RuWmNDM1NOS3p6Vm81Ty1FQW1KU2k5cVQ0RVlIMGxRR0FuaEVaV1RRQ1ZQak5OLVFwU0MtY1FzbUsxdEJNaFFUMHdKTUQyeS1ObTVQdzlLRFFLcFg0aXhfdFQzQ3VTY094cGlzeVVaeUlNMW8tN1ByazVYU01KRmxpRDjSAZwBQVVfeXFMTmx6SjhPMG9HaFVfTmhDR1VHX3NOajNZSzNkblpjQzNTTkt6elZvNU8tRUFtSlNpOXFUNEVZSDBsUUdBbmhFWldUUUNWUGpOTi1RcFNDLWNRc21LMXRCTWhRVDB3Sk1EMnktTm01UHc5S0RRS3BYNGl4X3RUM0N1U2NPeHBpc3lVWnlJTTFvLTdQcms1WFNNSkZsaUQ4?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Not really about the company",
+   "explanation": "These were mainly about someone else: third-party plugins and bundles, CoreWeave's loan, a Gemini-run lab at Molecule.one, a film about OpenAI, and other companies' models that only mention these five.",
+   "items": [
+    {
+     "source": "Business Insider",
+     "title": "Bluehost AI All Access gives you ChatGPT, Gemini, Claude, and Grok at a huge discount",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlZkNEVOVGtVYnNVNzc5MEZBZU1BakJtODJoa3U2MEsxa0lxb1EwWlBxMkNySFJBV1lXbzdrWldkN2V6WFZ0WGgycm9mWUh2ejdlNF8xdTI5bnJRRnVxUlRNWmh2c3N6YXFNSmxMWUxTYXZOSnU1UTNOcjF6dFdZcUxZZUFpQ1JtcTAyekx6R1VpeXVMVUtGSkk3UU12V1RvelRR?oc=5"
+    },
+    {
+     "source": "Mashable",
+     "title": "Compare replies from ChatGPT, Gemini, and more with this $54.97 ChatPlayground Cyber Monday offer",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS0I5bzdBYnhqbGhqWG9jcHpRdkpCUVc5cnJtcWIxdTBIclpURW1yYTdDM2Zwd05laFJOLTNDckdZczh0bS1tZ3Z4R21oUHJyQnViZTByRFJjTXJkZk5IY0Z5RWFXSFpEdGFianBvWUJQWk43RDU2UlU1TkdTQTA3X0RpMUdPRDdXUlI4U3ZvekxsZw?oc=5"
+    },
+    {
+     "source": "Online Tech Tips",
+     "title": "Z.ai releases GLM-5.4 with coding capabilities and image understanding",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TSGdrdzR1eS1aRHNpYlRQOUdQYUZnUkFVQ0NWX0FyWHdVSVF2dzl2SEVURm5sWjhFSTJfZVFyNVZEQXlaZUVTQnQtMGRienhoOHRMRkdDVTBrRlpiZzU0ZnpHQTJBNzRleVYwRHJkVmRQeVZyMXpDMGxKNm5yQQ?oc=5"
+    },
+    {
+     "source": "Wowtale",
+     "title": "Gemini Proposes, Robots Verify: Molecule.one Finds a New Chemical Reaction in 31 Days",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiNndSVDRsRG1pMTlmYjZGb1FqYUhhM0FGc3ZBMUpoc183ekQ0LVZfRlktQmZscWZnUDJ5d1BIaTktMkdBS0ozMlhOXzdOZWJ6M1d3?oc=5"
+    },
+    {
+     "source": "FourWeekMBA",
+     "title": "Gemini Proposed a Reaction; Its Lab Campaign Ran 1,728 Tests",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVIwYW5kcFBYTFJCbV9fVExIZDRpSjRxblNCUXBVWEN4bk03QjZta3piUks4VEZ5eC1LSkpHa0IzVHZPcUFENlZ0bmczNXZQdW1KU2pSbUVTVHlpeFZHV21BdTFlQ080dGpnSlBlU0ZSZXoxaU5BbU1vc2hOTW5WNEk5eFVGdzhsNC0tSXFURQ?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "title": "Gemini-run robot lab finds a new drug-chemistry reaction in a month",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmsyUUZFZ0JmWTJTYl9SLUNBeklXZTNvcnFxMnNPczYtNmJscWFZLVJPSDdnRXFzb1lweFU1emYtZzJySS01NG1KRnA4RFRPNEVaeEw1U1lRUVhTaG5VY2RWM1B3T3lLSTlmV0NfUk0tXzBuaHZQNGFVYlpHUXdUYnRNWDZCaEtyOVpPWHN1R1o0UQ?oc=5"
+    },
+    {
+     "source": "Android Police",
+     "title": "ONLYOFFICE Documents 10.0 brings your choice of AI to an Android office suite",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRExYRjFoODJBNnl1aUpqZEdQd2JaT1hUNjFYYUc4MTZuWlBJYldMd0psMFBxQWFZSHFaS0NlZDVCQThpN1dmeTVBMXFNd3Jab0JNNmZfZk1FbzU4bjBYdzI5X2JxMm5mOTBteXRkS1Vob04tSFVUOW1aVjZhazY4RS12Njc?oc=5"
+    },
+    {
+     "source": "AiThority",
+     "title": "Magister Marketing Launches AI Visibility Tracking for ChatGPT, Claude, Gemini and Perplexity",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3RtVENMVzFMWHlqZkJ2M28zNEw0dVRBbF9nd1dUR193ZTVYTFVkbjdEaDdjSXhOVUxWVUJSN3UyT0JlQlVlcXV0NC0yY0QtOHFLcnowbjNONGFmZjJrS2dvd21udlI5YnFhNmY1bkZmdGZoVHdNVVlSZVhzbmYxWkVaa3o3T3JIRUpzNXZTT0c4WGpGTnlMWWdrTXQ5bXpmQlhvaEVacjFIQ09XNy1EZ0l6aEdBdm9JZFZtYUpCVG9rSDNTdURabEwybw?oc=5"
+    },
+    {
+     "source": "The Straits Times",
+     "title": "US Cyber Monday bargain hunters use AI to weed out fake discounts",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3o2X2otLWVaeVRZLUlJelVjWkxIX2I1dTVYaE5IVTFPNTdQelVyMEZ1d1NyRXZwTUN6UldUV3p6MHFmdDZVZ2lEbWVsYXpBWkRaRDFvSmVaUXo4bUp1V3c1SGhzSmg5OWJ2Wk1aSFR1OEtjX0w2Mk9ZZ0w0SV9lZENOMFN1SHVFaDI4MkxXRmY4bXFiRW1ZMzVXMDNZUXVTdXJUS0VNMzZha3Y5YzVZeWZjS1Y?oc=5"
+    },
+    {
+     "source": "PM News Nigeria",
+     "title": "HelpMe AI connector allows Claude, other assistants to handle Nigerian bank transfers",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnByT24wRnJFV21YbUJhV2F4WnVpMzF5WGZGMG9ySXlHSURyazFvZXlMXzRFa0lWZVdiYmtaRUtwZ25FUjhLNlhWZ2ZiNlVDRmE3T0JodGVqTGpDOGpsbTJsdzF5dGpnMy1sUktrQWdFbzFZZzdjZmVJd01FYjFCblVybXpidmp1WDgydXhvcVE0N0pxM3FORnJBY3JwSGdOUmIyalM5MllNaTI2SGg4dENrMFQ3NTRYY2FjWGVtWQ?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Minecraft Mod Uses AI to Generate Builds",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOG5wTXpzVHlUZVhqbEtLR294aHdKTGNKVDhjWWJsMm9GMkZQVWs2UGFxbElMakp0N0tTQktkN3VuUmtiRUZieWdidlJUQngtT25pc2xoR044T0Q1SjgzbGRWRmZIWmdINFhsSzdWR3Y5TVM1a3NVWXM3X2R5ajhESTRR?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Altimetrik Launches Healthcare AI on Google Gemini",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0h4eUt6TVp0NlZQRkk4aFZCRVRrWHN2alRPRGFHdXZ2aXhWZjZwTHdiQVYtVnhrbWJJTWtzUU1DVnlxOG1mbkE5amZzSzN1cmJ2N0ExdlAycldRUmFDdy1tckFqd2t0YWRrbHpvSWtmX3c1YVVhY1Q1RjlITGI5bXBxZw?oc=5"
+    },
+    {
+     "source": "Machine Maker",
+     "title": "Altimetrik Launches Healthcare AI Agents on Google Cloud Gemini",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFhELWJoUDI1N2lrRmwtZDZ3OE9yTm1seDI1S0VzeC1xZ3Q2ZzFCMV8xVnVjdFZDQnZMRTIzMDU1NlFQdzdzbzUyRlk1eWFaNFlPWmMxdnRCV2xsNVBTWHdsS0xWcW8zWTRSZVR5RmtEZ1dza0ZyTFBpdEhVRnd3b2M5Z1hqSGNrakN0eWV0N015RFc0RlIzdnh3QW5jQQ?oc=5"
+    },
+    {
+     "source": "The Manila Times",
+     "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaTliRVFzVHgyeXZScTlMZ19QLWh3SVFEMW4yem1wb19pUlk3aW1TYkY0alA3MWJ0TDFsd29LcHY5TmJjcmQ2UjRYU0g3RWJROTVzbUwtdWNkbFVZQlJ0a2k2VkFhRzJUNy1HYXJPNkFxbTZFdEdMUm00LThCYVRfNmNhc2llWVJSQ0RNcS1LX3VKLXVjbkNZT0tlR2R4NlNSSHkzM2FSZ3AxZlVSZWY3UEUydHl6V19HeWx2UmdoUG1sOG1xVmdhR2M4YkpETm1jRmY2R0NpYmV0M2JFZTJKV19Nd1FmN1F3dzk5aWRNeTVPa25scUdicnBDWGlwUzRja04xYkppcHNwWl9Nc1ZFTTRveEtBbDhr0gGeAkFVX3lxTE9kUVhEQklycEZMSl9Sb1dWTEtQYVd5cWplLXFPZjY5UXFYN0NUOVBxM0FoYUZ6YjIwak1jQURWRFNDQmh3N21NQ0pzek1Hcm9Udl9xNlMtdmI0ajZTVEdBWnI3OHBDMGlJV2JaWTNHalVLdUF0M3psX0g3aUNxYmY1Mm90UGRpNTdwTHlYUVQwaWVUY1NoeHJxZUhQQUNaTHNRUHA3ZmZlYnVPLXp1WHVTUFFFTmNsVnkzQ0tlV0ZHRFFRUENjWW9wLUk0NFBiTUxXaXVMUU5qeGMwU0ttTUJ4R1dEeWllc3FPU2t0eXp6NGpCU1J0b3NHRmRVQnU5VjlaeVE4ZnNxS3JsTDVCOGdjVDN4QVBNX3JFMjhzUVE?oc=5"
+    },
+    {
+     "source": "Retail Technology Innovation Hub",
+     "title": "Azoma research finds retailer AI shopping assistants much more negative about brands than answer engines",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHVQNnctZkl4bEtTWThhc01ydURUNWd4ZnJNWTlnSXFzazlCdHV5aGUtOE5EOWpSQjJIbFZXZ3lXVmVNRktmdzhEak5nZkxORDhWXzNVZXhBd3Q3cUV5N0JWVXRtN1JrdkxoRThueFdxVjhxNDNVXzQweGlvd1ZZcDlRajZqS3NBemdQbDRqaWtvMUZiVTU5Y2JKdlROVWlYZVY0YXMzRVh0NXIwdVU3TTh4NG8xeV9qY0pkcHp5MjdTNnVLUEk4a1M0MkxIZXBMaEliZVl3UDZ3VDVrLWxydTlnWWluaC0xT3NweQ?oc=5"
+    },
+    {
+     "source": "Cleveland.com",
+     "title": "Ohio State AI research: Meta models to aid Alzheimer’s, heart failure, X-rays",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnhEY3VHM0psZ3ZWQXBMS1Z2dllnU25UN3cwYVIwei1JUFRmQXZicEp3RWZjQWdKN1ByZW40Q3NzUldiT2ttcXdqZGVIdXc0ME5rajF6TnF3TUgwMnRjWXQ3R2luM3E4ZnF5bTgySVFsUFd2em14bmtJWWVUOFREQ21sQkEtTlpFamIzclkta1RGM2lndkUwUjh2VmFYOXFfNDcwVGhENGRYOVhrcGUzVVF4LXAwcFFtOUstVTRpRQ?oc=5"
+    },
+    {
+     "source": "KuCoin",
+     "title": "CoreWeave Secures $4.3 Billion Loan Backed by Meta AI Contracts",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEN6akhlTE45elJRZ1dValptU2piZXJxLXZnX0trVVJncTF5czNoN3lUN19reEFGRHg1dzNzaG5iR2RHMDgzQTNDYnNIVlJNNVB2cC1LQmxQTU0zNTNRUnJUbHFRQnd1bW9fUHltWUpjV3FQWGtyeC0wTzhXdjhSeW40NmIwTUVTMHV3ekVKWG95bmxqX3pPYzF4ckc?oc=5"
+    },
+    {
+     "source": "TipRanks",
+     "title": "CoreWeave Taps Meta AI Deal to Escape Soaring Borrowing Costs",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTFZWdHFRQmJKdU50UEd5MHo1akswWW9UM3duRmRldnJ1M3k3Um9oQ29BMDhOU1ZUdlRlX2hsOHBDNU9NLUZhaHdsUzlld2cwM0xxTjNkdk1NS1VFcXRQOEVRNFQ4VFM5TmxkNnk3bVdQWjFVbExrbnFrbThIY0x3MnZETGN2RUp0Ty1zbmtIQlRrY1ZTa3c?oc=5"
+    },
+    {
+     "source": "Traders Union",
+     "title": "CoreWeave seeks $4.3 billion loan backed by Meta AI chip contract",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjJsaU02VElYcjZvZlFHMnAtTU5mUGVkR0RYQmYtMGtNemwzVlEzMGVXTmpWY1FaWEFWQWZtYjJic0dydFZsVzNWS29RTnN6S01LRUhmakFTM2dFdEtwVGlRYTNwUmZJWFlacVhNak94c1VNS0lBNVBjZkI0cG44eklKVlcyZFViQi1iQjdibTJSMHFz?oc=5"
+    },
+    {
+     "source": "Dataconomy",
+     "title": "Alibaba's Qwen Tops 3 Billion Downloads, Overtaking Meta's Llama",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5"
+    },
+    {
+     "source": "MLQ.ai",
+     "title": "Belfort's Bel-0 runs Llama 3.1 on encrypted prompts at 2 tokens a second",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFlCOXBteEdSTWdsaUNvZWg5TzlnX3IxT3NkYUMxalZrdGhKZlgzTVFaV1YxMEVHcF9DaGZNUklxUlB1cHY1ZEFLZDJXLVRXRHBZMGZVZXJlWjllT1FhTDEtYU9UQlpzYXdoTlVoX2NRSnR6Vy1TaTYwa1FRX3I2UTVYeEp2emFQeTVxbEQzTVUtOVByYlE?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "title": "Prosecutors allege Arjun Aravind asked ChatGPT about killing his family.",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUJiekNKU3JlMjFtQzQzVmxJQWt3Q2NGQUx3SHpLTTZpZVRyYTA2NnU5ajFOazZLbFhleTNfVzJyTHRFUjBKZkRvTnY4bjBnOHZCZ2x0eFp1OVlzTllveTNSNjlJbmhUOGthZDhEekZZNVNwVk1uS3FOQXR6Ukd4M25hVjJRajBOclk4OVllZk1iSlcxM2ZDaS1aZmd4YUllaVBiUERDNVNSZ191LXhjRFczcWRMUC1tcGswWWQ0dERYNUEzc1RNTUVQbFNYQQ?oc=5"
+    },
+    {
+     "source": "RuntimeWire",
+     "title": "CapCut brings editable video drafts to ChatGPT users in the US",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlRYVDZ5MWQ3aWF3WG5uZ1VLdTEwVHo4LTJHRWpwYS1HX1UwcXpWLTZCVklIcDNfbk1zbGZhNDg4T2toeFZ5OV9Ec0hZSkw3VF8xaTdBZGh0d1c4ZkkyWktOTWVBaDN4b25HUDVmQ3JsWHVaV0luc19kX2FxTlhWYU1Dcw?oc=5"
+    },
+    {
+     "source": "IMDb",
+     "title": "Neon Wishes ChatGPT a Happy Birthday Ahead of ‘Artificial’ Release: ‘What Could Possibly Go Wrong?’",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CZFVjVGFhYjgwQmRZRmJ3QUdRVTZnOGJlUzliZmtsZUhGT3JBVjJzX05ZWUN5ZF9rXzdFVlI2b19oLVg4YTcxQUltLTVGcTh6VDFaZmNuRXhvaGZqODdWdjBRVEE?oc=5"
+    },
+    {
+     "source": "Punch Drunk Critics",
+     "title": "‘Artificial’: Celebrate ChatGPT’s Birthday With A New Clip From Luca Guadagnino’s OpenAI Drama",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVE0yaVhScjZxdy1qazdLT2Q0OGJ5M21aTDl3ejlHOEhleGZwZHFQbWx3YzJFMnV1bVFtcktOQ05mZ3F0b3IxSjdXT0FRaE02LTRUSFlRT1FPaTA0N01qUW5JOEg3VUI1U2lSajZoM0pKeUZlTjYyUFF4V05fWW9iOXRqUGRVSHFmOUJSd0w1NF9LNVc4U2ZHT3pQN3h5WTdvdTJscndjLTlKRko2Y1VybW95TFJZdHpQUXNhemdUWURYRU1uUFIw0gHHAUFVX3lxTE5UTTJpWFJyNnF3LWprN0tPZDQ4YnkzbVpMOXd6OUc4SGV4ZnBkcVBtbHdjMkUydXVtUW1yS05DTmZncXRvcjFKN1dPQVFoTTYtNFRIWVFPUU9pMDQ3TWpRbkk4SDdVQjVTaVJqNmgzSkp5RmVONjJQUXhXTl9Zb2I5dGpQZFVIcWY5QlJ3TDU0X0s1VzhTZkdPelA3eHlZN291Mmxyd2MtOUpGSjZjVXJtb3lMUll0elBRc2F6Z1RZRFhFTW5QUjA?oc=5"
+    },
+    {
+     "source": "Crypto Briefing",
+     "title": "CapCut plugin launches in ChatGPT for AI-driven video creation",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PUDI0bFNaVUxHdjExeUtFZkk0ODl3Yjh4OU04RTJYN3RGWUNfbGF5RXVvMmtkeW9SaEYxYTN6TW4yRmVoMm1LVmJQaURNb3ZqUWk4X3IwbHdNQWIxRDdpN3ZUSEwteFRYWjBQemRDVlJMT1BmTzBMRTk2eUM?oc=5"
+    },
+    {
+     "source": "USA Today",
+     "title": "Tiiny Host Launches Plugin for ChatGPT, Turning AI-Generated Pages into Live Websites with One Request",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXJOQnJGanlWOWw4R21UM2NSX1l3ODlPd1g2bDFhYmJCNzRsNXZtMmFLVnluNmpsY1dUTEYtLXlPcEpZWUdtUGNnMVRrb1hBOWh5U0hKUnhyWUFRNDV1SFIwUHMtcXVEaUktNmdvNFJrN1VrMmNZVlB4bXQ0RVAtZkE3SnBrejNTUXI2SFNtNDJNOWJWUnJHQjJ4akxMb05vTGFBcVNlbWZFM1hUQ0NMX1JveFNoazN1WTlXN09ab2dRU01WcE1ZMERXM0ZjeGNNQThlYzlmVk9IZHNhV0lPN1B6aWRnUnlO?oc=5"
+    },
+    {
+     "source": "TheWrap",
+     "title": "Neon Wishes ChatGPT a Happy Birthday Ahead of ‘Artificial’ Release: ‘What Could Possibly Go Wrong?’",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1BWSDExS0s5WFZrWnpIcmpQU05yMmV4MzFjSTZHb2ZfU0RBdkRGWEdhWmRkUzVtNlVFRkcxajlZTFlmS25EbERrbnFibWVxNEVlVk9MbG92ZG96QlMxLXM5d0Q2M2hCeVI4S1RoY2V3ekdtcEJBd3Zrd0EyRHNSS2ZHamhLUjE4dnNjWE1LTkg2cURLU3ZfTk1iQTBTS1Y3WTdF?oc=5"
+    },
+    {
+     "source": "Yahoo",
+     "title": "Neon Wishes ChatGPT a Happy Birthday Ahead of ‘Artificial’ Release: ‘What Could Possibly Go Wrong?’",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3FWWnQ0NkhsakxLRm5lR1FyOXlyVFg3RVNWSDV6em12QmJTdWN2ZVRrQ0xUcHhUVnZBc3JzOEVUWF9SdGc0aVNFb0ZFSFNZZlBWUUd6WGpRME1pWlBGMWl2cGZEZndnSWZiWlNnNDRRSjlvUWVneVBTMTBiWHZZMmZtU2tDaU1YcHR4cG5jX0xXWFl6U0lFV1l4WUUtSk9uNF9PMzFjcmdhUVpkdWpv?oc=5"
+    },
+    {
+     "source": "Car Pro Show",
+     "title": "If I Ran Dealerships Like The Dallas Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlRm5oMkZ6RW54dzBaMjBCVzliWUdnZGFGRFMxZklmZmpMVFNDOXFfaFZESnEyOE5pTXpaaTFmTHRHeUF6YlduM1I1OXNnY25NMEdIUnV5V2VvMmtmSkhEWi1WODhHRU80UkFVS01Kc1QwV0pnU0tVV2Uwd1jSAYwBQVVfeXFMTVZ6alU5YVZRVEpQLURlenkwOUdjUXJfTnJUb2hFY2pIcTR4dFFqb3ZZYU5ZU3k5MndZd0lJc3FoUnhfOTJoZkg3M2JmVFFOcUhiNWFmRkxzbUlZRGxYOUdZNDE2cGQtaklJcEJNcmFHTjNKRGM2cHBuZm9LWmZFX1lJWmx4Z1JWSnZTU1U?oc=5"
+    },
+    {
+     "source": "Backcountry Magazine",
+     "title": "Editor’s Note: ChatGPT Skis in Jeans",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTc0ejlWR3QxQ3NheFlnMGlkTGtoMlZDTXkwbUhwaWYzR1Zrc2gxUDFuUHB6SmlYQmtBU0JjenJmbWktZlRiOXFGUlpwRDRkZlhlSHhrMDN2MVBzRW1KN3BMM2k1dk9pY3o3clVZRU1sLVY0eGdOVzI0c3lkVzZycQ?oc=5"
+    },
+    {
+     "source": "Distilled Post",
+     "title": "WebMD Ignite Opens the Door to Hospital Advertising Inside ChatGPT",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2VlYWM1c0FwYzhSLU9BNmVSSTk2V2Y3TlRLMTE5SVlrTVZzRm1MQW9LT25vcVNhYmJseHZFdFFfQ1k2STVvcTdEWUtNQkwtamZ5b0Z4bE4tVkRucmNFX3lza0RjbG9sQmc1TGw5bUVHRFRhcG1lOVZjdE93OWxaWXVoeTB5bzF4RVdRLUZocWxWb3Z1MEZ1Skl4aVotS1Nlaldv?oc=5"
+    },
+    {
+     "source": "TheStreet",
+     "title": "Elon Musk sends a timely warning with a lesson for retirees",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0Z0TVRJMVhmVXpaWU13XzZ6dXo5cW43aHpyRmxCcDhaUFduektVb1hhbmhFTl8zb29RWVV5UHpaRjNKZmZEdzNGUm90bFpwc1ZJS0xJNVlBSENWVGNjVnRxVE9HMmZ5WWtFVllIdlQydWJsMTZEaWtQNDA0TVk3NF9WbkhLOUZkTGhpZ3BUbE9mVWJUUHd6cXVZSE0?oc=5"
+    },
+    {
+     "source": "Ticker News",
+     "title": "Elon Musk claims USAID sent $2.5 billion to Taliban-controlled Afghanistan",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW1SQmFPVUV5Mnk4WVBoX1ktTG9lSGtyWXRwMEswczY4VUtFbklwbkt1cHFHZXUzLTVUUlJOY0U4TV9LMXhvNzZudXMwTXA1ZlNTYU5xUkNUSGR4NW9LUEZ3Vk41cXNqc1g1aFJYNU9qUUx1ZWJXbERsRkpJZkhCVFl5WVJQZnBUWUJqZ21La3NINXdVci1SWEFTZTg?oc=5"
+    },
+    {
+     "source": "SMH.com.au",
+     "title": "The world’s billionaires persuaded Trump to save Huang. The mega rich rule the world, right?",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkd4Q2E0MHhfc3ByeWQ4bUxHbld2TlFuZjNFclhsTTZ0TEc2M09pN2FUZFNOOEs1dDNmT1VFNUJvWC1IQ1BqUVZ0bnRRenRpLUNXYV85TU9RU092S3NDRUd2NVZhVmE2ZGZWNGl4TmNaTzhRcTh1a0FtT2lYTVlNWnRjYnZ1YUd1dFAzX3NWQnFyVFh3b2RHX0pzMFVTYkFNX2taam5ybFFyYnF3N3ZUZ2g5WmpZaE9MM0RlMFhRcWFBRXpVMzV3bWV1ejhxdFNuc0llLTFZQXpLd0lYb2JUTm94eFZCRnpN?oc=5"
+    },
+    {
+     "source": "The Daily Caller",
+     "title": "‘Ensh*ttification’: Elon Musk Locks Arms With Video Game Boss On AI After Rallying For Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSW9wQlJpbURGWXlnRnMwellJVkFUTnVQWGxSTzY4c0JhcmV3czZqVU9Sa1gyWERYR0QycWRjVVd3UGJNd1RnM2FmbFg4RDhLUnppRlZDd3JuUzR6MDEwMWVsU1hVS0RPc3IySzc2ZzhxM280akxKT0dvTHhONHlEM3FQOUZXdFJXaExnSHdJME50azU5X2J3dTlybkVRVTNxN2diX3RLbWo?oc=5"
+    },
+    {
+     "source": "Tech Digest",
+     "title": "Elon Musk denies SpaceX used by Iran against US, DWP cyber attack carried out 'using AI tools'",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGFzY1VrV3hIbWlXZ05mRXRBOW9aY09fSWI0Q2xlUlFPRWM2Zld0WWVXeV9waGNsemlMekNoTWVVU1RBWGxtM1pvcWtOcXdlMlJNZnB0d0ZweDFMdFVJbFZ2M2FQSy1weGF6VEpDUEtyVFI2SndzVEh5a3ZPMXpPT19zOFVOaWtrRUtJSDZQbmJNOURwZmZZS2h2ck5xbFRIZUg4MWhWNnJ1RHJKOF9oX3hPUXA4N0E5Z3ZabERsbnRuRHl6bjVqSjhn?oc=5"
+    },
+    {
+     "source": "Astrobiology Web",
+     "title": "72-hour Grok AI Forecast For Lake Untersee, Antarctica 28 Nov - 1 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSW5kWlJTNkY1WGJjT1pGeXM5RGpycFlleUd6cElzd0RjcnJpWmR6Z0hqSG5RaHhJSFRaNDFfZFFONUMtVkE5ZVhhVWVQUWpVc3RuOHFGY1IwSnd4eGZhTHc4ZVZ6MW9CMHY2SWhnWUVVaWw1TzY2N053QXl0XzJTN2FQajJNTlNKZ1JoUkhkcnplTHB6aUZaZEdPZTU5U3ptblZKV3ZHRUxVeGx6?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Three Teams Launch Grok-Style AI Agent Apps",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTEhZNFhyODZXRjhrZm1mLTlpMW9iZHF2aFNNN3BsdlM4M3hoWmIwQ2pqZVg0TEJfX1Foajh3b3kzRjVhYkFDNV9odV9ELWFOSTBjVEZoWndpZVBodkJwR3RLSXRCU3AyYlhXeVRoR0pwNEd6ZGFkazJYRDZ0THM1TnJIOFBnQ25mS2c?oc=5"
+    },
+    {
+     "source": "Crypto Briefing",
+     "title": "Bittensor teams launch three Grok-style AI agents after 1,000 TAO challenge",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdGhVSTVpWDdtUVVnY3dWUVJnaU9BcS12dnJWN0lwajd2R2I0ZUxxWm95dlVid1JxY2pwRWotNWtqM2VnRFZqVFpzWFJkNFExaEx5OXAySWVoV2RDdGZJN3V4eDNha0FLdk9GTFZCeElYdFRTR1lVNWQyWQ?oc=5"
+    },
+    {
+     "source": "NEWS.am TECH",
+     "title": "Former xAI founders have built a “time machine” for AI agents. Can it help predict the future?",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yQTVSY1N0TG94aHBXd3JRaTBuRHVKRzBJNzVySldoM2l4XzFDa0JubU9RN1VEdFcwT3VuQ2cyQmJCZ1BTNl9RNA?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Hype and speculation",
+   "explanation": "Most of this was Elon Musk repeating claims he had 'heard' that an AI lab broke RSA-2048, plus crypto-crash warnings. It also included Musk's remarks that Google wants SpaceX computing power and speculation about future Gemini features.",
+   "items": [
+    {
+     "source": "Forbes",
+     "title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5"
+    },
+    {
+     "source": "New York Post",
+     "title": "Anthropic to make announcement about AI and the future of internet security - after days of panicked rumors",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMFV2ejdyTTdNMzNvRXN6dlU0QmZzSWVGSmxkN0NOVWx1XzhYWGd6NEE0cjg1MmxYTlBnNDRjLU1FdFIwb3gzMjN3ODRPU2J0cWE1dDl2ZHFfcnBfZm9aeExWUldGS2ktV3RiampDV2t3ekJuREc1Z0ZvWU1nbEYwM0VvWUFVcmtLcmlSNzZ3THZncFJIU09LNUxxUGNBc0lWTXFyMnZHcTBoUm5zRFRjMTNtMVUzY1lsZkVEaVZkTkY3dFR2WnpBWGN1ZlBJWHdHQTBreXAzN3M?oc=5"
+    },
+    {
+     "source": "Futurism",
+     "title": "Anthropic Preparing Announcement About Its Encryption Discovery",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVRyMVliZnp6LTFGSWZjcmUxUW5oN2IwX3BlNjVZQjZTc2VZM0xHR1VZbkVnOEVOczMyWVdWdjNWTDZDelVqU1NVTzJJdm9XOGNhOWVrY0JaRWx2ZXNQYXNPM011VVZ4aE9aM2t2RkZfaTZnM0swSGlJa0ZCRFRRcE5Nc2p5Zw?oc=5"
+    },
+    {
+     "source": "TestingCatalog AI News",
+     "title": "Google AI subscriptions may come to OpenClaw on December 2",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFB0Y090MmZHZVlxU0dENExWa3dzZXBSNlhNaElsa0VSSWRDZ2hTMEdkYkRZZFJPcDVxb1VKQ0VySFgtQXo0OFdGVGoyUG9wSC1XZ2dGYXB2WFZWT2xEWU4zMHctajVSeGVWMF84bUplaFQzZEhXX2FKOUpuVkc5RFp2SVd0aFJmMXkxMk9Ud25xWEc5?oc=5"
+    },
+    {
+     "source": "NewsBytes",
+     "title": "Samsung Galaxy S27 may get Gemini-powered AI camera mode",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3RqbGhHQXZBdmVQUWlHbDNJT3diUzA0YXo2NW83VXVHVkdfZy1IWHlmeGlnQm5NNU5md0ItMm91SmlzOTRBemhFdTJjaGgtdHlPa1pjS0JMZExSNTAySTVXWnBlTXd1QnA3TWtSNFdWZFFZcTVVVFdVTlJFcG82VUh2VnVQZ0tnbjU5cURSVzg2ZTk0YWpLYTJxVVllUUZmbjlWTURtbw?oc=5"
+    },
+    {
+     "source": "shattered.io",
+     "title": "Gemini Neon Bitcoin Forecast: $126K High, Unconfirmed",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEFoME84aHN5aEVmS2VVNlpzTTZTN25IU1VmY2JlTDd6dVBQSVlaN3dkUUExM0ZTOW5lZnZpcVFWMDAzRW0xUzRWZU5Jbk52d3cxWXJNSDQ5V3RDWnhQQ3VtMzFCLXZzY2ZENGcydUwxR21CVXJ0dmJIN1BvT3U5MXNUeVVHeG9JSjI2UVZUNzVzVWxV?oc=5"
+    },
+    {
+     "source": "Cryptonews.net",
+     "title": "Elon Musk Says He Heard Claims an AI Lab Broke RSA-2048 Encryption",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1R1RJc3VoUUotV0RaRzJqUUVtdnc4N2JPRDJ6TFpaQ1Z4enJ0czc1WDBpcmtFbWtoNWQyX2JNczZRRHh0MFFXVkFodk4zbEtTVF84aXNB?oc=5"
+    },
+    {
+     "source": "Barchart.com",
+     "title": "Elon Musk Sparks Major Cybersecurity Fears With Message That AI May Have Just Cracked RSA-2048. What You Need to Know Now",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDBfYVZZUVhCUHVGSnh0THBUOGNCLWtGeXE3OHlSeXhNSmlfNnZFcHU0N0d4T1dKRnBKVkdQT2EzMkFYMXc3REpZUlpUNTNTOGpEZ2x6Q1oyZkhhdTdqNDIxdzEyZWFBVERiMnJPWmhWUUJFX3lCOEQwQ19Pa0JxRnhvbURkMUZXSWY3TXZYdFJ5TUI2TDVvbTRGTlB5RUdVenVhQ3BLYVFuQ1hZV20zcXlVRXl4Vng1cVg2bjJWNHZ0aHRZMEFWdThMNmlhb3pUOE5TNkN6VkpqRTFCVE5ESVpMbUFGejYwRi1hakg4bmdPYU1BV2tF?oc=5"
+    },
+    {
+     "source": "Gadget Review",
+     "title": "Elon Musk Claims He’s Heard a Frontier AI Lab May Have Broken RSA-2048 Security",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc1BuSUppWXN6WXl5OVhzS2VOaGtmUjlRS1lhZUV3ck8tM3dOY0FYY1l6WFZTY0R4QWpQVjY5dmpsSmRpRFZ1U1FkYmRnc1hTRnVGNGdEX2pqMWcwVGxpeEVCYl82LVhBT0g5ZXBGb3hMWDV5NW5oZTRzNTkwTzNxTUZlUFlOczB3elQ5YTFWRXJraGdTNHNkd2t0SHd0STFmSW0zeG1FSm1oVUE?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Elon Musk Says He’s Heard an AI Lab May Have Cracked the Encryption That Protects the Internet",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0hsanYtcTU1TzN5LTluYVZxTDZjTG12TWtTRnVvNFE1NUNFNzg5NUJZaDVGai11d2hYeGFyMDRaREY3X3F2T0pHOHZkdlhtd1REVGZ1MkZ4eDU5VDFNb0d0MVRISHI2a3E0Z3dmM3BWTWN5VFk0X0ZzQUV0bHZuR0NzaGhoRmVsX211VDdnQk4?oc=5"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "title": "Elon Musk Says He's Heard an AI Lab May Have Cracked the Encryption That Protects the Internet",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR1dGN2lSb3pXSXlwc0w3ZWtCZFRCZnFqUHAwSHNFNkVzbUExVDNSdEhhZXlXMG13VWZvQ2Q0SGJMUHlJN1psT1QwRzM0NGcwX3pBYUlUS0ZqT1hudDE1ekc2RkQyNUE2dzBadTFGaEVLeDR3RjVxSVpLV1NkYm9NLUJTWmtwZElQeGp5T1dHNWxUUkNsZGlwRFlfMVpoRGNzd2FKcHNyREU1RHE3d2dZbkJiZXlpVTFzNFVUTmRSQ01XUHBUekFWMVRSZGRzSTdOZjlF?oc=5"
+    },
+    {
+     "source": "All About Cookies",
+     "title": "Elon Musk Says He's Heard AI Cracked Encryption. Is Your Data Safe?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSTMxTlBUbEtpQUlxRmRVLU1ydjRIeGZFUjVhVmNSSmk1dU9vV1ZteVhQeHNNUERPQ2ZOTGFTQUwzZ0pZQTluQXRqMmpuZHVQQnVncHE0UFJqRGJmQXNPQVRDZS1JX05C?oc=5"
+    },
+    {
+     "source": "UNILAD Tech",
+     "title": "Grok shares unsettling 20-year timeline revealing which jobs are safest from AI",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFgzcjhXMUVxSkJkYXNhNmRnZU12aDZuSGx6Vk85TjBhaXFwSWZ0a050NVQzTHpMWm5rRlZCbXdCUVRWbFg0NGpkU3dmSFpPd2s5dTBHY1ZudGZidjBLbmtjM1V5LUtCT3hfUTFfTGwteDVJaGhaYW1wNTRqUktXU0xQNFUyeWNtRFhEVlBHZw?oc=5"
+    },
+    {
+     "source": "Cointribune",
+     "title": "Elon Musk Revives Rumors of AI Breaking RSA-2048",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHZKZ0gtT0w1dTZPOFJFU2NfbU5JZGExVTJxbjBBbDdNNkIySVl0aG1ROXFpRmtDQTBGVEJoVGVza0hZV09JeUFqalRfWFJ3NG1LSzRYV3dKRksyT2pmaWUwc24wRDYtbUV0OXBzU1pKVjhDNkMtY0dEVnFncnFiR2R1Y3VfaE0?oc=5"
+    },
+    {
+     "source": "Crypto News",
+     "title": "Germany reviews AI encryption breach claims after Elon Musk’s comments",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVBCM2dvRUtkWXl5UXdiaEVGc1lWWFpDcGY0cGRkaktuN3IzM3RJY3A2STJ1OHFTVDhJc3lhRmpMRHNuMjF2UFZTS3JVSVZSMGZyZF94WjNoQ20yVjVieWVlQnNET0kza2N3S2RxY0o4V2JiOXlTbWhCUUdIZkZXRkVsLXcxNG0ydENkRXlIZWRsQ3RN?oc=5"
+    },
+    {
+     "source": "Forbes",
+     "title": "Elon Musk Fears AI Could Be About To Break The Internet",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTJaRE1ycXMtb1VxeUxVZDVNenluQlFFWHlvdDNfZjhYY2ZjcW1uM1BnQ2tkcVVmM0kyVEVwNUFiLVVFaTg3MWxfS1FPcjRyYWJFN2F3OWhmNWx1WDcxNmJpdk1mSU1udG9uTGRjeF9jSDJsVlEtaV9vb3JVc0I2VFU0U3RSWmJWOGtPbklGR1FEZUdlNGJyQ1phRGRGQm5UMGNMa0o0ai1Fb3huRU5mZw?oc=5"
+    },
+    {
+     "source": "Howl.Link",
+     "title": "Did Ai Just Figure Out How To Hack Crypto!?! Elon Musk Reveals Inside Info!! SK IS THE BULL SIGNAL!!",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TYnhtdkFhN2xTVUNrV2xHdEtMTFlfQkNwTXlhQ1pZdUpjeER3UlFEZHFYd3hZZ09iSGZR?oc=5"
+    },
+    {
+     "source": "Business Today",
+     "title": "Elon Musk says AI might have cracked RSA-2048 encryption: Should you worry about your online banking security?",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcFBhWXJfSEgzUUlYRUswTG1sMmIxX1I4RUluVFhibW55ZF9rNF96S2ZKcHp1LXA4Z1JqYl9XYmpGM2xkbE9HTlBvQ0R1MTdXMEVYMlBHVUY5RXVLT3l4b29PSk1wUEFMSlpXd29SUl8xTGV4Sm04Y0hHVEF6SEhMX2RCV0RZeF9KanZkeE1sMHMtbWh3dnlOdnZ2Tm5YUTFGaEUzYVpTNi10TUR2QkpSeXJEQ3VtN0pPY3pTWjNrdXp3alA2aEtzckhsWWhjQk94SXMyOXZ2MXg1LXhZMEtpbUZfMWJRN0tEQllFQ2F1M0lObE9RNDBvcUkxV0hyMXR4OXh2MEEtVDXSAY4CQVVfeXFMTzR5YlpEdjJ5MFA0TVBRVGN6TmRob1Q0VnlQeDFITVZQdUJfVjhtaGJLdXFxUkVzT1VxWGxheXI4SXVFbDFOZTZjSjdHRXJWQzFjNDUycG5IQXpvQjRVOHd4aWoxZ3dvdERleURlRDkzQzZfRkZROTZ4QVJmYlY0OGlWbk1KUXE5cE1rVkNHU0tPTHNrQ1dnSjIzdTZEcTExMmJJY2F0Szd1dVNjWlM5a0lXaUVQbndjSTM4QlBKdjB0a3doQklmdzJlVU1qSGh6RTlSNUpFOHNlYmF3d2h5MDVQNFRiS2JZLWVPVjhKSlNwRlFFNVlaZ2c1MEs0RTAwOXJheWN4TTVZbGhzbjl3?oc=5"
+    },
+    {
+     "source": "The Independent",
+     "title": "Elon Musk suggests Google wants use SpaceX to give its AI a boost",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjV6X184dnREcXYybDZLSHVpbk00RWxUZHJvdWdkR2pLb19oeXpNZ1RVZ2ppaG5IS0RRVUhlMU1mTl9TT201cE9GNW4teTA3dWhERmltaUxvT1EzR280cjZjSV9XNndZdGdaVHl6dEdtMENrSU5penMxa0pPTzVJWFRxZFpnYmIzVnhhY3hB?oc=5"
+    },
+    {
+     "source": "The Independent",
+     "title": "Google wants Elon Musk’s computers to help in AI arms race",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNkx4RmFoYVNKeHhMNE5FX19mMi1oT2tXenktUWdfR3NkeGpQM01TTXEwZTNLUWlfZzQwckpaYjVDb1A4R3Q0a2pTMFlIV0pWWHNTdEM3YjZMd2Q2NzNjVHk0a0ZHVDNxaTJfYTRrN3JrU3c0MV9kN2ptMlQwVXlfa1lLSi1sV1k?oc=5"
+    },
+    {
+     "source": "YourStory.com",
+     "title": "Elon Musk fuels rumours that AI has cracked RSA encryption",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWdmOGViVUk1akExZ0hybWxadEJPSDNoQ0k0QTJDNW1yd18zbFVjdWVjUUEtV1V1OXdPWDEySkIxaUljRC1JVkZmNF90RWpYWS1Db2NFSS01NU9oRlRKeEhMaHV0MEFodmd5SzYzTnhkdE1Zd2Y5eEtsY0wwQmFYaXFSSVMyMVQ1dktuVHZ5TnFfX3M?oc=5"
+    },
+    {
+     "source": "dev.ua",
+     "title": "Elon Musk said he heard about a possible crack in RSA-2048 by one of the AI ​​labs. This algorithm protects banking transactions and user data on the Internet",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LOTdJQVlXdXVFNmxuUHNDM3AtU2lZQVljc3dxMTlIUHhGa1o4SmJmOTZGY1BPUTdpc1BXSy02V3FpbVNmQl9RLTIzVjMzejR4RE5pUg?oc=5"
+    },
+    {
+     "source": "MEAWW News",
+     "title": "Fact Check: Did Elon Musk claim that AI could break RSA-2048 encryption?",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYVo3a1pvd1Y2VVlvSUM1ODEtVnY1bXlTMHhSM1hDUXVGb2Q0UzdYMUQwQjRYSGY1SlJ3eTZDOHUwRDAtRklXREM1R1lNSmgtWmk4blA4ZE1wclh0dGFLWGdha2lSTW11OVRVel9yZWtsSFVnYjZ5SmpYWUdfdXNJTHM5UUM3ZURmME9ScWw5Z0xDREdMOVh3dw?oc=5"
+    },
+    {
+     "source": "AzerNews",
+     "title": "Elon Musk predicts humanoid robots will surpass human capabilities",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NY0VXakxPaHFjenN0X3c1eUFaa1RVZXlKamRqR0xqZjlrbWZzMDZobG4xX1RvSjRoZmIyd1VjZ2R4RW9rSmlIdkhRUHpZOV84Z2JQQg?oc=5"
+    },
+    {
+     "source": "Incrypted",
+     "title": "Elon Musk Commented on Rumors About Cracking RSA Using AI",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVItdUZEdGdkam1jWUpEdGtQbm5GV25qSHM3ZWlKS1lJVG5tcmQyM2dzQk93eHRGbnNGeUFwaFFkTTZrVHZyYVhNUzlvbXRDc2FNNEJRTlBsZkZjYnlUVnlRVHhyZmpiZjJUcEVyTVhsQmEyMEx0WnVPamxXck1Dbm1LQlIxLVg0VXow?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "title": "\"Claude Breaks RSA\" Rumor Reverses: 21 Cryptographers Team Up, Elon Musk's Spectating Fuels Trending Topic",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xRGNScU1OMVRsNWdkYVpqblNwbi1aVGtwdTh0TllTNm8xZHQ1MXdNdWtRT2Y5TlFxcnpfaGRzWi1xdngyWFFWTy1ubWpwT1l2QWFLMTd2VXBmUzc0NkU2anBhSWg3YXh2R0JXUkdQM0tPTjBYa2c?oc=5"
+    },
+    {
+     "source": "The Times of India",
+     "title": "When Elon Musk amplified rumours that AI cracked encryption, this Indian-origin MIT professor stepped up",
+     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPR1RyMEhBeVE4Ulo3ZGFSQmJYUk1qYTZZVXZTVDhqVnlPaDhfdzZsWGtoSTZjQTBFSG0zSGVCcV9oaXFGaklqRWJyWHpYRGtneEdhTG1DNUFURFZQd29OZE1DR3lNWDBMSV9GeGc3MjRjQ19VRHpBWUViNzNfREFUbUNoaHp6aENuOXdSc0ljR1E0MGNSdE41NnNTcjJ0NTVScnh5bUZlSlZXaXl6RGpvNHZGWG5WejZKbXNERWNjT1VTM0pMdTM4emgycjFYZ3VkY1FMOW1EZ0ZzS183YVVua3JDcnFrVUVNWXNITkxQVmJSdHBuaFJRRUpDYkJsOU9SSS12QnVoRkZUOTVLemNzaHJQd0k2V1V1YWUxYXpINXh3Q1hJQzJudzhac2gxQVVHWVhFb0ZvUUNwOER0MHJ6Szh0QXYyVENVT0VYNE1yckJZcG5wVXZHVDNFTDBBeU9OOVB6MFlNSDJPVndEbE1OM1UxMNIB-AJBVV95cUxNbUJzMDkzbll1blYxQ1IwLVZrS2J5Q1VQcjRlZGZDVVJ6RVFkWEo0WkFNMWJUQjBVeGFSVFoyb09kYnVvaHJER2dCVnN1QndCUUIzWHRaUVlKUDJidzRKUnkyd2N3QlpuNEZOTUY4bzlNdU1jSG5BZEJMUXVaM0ZqZklIbGhyMDVMeElMTDNpRUZvQ21fMmhZRzItbzZIc1BQbEVDU0NTVjRKVHhqTU40eWhVTHhDd1dESGh5MHlLcldMbzk0Q3ZORHZQdEhlRmktd0VIbWcyUlBta01NOHV0ODh2M0hpWG94b2tFUjVMWnpITVhhZ0prQTl0M0hoTXJROEdTOGxvdGhVWDVPandLU3RGWmpSZFB5VWlJQVdJWjM3d1hLQzZvQUhfdWgyTy1wQzNDSUx3NnNrNHEyUmdxaHV5ZVJ2emZBZWZzMkRacDJLb1lzeWtUdE1rbEo2b09COHRxZXBLczgtU2tfUUxZN0FxaTJRbjM3?oc=5"
+    },
+    {
+     "source": "1News.az",
+     "title": "Elon Musk: AI and robots will surpass humans in all areas of activity",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzlfaldTeS1WTUhiS0o3eUo3ZDFBNWdVUFNicGJQdHJIR0M2ZFlwLWU1Wnc5aFFpd1VRVjU1aS1iTlQ0U1E5cHFmb2dwRHNSbWtDWEh0TjRHVjlTWUFGZUZZekdxV0ZDMThQZHVDNHNLall4ZzcwMDZiTk1kcXpPQ1Y1OEJBRDhKN0F3akNVb0ZzMUswYklGQXJ6OU5qaW1pYi1SN2YyTldsX05XOFNRag?oc=5"
+    },
+    {
+     "source": "FinanceFeeds",
+     "title": "Elon Musk Says He Heard Claims That Leading AI Lab Cracked RSA-2048 Encryption, but No Evidence Has Emerged",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0FUWHk3UlpjaERzanppZEtUVzBvN3JXSlQ2bmI3dk02Z1lmbVlYTWdsclNacTE5UVFldndlOWxVWV8zNEZTaG1nLTFvekdjSU5wb2xsWkdIbUl1eXcxaEdiVHRkN3pzZkZwN0JfNWx2LXhybUozVTQ1V3gyMmV2OEtWaDFveFZMaUVnbG1mR3VoRHFfOXh0N2c4cm5Bd2lyVW5VX3NlS2gwVzZRazhyZG8ycG1RZ3c4T0hjWXJaUVlTTEVoVjNtb2FNQW8?oc=5"
+    },
+    {
+     "source": "Crowdfund Insider",
+     "title": "Elon Musk Confirms Google Interest In More SpaceX AI Computing Power",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0Vvdkt4NmNZRDZ5MHh4UWQwZjVXa2pUVmp3eVNSei1GSUV4cmZWNXk3c0ZZYjV3LUhySF9mLWpzWDBzZGdvdUFDY3ZBRVhoaFluS2ZnRVluOHhxT2RndkExNGh0RGVjamxTRDd5SHVpWVFRaUlPV3VDRWNnTHRBYVBRTmFOTXAwU2p6RlpmQmZhOWw3QnFEM3hkc2JabE4xUm9OU2dJQUNTblFtc0VMUGpON2pZS2lN?oc=5"
+    },
+    {
+     "source": "BeInCrypto",
+     "title": "Elon Musk Fuels AI Encryption Speculation: What It Means for Bitcoin",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWc3Mxa0dPNXA5eGJENVhPbDJCeGdoUTdxTE9BQTZFX3RuZURFcm5ha09VbFJzOFBEQTB1bTBUMzJBcTFieXlKMWt0OXU5RDN5YmRYMlk4NUdMTHZqN25iUHdkMVRhTmdpdUE2cA?oc=5"
+    },
+    {
+     "source": "The News International",
+     "title": "Elon Musk weighs in on rumors of AI lab breaking RSA-2048 encryption: Is Anthropic involved?",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUhKRExqaGNSQkNxdERobE5pUHhkdmRmZEFVdmFlaklLZWs5VTJxdU5ndW9sRHRPeWVNdDZvTkpHSmxEWW9oNjNxZGlablZnaW1xb2NVLXhlRTJmVUg5Z1Jwd0RBcWlabUYxMGlvSVAtRHI4UnhTdTVKMFFURHlyQUxjMnNPQzdMLWJGNEpwS21ucmZJSEp2MjA5Z052UFg5RzFUX2U0cFlyazkzVWdsUFNsWDM5b0Z4eVNBQ2ZPbzJGOUtGc2s3T1YxTjXSAcgBQVVfeXFMUEpsVHltc0V3SFpQdjNkSjRwajlaMTFJM3RVMFRYUllJcklBUHdPeEhFYVc5UUFRdDJVZHRualRsZ3VUOGlZbVNDRzVWeGpnLVIyWDQ2VFBfaF9jSGRVRnRyMlB2X1NvaUFEcjl3MWd4X29ha0tabDg1MTB0TC1KVzVZYjhUZlYzQjJtR0N3MnJtdWgtSHY1Z2F3V0FaZEhCa2tpaXo3YmhLTnRNM2VwODJzVDV4RFJiZFVIeHBvQ0pxV2tjSU9aNUw?oc=5"
+    },
+    {
+     "source": "The Times of India",
+     "title": "Elon Musk responds to reports of encryption algorithm that secure bank accounts, wallets and password vau",
+     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPSnNSN1JMZXAyY3huVE8yTURlTVFsM3lLTkNyNHA4dDh0X1poYU8wbnhwaFJ2cEU0OXR6TW5KckM4V3YtNXJkV2NvUEN3cGMwZ1FNTUZ2c01wWE5Ndm5pcjJQNHVYSGtKVU1ja2FscVZkV1k1RE9EaFNsRjV1LUtSdFE0MFI4d2t2TXpvYVZNMjVZWExUcENUNEtSWG9JZDRWVmNySHVLcnBnUTVpSnZXZG5JSE5yTUl2Y3pQSVlYejVZVTFPYmVtOVlITVVUamZvOXJHbWhQNWM2c2ZIWFI3VG90MUc5eFJfWUl2YUZsajdXSFVKUENDelNabFFTNkJEV29PcDA2R1Q2dG1ZUDdScDJCQXo2eVd4elIzMHd6TmhBdkVtWENBMmdrcWQwV0t2ZVFnVUVOYkRCampyOHFXZnh6NmdVRkhPMGs3Mmh4cEFOZGh0ejhz0gHcAkFVX3lxTE5FbmFwcmVVaTVaS3dNUDJvSjh6NnIxVUZTZXJLbUItSEhOYlN1Q0hNX3pyMjM4SlBZRkxPa3N4ZHYzTm1WYWJscFB1WWVBbjhUdHJjWUNnZFMtZEgtajBqa0NJYThsVlphUFNHN2p1aERTREl3UXVJbHFFaGtvV2x6TUhIeWpudHVFVGJLN1VtUXRTOVUxa0pPWDZBZ1ppc2pjVWFPY2IzaDB2SjNMQ0RmcWhoRnloS1czN0RMSGtDSzlKZTFPcmM0T3JxbkJYOVVOZkgxcWsxOE8ybGVWRW1sc3NDQ2ZFcy1RdDF1T0tSNGVQZTlwVmtuOEJIRzN2VjFJSG9HdmJCYnlEMUs4OFRJdjRIY3MtMDFzVl9lX1ozbi0wcUgtV3pBSmgtdlU0bm5TTHJNdVhDMzRXSzRkcGwxWnV0UFpVV01vUmlCRnVMY01WNGQ3eFlYTFI2NQ?oc=5"
+    },
+    {
+     "source": "Mashable India",
+     "title": "Google Is Looking to Rent More AI Computing Power From SpaceX, Says Elon Musk",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3ZOZmtNLWt6VmtYTW1VX0RyOFJPa19HYlAxbk5TRWMzdWhmYVdNZVRzN1JpS3p2TUdoeXkwX0JfRjZCRHRiRWlfb1lpek9DYVp3bkVYdGtocGY3dy1pSkl3ZFlmZzJtYkJfblBkSFpLTDkzaXc0TDlVM3Q3Skp4U3Bfc0EtN09kU29yVTVFeWtzdXRlUzhvR0VoQVZrdU9FNkdLc09JZ2RIaTVONDI2RGp3?oc=5"
+    },
+    {
+     "source": "Khaama Press",
+     "title": "Has AI Cracked the World’s Encryption? Elon Musk Fuels RSA-2048 Fears",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wOThsZU5wR2JzOTEyclgyTmtBdXpfNTlOLUtJTG9jaU1RYVRJcXR1OTdlRG9rWXpMaGhxZXI2LVB1enFEaGVlWEE3aUR1XzEtSm5ZOGJwT1VBQmtMVmNWT2VEWjlNSzJfOTRXdHI0a2JOdw?oc=5"
+    },
+    {
+     "source": "Analytics India Magazine",
+     "title": "Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGZrbkc5SFdLSmhSVzFUM0dkTndrVDZld3J4VnBYcHFXUkdlRzlTMHFFcWxkelUyWXh1ZEtURGloSWtzZUtnTlRMNXlOZDlhYlVDRFlDeDNTaGZoSTI1UG5ZMUZJOEkyN2pUX2tWSm95MDc0eUpjSW9lMUdzazRRR2tmSHpqWHBsZzNHWi1mTE9HRG03QVZ1R3BkZjN1SHk4RHhUc2ZJeVFJQnp2d3ppWldHbjdpMUwxU1prM1NkYURjM2J6Qzg1cjdsM254RExwT3c?oc=5"
+    },
+    {
+     "source": "eu.36kr.com",
+     "title": "Elon Musk Warns AI Could Crack Cryptography - Will Bitcoin Crash to Zero?",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQXZCMUU2UnBmUkJnUWVsalROYUtZQ1R0MTczX1JCdDRJYkR4T241SHpOa0FRdXUxMkpiUXYxNHA0clRKUFQ2SzBIeG1JY1R6N3lV?oc=5"
+    },
+    {
+     "source": "India Today",
+     "title": "Elon Musk on anonymous AI lab breaking RSA encryption: I heard this from a few people",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYTZIdlYtX3lwb1RKejlOY0pfaEwtVnh3RFhKVTV0QWRtYnU5akNSR2txd29HTnZONVJ0T1A3V1hSZnNZUkt2dTNzaVh0Vi1qVjFnS2FodnAyWXBES2l2MzcxMVNBcHRLRjRCdTRNMlNMcEE1eFRtS1MzQnNzUVlLSk5DQXg0dXk1cjZENXN0THFXX3AtS3pLUkVhTTN4UjBlbU9vOXRXX3EwVnFma3NQOWc5NS1JX29HdlFkaTNxR3h1ZlFobjVLMFQ5cUJhWW1iSmtKMFZWRHhZdS1qY3FRTWpsc2FId9IB6wFBVV95cUxQLTlvc2lnc0haRmRTcmF5VkN0VjBzemhzQVhjXzNBSjNOZjBUaHZfTzV2ZnYzcERwUE1TTXp0VzdkOUIyZnk5OUpNdmI0S2V3dHB4RWFoTlFOQ3ZzY3VmT0lvX0VueHduSTU4dWJjd2xlTTJMRFlmRTFOTFRnVHNoWmszVEE0VHp1M1NINUdwaW5mTlpnUTMxX1FfVzZoWWpXUDBlNzV1NnhFVkdTSWlOVmRqbFUtRV9TclkyR0dtbkgzVmh0NlZDX3FIamdBN0wySWNoU0RTcXVBVzlCclNWbWNMc2o3YWk3Vm9j?oc=5"
+    },
+    {
+     "source": "Moneycontrol.com",
+     "title": "Has AI cracked the encryption code at the heart of online banking? Elon Musk fuels RSA-2048 buzz",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPckZvREQtekxEYmxJUERha0tzbkg4eVduczdGNTE2a3VZVDl6anRUcEEteXo2X05KY3FWdWUtTWpVejlRVlZyMnF3X0syb1FtM2NYUEJyV3pwN1d5U0FTZHR6TFNSalluLWVtWC1Hdks4dlB3a0F6eDlzeDhDMmIwZUlRMndoaDc5aWpJMzhyVVFadFZwR2ZBTzBzSlZ4M2o1TEdtS1YxemN0X0RObFJEclRmbzlDNHlEUTVZSkpoWHNDSmZieWFPWFVXLTNLejNPbnRYRU9BRnJ5SXpkLWF0ZWg3TThrNHPSAewBQVVfeXFMT002OTFhNGVrQzFEcHhqODJtT2VtWXpDU0tkWEs2S2tWTjBKYnI1TXg4cUxNUzIxaEhRRnZZU3lEcW9jU0dXUnBxNUZtbDMzV0t4ZnZ4Q1IxOE91bnlZTjBQNUpLbHd1X2hPczZZcndDNW8wMjUzZGlVU2dDcVRJcHBnMmp3cC1oZG9jT1NxR0REZU9HSWFPTmJDQWVNUURIblY5OEl0N2tWSTZIdWdKemVlSEpMcG8yc0dOSVlvODY1d2VrdE03ZGhzQnIzTzNQcWNySW1oMm5iMlF0LXhiTWZNRkU1aEducVRwWmE?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Stock and valuation chatter",
+   "explanation": "Many pieces tracked Anthropic's share rally, Jim Cramer's comments, Jefferies' note on Alphabet and market moves since ChatGPT's launch. None involved a concrete deal.",
+   "items": [
+    {
+     "source": "Benzinga",
+     "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeE9IazZMMWRYTVZ5RU1TTzBUXzhzUnJ2UGZ5YWRTdWhSNWljYkxuVC1zR3duNUVPM3d5RGN4SUFFblkyNmJJUGhQNzlPTWJyWm9FSHFyWGl2Qmtkemo3Wm82RGVIOWRrV0ZpRGJ3UHROZVh6a3hwQjlMY3BVM2p4b1Q0cEtjUmhFUnRTSWlwNUdJbFNsenVEM2huYmNhd1IzelN2bHliX0RTZUVBakU0?oc=5"
+    },
+    {
+     "source": "Investor's Business Daily",
+     "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5"
+    },
+    {
+     "source": "Benzinga",
+     "title": "ANT, BE, GOOG, SMMT, PANW: 5 Trending Stocks Today - Anthropic (NASDAQ:ANT)",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSDRyWmEyVFRHVXJha1k2a1Z1M0MwY3lQeExiZFMxQVhpNllZMjRXSjFXUjNoOVZwMlFZUlk2NmhqaGNCZDVhR0RVMHZiQjl3WlBEb0dsMmtsN1p6d0Z5eGNiZURsbmZUT2Q1X2pFYW9DTm1QX2kwZ0FxbFRfRG1UejJxX1NnZWhpb3U0RXNvTXRvN29LRTlFRkJHc2xnbzR5M2RndUlNdm53bzg5RDctV24xdkZUdmZCQ3BrWmdrVW5LY2hzYXBpY0VNOEc3cW9zc0RjYVo2ZHlJWDJfa0NYY3UtX0NTdGZXWE5rd3Vwb0o1VkpIR3pqVkdHYWJrcjlwUU5ZZlZrdl94VV91?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jim Cramer on why it's not time to give up on Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU5UX2wtbVRHZXE0OWZvMU9MTVp0dlJ6V19jZVRjTnJ4X0ZjSE9wNURweEgxZV9teUlkSGItN2ktRGI5Mm1ReVFxYnVyazJTbWhKVjBoQWZsVHAtU1NjQVBFOWpTSkdkSkY0cGFIcU5NXy1FSlN6a1hqc3NBRXJNdXZjSWxMa1B5cnFJckxMNHp1R2pSekN6WEFKOVlWdw?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "title": "Success of the Anthropic deal changes the AI thesis for the better, says Jim Cramer",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTVpdzFMbDF0bVg4UGIxSXFkem1GMU9pY2JNV1J4TXZRQTJwTUY0Ynp1bkdHMURZM3ZMbVpMREpXSW04MWVIRUFlUm5NUzVZeUNZNmtzODVhUUV1TnNpRExwY3VvcksyNWExZEc0RUJranBxbmpKd2kzSkpCeVhOckVQVlVQTkxJMlNUTHd1R1lfWl9VbWJMbU1EUFlFczJLZzZrYWotam9NRjdlTFE?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5"
+    },
+    {
+     "source": "New York Post",
+     "title": "Anthropic jumps above $100 a share for first time since IPO",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1hLdFhQMW5XbHVTdDlrbDZ2d01zd1dMNTdPbF9HYjlhMFJKeXgtbmdRaEVnNExPU2lWa2xRa09VRmh6am9nSncxTEFicjFsdWJ4LWYzLTRMY043UEozdkwySU83QTg3NjZuMFU4cUZWdmxLcGpIRkw0RjFOUTBXQ05iWmREeDVWb0xER2JIQnU1UkVnNzhDZktoaUVfNlk?oc=5"
+    },
+    {
+     "source": "The Motley Fool",
+     "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success.",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3hTVlFxdF8xV2RIbS1wSXgxSHp3ZmFuWGxhQzhRczFFNXBBcDA5WWtSWVQ1WWhfWnduaHdMTzFmbEVMaXdYRnRYZ0M3dWhUTjhFek1kNF9TckdISWNISXJKdUxkeWhILW9pc1VfZU9BU2Iza084QVB1WDRhQXRNRjBrd2szcVYtaG12RU54blZqbVJjX1BpMXFaemlweUZNZG50WHBLSi1zNmgtUXhGZXpuQ2lzQ2h3V2NwdWxNTG9NSE80b2VCZkNVWWNESGJjcWNDZWFfMF9NV2VGc0xR?oc=5"
+    },
+    {
+     "source": "Barron's",
+     "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5"
+    },
+    {
+     "source": "Futurism",
+     "title": "Anthropic Stock Spiking as Rumors Fly That It’s Discovered Something Earth-Shaking",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVFVU0xZSVFJclJKSmhjSFJYdFFGcUUwWHE0dlRtUGdXR3NKYjdaa2dOYTVrNnVCS2RqbmRyQW82RjJ3MmNCTFl5N1kwSEV3QWZvb1FiczNGRVFJSjVBRGU0RjJLYWhfTzNfbWJlekhLeHB1VU9PeEliTjBXRXdFdEdtZXNsTVZldEJqaVlNc2I5MzlsQ1ZFQ0hNWF9CQQ?oc=5"
+    },
+    {
+     "source": "Forbes",
+     "title": "Anthropic’s Stock Soars 16% In Tech Rally",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9VRERVZjRtbHYwUTVIVU4yazZvOGF6bktQMjNRdG9xUHAwSjh0NnRHUVpOVE94bzVoQmxNVlI3ZC1naDhzMzVrV3BfQldhdk1qUmJHMlUxMXZaSEwzalRzbk5ldXNlTGpvcC0wMm5ZOUtwV3I4T2F1a21TVHZmOFBJdVBsSlkwYlFBUDF2alVvMXh1YllqZDFYN0hVYTUzc1Rsd1JMTWpzaUxI?oc=5"
+    },
+    {
+     "source": "Barron's",
+     "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally-and a Software Downturn",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Anthropic's stunning stock rebound is continuing",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVm0tTUYyLUhEelZGUV9SQS1qUm9uanJQeDU3MFE2ZEFxYVN2ZndKb19PTkoyaXgzRm1DRm1aenZ3LUhxM3RmbE5PVWQyQlFnWFFNUU1RU3F4S1Z6aElMMVItNnF3Z0tveFFEOFZfbjFGaFd5VVJJS2JJZ29pLVpscFNySkhmLWM0WUJCN2JKQWJyRXlHWG9heklhUklGQ3FJdERiT05WM3IxTkFiSUZCdA?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Why Anthropic Stock Is Up Today",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczhUZTZvWm9kYUZaWmQySlhkRWxQR2NqMmRpZjVMSzIxMXRzRl9UbEVIcVAxdjY4LXY5YWdMYlVSeW9aclhpV19Hc1hlMDNSUlJYaXlFMS1zRU5wMHU3bTNWajNiOXZEczdFSUp5c1BpSzVvc0wzMEZWSnFaZWtvMmhmM1pVbUNQdGJndlROYkV6aEx1?oc=5"
+    },
+    {
+     "source": "Fox Business",
+     "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5"
+    },
+    {
+     "source": "The Motley Fool",
+     "title": "Why Anthropic Stock Is Up Today",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdGJ3d0dOVkM1QUUwalpUNzBjYzR5UjlRWWhiT0dGbWt0VkhiYldwTzQ3RzJfbmhVRUZOLXo2X0Mxd0ZpX1piNTRHczFZcmZhekI5RW9heE9BMGtiTW8xam52TkhDbU1fWHFVcjNoZUhKb0xxNzRGWEEyX2NJelU?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "title": "Jefferies Says Google Leads AI Model Race; Gemini 4 Neon Drives Perplexity User Defections, $400 Price Target",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Q1FWYmxFSG8zMzloQU16T3BzdjlxemJZQVpjRERDYTRRTm9ZekV3b282aS1aODVCMDdvclNnMGQ5ZHc5OFdpZlR0YlNBbzZaR041ZkY0R3hkb194c3FFclZROUZ5XzY3MUs2LXhuUEowR3JXRHc?oc=5"
+    },
+    {
+     "source": "Oninvest",
+     "title": "Jefferies has named Google the leader in the AI model race. What is known about its new Gemini Neon?",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2RQdTdpWkg2SXQ2TTBBNVRuTGVJQUh5SnNJSkwxNjFxZjM1MTRhRktQeWZUMjB5T0UzNEE5MmZ4UGlrbnZVX0pLTWltaGN2TEtaVUdMaWJLb1FQbTQ5SnNmUzVqVHFiN1pRakttRGhWTUE4VnJ2Z3BrZTI3UkhGNW0tWEZoQXk4X2VtY2VSck1wSS1uNlRPU3hqMXJnMXRZRGdGRC12TW1wYy1zWWVqcUJ3Z3RSQ09zU0VZYUh0TFhVbWN5NFVBWF9R?oc=5"
+    },
+    {
+     "source": "BigGo Finance",
+     "title": "Alphabet Shares Surge 7.4% on Gemini 4 Competitiveness and AI Infrastructure Expansion",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MVVNialV2b1E4cnZtRVdPWUlsX1dBYW5kdzlfRzZWbWtwWVNRQl9YZmRsU1Z5YTM2Rm1zeUZsdWVkOTNjODlDNkM4TUV0ek5rYXNnTVRzbllxc3JSakIzNVZibUdZd2poTEVDUmtRNVR3cUZuLWc?oc=5"
+    },
+    {
+     "source": "TipRanks",
+     "title": "Google Stock Surges as Jefferies Says Gemini Neon Is Winning Over Rival AI Users",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkdQVkpUT1Y1NzJQamN2MmJ4elJjZ1hPVGkxenF4Zzh2OTJ3MWZmU3NUMDlnVHptY2o2OWl6NHdRTDkzOFpybkYzU05YZ3Z3TGtXV3BONlBmX20tMFN2aHRrUVFQcnBKSjF6VG9WSzdsWDdVRDBURFJjVjRPc294Z0tkeEktcWI5c0Q4TldTQXp1akJiQ0VfSmItTWFVSlBGUVM5TEhEb09Ld0JQSGxN?oc=5"
+    },
+    {
+     "source": "Proactive financial news",
+     "title": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOEc0QnYyRkUxWkdPMkRsOF84VGlsWnBOalJyTGVIY2ZlbEoxakdIcy1rVDNEWlVsaEpJdDZQSXdETExtQlNRX09yNkxyTUdjWlRGaDIyNklrU1QwNWxubkJvZ051R1BHUzBSNlJ6a3NEbDBoX3ZXYWxYaVRqbktCNUdvUG1wRDlPenBudTB6MFlhYUVkbHBRLXl2bXc1a3VmSE5kc0tJcTlsb1p6VnVRSlU2MjVsQzVPZ2RIVHBGNFdaTlhVNG1LRGJySlZ2cG51WWNEX2lSYmJGTlVk?oc=5"
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "Google's Gemini Neon ranks among top tier of AI frontier models: Jefferies",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUlza0s1MUpGWkR0TmE1V2xYVTFSdklBR1FWZXdUNHBXalNLeE1ldHJ5QjVYcW0yYi1LNUFDV2UtSHdHeWVDbmxVU3JzNlNxQk1JYXlfXzB4SzFCWWotdzVXcjlYZnJqVVNseUgtZ0Y3NGtjZ1FraUw2ZkNUbHVXR3JXTVJndnNPZ2NYVXBqTGE3NzY4ZUFURGFRS05vYi03dnVCcnhwMHMxa3V0MVNJ?oc=5"
+    },
+    {
+     "source": "Yahoo! Finance Canada",
+     "title": "Meta Platforms, Inc. (META) Stock Price, News, Quote & History",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NdF9xWW1RaDk2MmNFdk5acnJHSVhGM0dqcF90M081cUplRkpyVjZmakJsdS11TFhOcnVVRnM0T1RXcEo5ZzBITzA1N1BsaWVacVE?oc=5"
+    },
+    {
+     "source": "TIKR.com",
+     "title": "JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbWRSMnB0RlhoeTZmdzlVM2t3OGY3WXAtWFJvX21GdnJicXdocVNRNkpBVEZkQ2VzSUEzcWhic2pjc2c3MlNWel9QeWRYR3k5bUJaWjhOVVFBcEpTX0s1ZHhJNU43S0k2bFN2c05qbldtcFYtbWFLdWwtVEgwYUV2WVFuNXpvLVN4MDNfaHNzUlJFbF9BTFg0aUNuZlhucVktS2xBaEphSmdJelBQbGhCWndmWUpXUFVCN3h2eWYzYlpaOW8?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "4 years after ChatGPT, Deutsche Bank sees 'warning signs' for AI stocks",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcExJNUVUbktUYnRyak1XVVBtdE9abW1qX0x5eUNIVEkteWppWjRXTmN3SUVTYlAzU2FzSS1SRGF5MFN0dWpOMGZwT0h3enJ2ei1oaUZTV0RCbmpLTXdEWVdYODhEY3lSREc4bzNIS0M3cExLWGY4N05YVjIxN0c4ZXhZeGJHM0NNWDNGWHVidGNfSHEzeGlqN3BJVEJYRml6N3V6cl9KVkxtV2diU2Mzd29sOUFpQmU3bXFLT3N1TC1oNi02elEw?oc=5"
+    },
+    {
+     "source": "Coinpaper",
+     "title": "The S&P 500 Has Gained 84% Since ChatGPT Launched - Can the AI Rally Continue?",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGVUOEtRY2dKMnVNei1JVUJqaGk2eFZPVHBsZ2JQemo2LVkwclA4anp1VXl4ZzVfa2VMUTFHRmRzS3A0V0lVOHJjSWthYkVMNWM0dHdsTFBCdWdqY3kyTUR1d1RBWUFkZVh6Y3pfcHJXNElRUXF2M3FsLVdKTUxkZ3N5OExCaS1wVXE0c1RYREFkU2lSanJ1ZS04aUk1ZnQxQ0pMbjZEM2dhb2M?oc=5"
+    },
+    {
+     "source": "MarketWatch",
+     "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHNSU3hSa1M2aXhyOE1yR19TRUJPT3FzQUkxSC1DVFl6ME5MS1ZzaXNGZDBBOU5rRkNSVEx0c0V5MXp0Wl9QUGNMZ19qTHFLNlYwN2RjLWplSldhd0p5a0ZnendYeGxTWUJoTHBaM3VUVm1PSXF6ZHd5MUJYWHdFRTd6S0g2cDBZQnc0emFzT1J0YzVVUC1HVGoycFJxWUs4TjZzT2JFVy0zUjZVQ2NrdnE2bHhNZw?oc=5"
+    },
+    {
+     "source": "Seeking Alpha",
+     "title": "It's not just AI: The biggest stock winners since ChatGPT",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTYtNzl6UUR0Q0VfTmFBVTdUSVp4dG8tQXozZTBxWk5Ua2MtczlqM1pSSHluaVFicXpaQndJTFlpc3BEQUVMdUlJTG1pM2Y1SDdTOU4zWkxyNlc4elpJaHpYbWpXWVF0NlNtNUNwWEEwWGpWR3lzQ3VjWXpZRVhQQVJMZm9VRk11T2tRcHFVMEN4VnhPTHRtZw?oc=5"
+    },
+    {
+     "source": "Barron's",
+     "title": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5"
+    },
+    {
+     "source": "Barron's",
+     "title": "Palantir Stock, Sandisk, and Other Big AI Winners on ChatGPT's Birthday",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2ZlbkxqYzd1eVlydjgtQm5zQkNMVUVGMDlqdlFfX2xuRTh2QTJYZHk5aUdUUkpFNW1XVV9MTzdiNllCeDVYdmN5by1ZeEU1Mmhkc044OHU4TnE1dVBMRkNtVEsyZkgzdzBCMkdQNlpadnRfdEpzVlhPeFZpSVJTbzEyZjcyN3o0WUZQXw?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Older news",
+   "explanation": "Dozens of local stations republished an AP story on Anthropic's IPO debut, which happened before today. A few other pieces covered xAI API features and a Grok Bot page that are days or months old.",
+   "items": [
+    {
+     "source": "xAI",
+     "title": "AI teammates that finish the work | Grok Bot",
+     "link": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE9KUlpuaWtVOGw0VTlVRGlxYVdJZUZRQ3BPakJPYVQ5UjNyaGQyVHk3RWdn?oc=5"
+    },
+    {
+     "source": "WBRC 6 News",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmtOa3FTVzlWUERnSm1KSW9kQndVMWN5SFpkMjRaRWUxSHltZ3M5Y1FJUndBZGxxLUwtX0R3WTBHRm50UkYtWjQ4MGFvNEpSdVNGM2ZqRUsybEU3WUU5MnBpOGF1ZEhjOTlueS0zcjBuWlhnNjN5cEZFNjlzbnNtdVRndFBfb0tKR3ZkaHA2S1hYQUlpbWwzUnVxNXUtekJJVFV5b1ZLWXJvUkdMXzZXUw?oc=5"
+    },
+    {
+     "source": "WWBT",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeG1PYXBQZFNFaUd0SDJGeEZWb0RXRUVSaGY2SjU5TnUwc2I3WC14M1FhR0V0c0JfQ2FEeTd2X3prdmlYYWl6SmdvSjN0WWVYUWJVNlFXYmRaUnlJS24yUC1uSHhwczVIeUt1VmxlV3g4NThKVWgwVFIwZDhKbmZKYnR0Zkx0cVNZU01sbk9RNzVHWkR3Um9kZnFIUXBpMjI4Wl9NcGRiMXRhRm5Qd1ZXN2wyZlNGN3haZkh3?oc=5"
+    },
+    {
+     "source": "knopnews2.com",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkFEWHNYTmtxLWNCRHVKeGN3bzZoa2V1RWZaZXM0VTNydnpVV0NOZExZUlFiTUZZOEVKOXFxd3Rxcld0Nkt1SGFMVWJKQWdsSGNGV2Nzdm9CNU0ydUdvYk5KZ0RldlNRdTV3aUhXcWhoSHN0dTRrdjdoS3BLcmxLdEVNOTFXazM5eXdSTkctaXJoMjJveV9nWnZ6X05ERUttM3I5Rmx2bnBrSWNnVFUteVVFaVZTUE0?oc=5"
+    },
+    {
+     "source": "News Channel 6 | Wichita Falls, TX",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVdRZG54aGcwTzVIblZsTjJQSkstNXQ5Y3FVTVZVUENKdmRaWktKNHIyQUhmS1lYVDk4UXh3djNmWThQRUhDdWZTbGFMOWJmdEE5S282Z0pONEV0N0wzTkNkMjM4OWRuSDQwMFBKX1ZBa09EazQxSzBXc2VJbEdBQTdwVGpScGh4ZlRPc3VMYlRtWFdBcE94Q1FRdEtIZlVvNXEyak96dWx6TWdtRVc2RnY0UmRrLVFlMFZxRmEyWQ?oc=5"
+    },
+    {
+     "source": "ABC7 WWSB",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3d1UEJPRHdielN6ZWI1UmRUcTU0TU9fMjhHVXNTNDFwVFc0dXRvNDF3TWVRTm5iRkdkYWxULUhwNmN3c3FIQkdTQXRBUGxzeFNuYmVXbFNqMldLTTEtV0FCYU5uYnREVG1mZEk5UEdsLVR6RFotRVc0RzNfRDYtTHJXZTl0Y0F0Y29iZWo0VVItUndBUV9NSTA4SXdJMFF0blpkelpQa2ZVcXpFb29Rdkc0VkpEbmtQ?oc=5"
+    },
+    {
+     "source": "WBNG",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjlORVpPSFNleEs3SndER0JtSUlTWTcwTVRnNG5hMXFYSGdMcmQycmJFeThfQmpBaW5VUXJqcVlPTklkOUR3WGpRWFFIVjUtRXNRME1YamxrdGlwcV9WcEhMdHhGOVNNTzR3VzZsTHlHcUNoTmFRRXVCZllCbjR6OTBjSVlTZlpVMl80S1lxYzNYLUFIM1o1c0djYUZBQ2wzZ1VSUzVrWm9PM3d1OC11dw?oc=5"
+    },
+    {
+     "source": "WSMV",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVEd2T0dlNlNsd2Q2SW9yWlF3TlJldXRhMWl6aGxHTDhoQ0VDZFZ2a0ZlRzBuZFhNUks4WExRTHdHaTV5MkRJX0dPTkNtV1NmVDlDcmhRZ1FSRXVVQnpqcHRHeEp3cTVVU1J1bFNTNUxpQXF0UkEzRlpNMFVKYzNpMHRIUzlWUElZeUkzZ0UzRFlDVmhGbnVOYmx2Z2k0TTFseWV6Yl9YN0V6TmtfZ2ExWg?oc=5"
+    },
+    {
+     "source": "KSNB",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZHdTVFIxc3VPVTZvMEJGMVUtV1RWTWZQYUJ4Njhpa2NCbVFtcDF1eEI3V1l3QmZ6Y2VNazAzNWFwUHhaenBWNTdaTnE0MHI1aDZkd1RFWXRRN2R3aDhLNXFWZXQ3WDh0VlRkTHlGQ20ySW1aZExBUlNnT2N4WXY2eDZxdzJERDdWQ2FUUVF2c0NKRm1lQkpHV2Vlc0hkcG9TSHlwWXUtMmVUbkFIZko4XzBOVVBQT0dD?oc=5"
+    },
+    {
+     "source": "WSAW",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVaSlFsSjJmS1RSQmt1alZ6Nkw5bDc2QmViVUtXck5IaDd6QkxnY2t5WGxRaEdXdVJRR0tfV0xjcUE2cElBOWdFSE5PeXhxLV9FV1RtaTgyMlFuWUs5LWE0aG9HMXJSQkg1ZHhjZVI2elFWMFVtTVVCMU5NWS1uZTNtQklEVTNWSkJtTjR6YWdkYXZOckE3VldWdWZTWEZ4dTdoTHNsbG13MHY4UU5yLQ?oc=5"
+    },
+    {
+     "source": "KGNS",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmlENXJRYk1YTENDWUdSNHppMWFCZ0FYbXBhMk1vMEJmZHc1V1JKQzRaSXJkZjZYYWtCZkRPWHI3UXBJTHBXWXVMZFBOOHU0Q29FS3lkWjJ6NjhBSzc1MlpGWDRiX0NMTUdXdzRWX3gtenNCQU9Ub2NZXzZaZTd6UDYwNnU5X051Q2V2cnppaTB0cjhFWUtGMVY3RHhTOW03N1BoWWxXcWkwMzhjaG9n?oc=5"
+    },
+    {
+     "source": "WAFB",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjl0QzlfZjlaM2RkT1AzSlVfZEVNTjl4V01YY29vX3BZTEhmdzZjdDE4VkR4bDVadG5keDd4TW1kZEdpbTl3LWlsRjZmZjB0Y3JNWEhqTHF2ZGVESjRpRC1CVkJKVHVyZjdHbndnRE1fenU0OFVhUVVxNEJVX3NaaXc3ejdJYmVGRmxaMW9aeEdUSm9kemc4S202RE1rakpLWVJRcFJhNHprLWtNMUdITg?oc=5"
+    },
+    {
+     "source": "KCTV",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUcyX3RMalpyRVN4QVdIa3Q2aFI3UzVFNXlLczVqVEJmZDc4U3Jyc2puVWlhWFZjdF9xN2tSWUFia2l5cW1qYVA5Vm80MFYxT3dWd052QlVkYlVrd3VKRVpQaUlZQzRkcFk5YzcyWXg4SWVEaHBWa2FsQXRlS1RjZDR4RE1yLVZYRnRfbGF3TnhKSHluNHlzamR3elFybWxRRW0xeEJmUmtzNE9JUHlGcmtR?oc=5"
+    },
+    {
+     "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk1XNHdfQ1EwdU1RYy03aUJtbHpJbEZIbG9sRmVBTkw3TERLTHdKTFdIdzZBOEJOMUNhQW1ZVkdSU1pRa2JyZFR3MTA1MjlKNzEwQnZUalJ1cUNEczZSV2lQeWw3cVBqZy1HOW5wYVdGdXp6cmJWZDVNVUlnZ1QwQ1JwODFZUzBtY2ZFNHlmanltaE1wUDFORWQ4MHRCYzdKZ0RRaHlsSUhVUUxkVGN6UWlHQzQ?oc=5"
+    },
+    {
+     "source": "KWCH",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzlxVkVGNUUxQ3lCcDM5UGNpSDhDSWd3VDZGYjQtZUp4NjJ3RTMtTkJfOVUyYVBnTzluSFdNMVpBNzMwaWFFcHIzalVkeTFxQUh5aXJlOWVRbzJfdzY4Q3JFamRIWGJ6WUQtcS04WmlsRWozdjU4bXBfcVhjRHltQjExSDZzempsYlNZT1RDWWI2TklCcDFNOWMwNDVLS3paMmNZdUF1SGxyYy1rLTVZTg?oc=5"
+    },
+    {
+     "source": "KBTX News 3",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOG5vMk9yeFNvRVFhWHZMeC03WDA3RTJ3WVNlYUNwT0ZNZ003eWU1MlJ5M1VfUzhTNUVvMFQtLTIxRmg5UXRoenlpVTJXZTBPdE1CNGVRby1FOEFPMHZ0LWJFOUo4TWY3emhnQTZqZ1VsUlBfY2VwbFpubFVaMWxhcHNNSTVuS0F0T2s2NWljTmwyZFF1NjRCaFJsOTBzYV8tekd2S1hOLXNiYnRtQkg0Tw?oc=5"
+    },
+    {
+     "source": "KTTC",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1pBZkczMWpzNlZ0VWhVaUwzLWlGRHJ4a3k3b0pZU0NPaEVudXRzeFllVk5HcmdPRXRlRk8zRWlvRk9SWW5CVEplYzhtOEVDQWdKNG04ZFdOVTdHSVpMNWFhb0NnZlFtek1nVFNiTkxtUFhhR3pzU2xTb0NWTzkxM0NiVU1raGR1WEZxVkVISXVtS3hVbkxnb2VDOGR3STJfZDYwcUNMV3BhaE5KRWtVdg?oc=5"
+    },
+    {
+     "source": "FOX5 Vegas",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0lRVFhoY1VmQm9ROVdlaUtxdXBmNXRCd1dxTnh5a3gzb2pQNkVjc1pDOU01c3VIT3BhejhpMmVxek01QTFmTGNVbVBBejJORjNRV0N4enlWcEh5Vm1ERUJlblpKaTlNVDBldTNPU0tyc01hT2tiTE1vdDNhX1JMLU5hV3hsYTI3RW90OHVGMGhpbVRGREstLS1uUnJmakxIMnBHVUVRTGtPTHFpYndfMl8wX1ZwemM?oc=5"
+    },
+    {
+     "source": "WTVG",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUNRYkxiaEg3Rkd3dkYyWmZnb2RUajRpVEdMcUowVTAwdjJjMG9nNTZUcTdlTHV0MkVVaV9rRDBoYkEtRFNNU3pjVWtaby15a3piSjFWemxUTE1vWW0wUFV1aW5UQzhKQVhpS1RELWR1LXd3U3hxblRheHZFaHJCQi1ma1R4djdGQzlCdEdFUmc5MkFBaTljX1JSQTdCSWJ5b2tlMVcyanVfRk9lY0c1VkFB?oc=5"
+    },
+    {
+     "source": "FOX Carolina News",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONUpxMDg2eV9JdER1aHdWY1ZKVmN6ZU1jVlNNbU1jWV9rZE8xc2o2dXkzczFSZHRHdmhFU2xNWEU3Yzd4RGVlMjI4NFZUcTUxNUY2NjRsVG4zOVQ3Y1U4TXR2X19mQ2FBSnM2OVJvX1gzX2xvMTVHejF2MkdJdWxyeHlaREtDOUw4LW5LeW9ub2NmX0RSMlFEWDBmOGp3aHhBQkFQVThtdTVHVzhzd29Mbkc4Vk5Rb2pxSXc?oc=5"
+    },
+    {
+     "source": "WRDW",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGE2WnM2VkRMLUZOYTlpc3U1V1U0cGEwN1d1N1o0RWxaaExwcVZDdjdvelA1Q0R3VjZfNHQ2TUd3WFlmdEJkdFd4UXY1QlRDck13U01NeHZJaHV5cWQ1dXJva3g0Q1MwSHAwUWFyVnRpR1UtN2J0Q3NCZDNLNDhITklMR1VGY1dta0F0MHcxb1VNVDVTb00tQm9pT3Y1U3J0OXkzUHg0UU1MQXhXZFh5bA?oc=5"
+    },
+    {
+     "source": "WIBW",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWZnSW5CYk16NDJJbDNfa0E5NUJSdGVOck4wRE5hS0FGQk5sbEtISWszdEVlRk5DbGhTLVpDSmZrLW1uZ2FjclkxczJmVHAtOHM3bmpLSThuYk5IejJHUHFoQWI5MnJ6Tl9kOTdOaTB5bVNlNnM2Nmd6d1FJLVdYWHZzUEljRUxkdzJyc3FRZ19XaE1vWnIzNXVnbkRIa1BqZDN2MlhZZU5YTjZWUHZITg?oc=5"
+    },
+    {
+     "source": "WMTV 15 NEWS",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXlsOGloZjFVdWhlWUt3OTFjc3FxMGV2SkRlU3hoeUtZd3ZlT3JGdTdFYjZkcTdqUWNidzJGekpqSlB0UC1BRFVkY0o1RzJSUlJEc2xUSkNNLXg5RmhUX2szY1hsVHFCUk1xeWFKSTl1RHN2ZUc0TFRSa2kzaF9aZkp5cWp4THVpb1oydnhWX2tqWHJ5ZE9uSGZTLWtJNnF0cGFlQWJLR0hicDZXZllFSU9obUcxRG9z?oc=5"
+    },
+    {
+     "source": "WOWT",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTl9RVW5mMlpZdndiX0g3cXJhc25BYzRtZnFxQXBoZXlwcXVUeHBfQXF5MnNFcFd0UkxNZUhSRFNyWldhSk1OdEg1bFhTSzVPU0Z3UUlCOWp3VGdfU2FXaVlWOWZkSUY5b3N6aFRURVk4Q0FUNENydi1fRUlUMmNEb2luSzBwOGQwRmQ0VUN2NEVVRWFpZUNPZHNjeUdFaDQ0RmljNXY2T3FFREx6NDFlbQ?oc=5"
+    },
+    {
+     "source": "WFSB",
+     "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0pSZU0zSXVPOXJnRVBQUndhM2lZM0ZEWFhlV09QeHliLUZzZzJYclp3SXRNemRMdnRoOUVaX0tYeElKZHVFN0tnZVZBUnpZcmpuS0ktUXNiOVVBenE5c3hMOU8zTlBxN3hRdk1Xa1VVWl9yWmVpMHpEMmtPalBzNU56b0owbXdCMVZlR3VRY3I4Sk9rQVhLRE1JelliX1BiN1FPaVUycWwzRkNXOUNibg?oc=5"
+    },
+    {
+     "source": "UC Santa Cruz - News",
+     "title": "Alumna makes history with Anthropic’s stock market debut",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUM5QS1ieGJOTlAxb2ozb3g3b2hxczhLS0RSdTNtbGNsNUZ2RmtISW9KN0w4Rk1VSVNSQnB5bnBoN096UDM5Z3lrOXRfZXNTazJ1MEtFMFdLWXZTb1A2NXRpZmRNMkFpRVJIaVdtSzNQMGtGVlBmV0g0X2s4ajBocEpkRXBQejQ5T0dsOHRyRQ?oc=5"
+    },
+    {
+     "source": "BASENOR - Tesla Accessories",
+     "title": "xAI Adds Dark Mode to Grok API Docs in January 2025",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV24yV3diOGFKOHVlUk1STGhhNGpHNW5MeHluMk1DcjJ2NE1HWEw5bEl3cTh3bm5TeW9uOTJxTWxEcXhfWm4tbkJlSFlCMFkyUW9MQVdZdW1ValBjSU5MblozWFRUVXVwX0tjRGRGOVAzRUdsR0t3N3Bxc0RQMlF5aG8tUmdSV1B1WlBRSUs1RQ?oc=5"
+    },
+    {
+     "source": "BASENOR - Tesla Accessories",
+     "title": "xAI Adds Video Generation and Revamped Image Tools to Its API",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0ZDX1ZuNVJqZnhMYkxEM3JPTW1WQzVqODhxdVNtZDNFQ0VHUDE0UVdOV28ybkhvOWlTc0lwOGhhOWJYTWhWcGVGLUZZdWpLWjh4X2loUjNKU2tkOUxnWmh1TjFlMkdlU2RaOFR5cUVGYWI1Z3ZqS1RrZklNS2RhcWFPYXRMR0Q0VGJSUlpKc242OGFFVFZQaHVrRUE?oc=5"
+    },
+    {
+     "source": "BASENOR - Tesla Accessories",
+     "title": "xAI Adds Grok 4.20 and a Multi-Agent Research Model to Its API",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnZZZ1hYR1paOU5TOWNTMEtoZmdUWnI5R0dvT3h6LUVsc2Nnb3gwM1BPUWdYaUs5NVNrcUZodVI1c0Q1eExDdnhFRTZUOEtiM010NEhaUVFxWGVXTVZHeVgwbld1NmFUTTZ5VWQtaFdwZmpTa0RSeVpfbTlETERaa0hUS3JfWjVDbTJUS0J2eGlUemFaOEhMMDQzR1NOQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Single-source rumors",
+   "explanation": "Each of these rested on one outlet or one scoop. They include The Information's report that OpenAI walled off cryptography research, Amazon's reported talks with Meta, single-outlet reports of lawsuits against Google and xAI, and OpenAI's Indian copyright filing.",
+   "items": [
+    {
+     "source": "Cisco Blogs",
+     "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1lEYUZod2haVlBDVEZvUWZMdnR2ZnN0eTFBQnpMMTlCSFlxUkhiOHRrRTBITnVuMk1CX1owT0xPUFltS3V4LXFKeUhWVTcyZEw4V184a1ZranlPRTl6cHNieVJqVUoxZEFZeTh1ejZIRVdvWmpNZVN1cWQzR2J6cExJNUwtZExVS0NB?oc=5"
+    },
+    {
+     "source": "The Information",
+     "title": "Anthropic Wants Drug Data. Biotechs Don’t Want to Give It to Them.",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXp2N2tTSmdYQy1tQU15Rzhad0gtWWlEeklpdHZUSWxjZ2JoMUhYb0F3SHBHaFJNZHQzRHpRYTNYaGdBNTczdEJiQlJkR0QtS0RMYWl5TnlkWXdMdzM0ZVJ1YzBkWllfWjNabHFPcDRhcUtrMDVYSXNCTkd6Qnp6aHU4ZzRheU5OWUJJV1pucFJaWHM?oc=5"
+    },
+    {
+     "source": "Android Central",
+     "title": "LAUSD blocks Google AI Overviews for students over privacy and accuracy concerns",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEZNMFNDMEp0bHV4aVN1REZqdWFUWHcwMjdwOGhrSG44ZnBaNmxmYUJDVjFyZ3FBY25oNzRRLVJiUzQtYUw1ME1wWkpmVlJPRngyTl9zSU1mTlY3d0J4RDdmOFdYNGZaQ2g0V2FERkZzUjljOUJiUWNYekk5WExVb2EzOE5Tc0dfb3h0Tnpna2ZOSHoySVVzaG80TDhpMjJDaVV0cm5semU4d2ZXbnowb1B0RXNyNk1IT204TjIzNFNWWk9zSVBn?oc=5"
+    },
+    {
+     "source": "Android Police",
+     "title": "Google's Android Auto Gemini perk is Pixel-only, even though Galaxy S26 runs the same AI",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnYzZWc4TlVFN21MNTJnbEpRM08yOE42aDlYREpseWNMZGRrOVpYTmpoVEw4SUZpTFo0b1JSSjltT2FsZjdHSWdFLVdrWmdBRXQxdFZxWWw1Z3NhcUZtYkxPZzZvTHd2YkVmQ2t1RmxURlE3TGFfLTdBdzhzdWlZbkdrYzdGclBOMUs4SThaS3NxTzdrVXQ2ZFZPOXhoMlU1RUpuRTN6Q185U20w?oc=5"
+    },
+    {
+     "source": "Mealey's",
+     "title": "Family Claims Gemini AI Led To Teen’s Mental Health Crisis",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SSGpZQXp6UFRwR05zNkg4bUxOY0hHTEdSQ2tGeGloQzlNbUJrMnBwNXl3WGthVEM1Y2dweFI4Yk4xdlNhR09pNGxoeExhekpic0FGc3JsMHV3WWd3M283VkVB0gFiQVVfeXFMT1JIallBenpQVHBHTnM2SDhtTE5jSEdMR1JDa0Z4aWhDOU1tQmsycHA1eXdYa2FUQzVjZ3B4UjhiTjF2U2FHT2k0bGh4TGF6SmJzQUZzcmwwdXdZZ3czbzdWRUE?oc=5"
+    },
+    {
+     "source": "theoptimist.news",
+     "title": "Jio Google AI Pro Antigravity Cutoff: Nov 30 Gemini 4 Fix",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTc0RUxPTnhHUklseDd6NHJzRDdpbE8zTWhCT0RzNHppTVBWbUhodEZ1LTVnUXNuUEZEUFZKTDhZaG1mUFhWaEpmYW4xSnhqWWdleU5wbGdHWUtZcjRWeDFreGY1NlJsUGRFQzVhT29tazNUQ1dSMGY3VEp6akMyaw?oc=5"
+    },
+    {
+     "source": "theoptimist.news",
+     "title": "Google Gemini Account Bans, Gemini CLI & Dec 1 API Update",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAySGJERkNBYmgyX0dfMDNkTmRBMWItbUY1LXNqSDRMbmg0VmdJS2VLZTZvbThVZjhjWFQ1NjFlWDFwVnhWTnhkZmc3U3lfTVZwVUZHaU9fSWRQV2p3S1BCV0pLSzE3TXViVmNWWVFBRDc3ZVNSa0VSRS1NYw?oc=5"
+    },
+    {
+     "source": "Pasquale Pillitteri",
+     "title": "Google blocks Antigravity if you run it from Claude Code, the risks",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDE2SzVHLVZIY0N6U04tcmE3ODdpeWs2T3BGU2t6RDE3UDdKVHdldU5yenRxRVlDQnR0YUNRZ19mdldMQ29RbjBlYTlRZXd4elBSU1hiWnJkMEh0STV2Z2xkMXpKSXI2UmJjZksxaFJzZWpsZ0RlSmctWHQtZnVmdVRyblk2d05XeDRWc3JXSU5JeGZvTUhCcQ?oc=5"
+    },
+    {
+     "source": "Wisevoter",
+     "title": "Google Adds Gemini to Apple CarPlay",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmo0bjlZYk9EeGxlQnRzLUE1aEZ0S3B3X0JlNDhRVFpSblA2S2JaVFhCbE9EWDVrekd3TVVaUF9VeEMyYTAtVHcyNUpaTU9fN3NMZUxFUHUxN0RPVGplMUNCNUh6RklObXR2cmJUODVrRU9seGRlMENfT3FmSnEyNFRWZkY?oc=5"
+    },
+    {
+     "source": "Pluang",
+     "title": "Amazon in talks to let Meta's AI shop on its si...",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjFpTW9Ga0JKdWV5dUI3U3JKRUVLU1A1bDBSY2N3dE5FaGNxX3p6bElvY0JaVURfMUNRRUhIaFJxdHl2MDRjQngxMTFhX2RvN2RJdkc4WEljajNvaG9ORnRKcE54Z0ZnUHJlRlc2M0hlY2xwcjhEd3Q0VFcxNENTYVV0clpNUHhUWkMtczNKc0pDQmxLTjNfOENB?oc=5"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "title": "Amazon Is in Talks to Let Meta's AI Shop Its Site, and Walmart Already Said Yes. What It Means for Both Stocks",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWkJYdHFCcW90VEQxMTh1N3RTb09OOW44RmsxRHhDb0xBVWdscGtWNFFTMEJuY2JLYWhlNnZYWVFDdTF2clhqclZRMHRETk5wRllMbElialpkZTR4Umt1eUxsUldKQ1ZuT24ybTh2VUZ6dEZlRk9DTnMxbV9Gem9FNk9KSzNOWGVRbC1jWjdPVld0OHQ3TkY1b29SYzkyZGdjME1mQ3QtSy1YX1lfSTlwYzVKcFRXWHlpY2x0b2RvSXNNbDVBVzYwYXZlZXVxb3JRYk9KRW5GR0h1Zmlkd0tITDNtMkhhdw?oc=5"
+    },
+    {
+     "source": "MarketBeat",
+     "title": "Meta's AI Shopping Ambitions Could Get a Major Boost From an Unlikely Partner",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmtycHI0aldDVHkyZzJ3UEFHQlRCdmprWGFKRy1QdnZhcW1vdFBwXzRWRnhtS0FNYTEwbFlLcnRuZGRYNnlveUNlMkxGaS10dmpaby1zMmdYTWlOMDFfYno5Y2NJVTFTaGdBU0F0V3VyckQ2cGxKRDlYMV80YXBDOEhkeWJlWWU2aFBxbmhMYl9vRDAtR3I5N2NQMG9YaXBEQ0pFX01uTVlvQ3c3S3JCMUhFWQ?oc=5"
+    },
+    {
+     "source": "Speed",
+     "title": "Ray-Ban launches new Meta AI glasses in PH, start at P37,990",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ycmxnNTdudVZGVlBwM2g3SDF5cElUSUdOQjNncG50c1NnY1B0ejB1TTc1RTNEWW5DNlY3Yi0xYmg0dGszUE5rbDRhM1ZYYmUzYl9KSUxsQzY?oc=5"
+    },
+    {
+     "source": "https://www.thekeyword.co/",
+     "title": "ChatGPT Ads Auctions Can Go to a Lower Bid, OpenAI Says",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTXVVU2V5SDJ0TWhiN05Qbk1taWhzN18yMjlWRVJ4MnhaRjVMOXVxWkJVbGVKSXRBd2FmYVlsa0tPbDN5cjVFc1lHTHV3am5tSUlNZGIzVlpoel9XcFgtQ092MHV3a2xXaS1Tc0J5VQ?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "title": "OpenAI bars researchers from using AI to crack encryption- The Information",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZXpmNXRKbHpvZVZvX3hZX0J5eDhwR1pIcmk4dDNkcTlaMGEtZjBVY19paXFyOFFJVE1mc3JNU0FodU5pem1YamVWWU1kYUN6VzdmVWs5N3lxRFVTU0ZmMmoyOEN6ZWJaaU9NWEx3Uk9GdVEzTk1iQl9mVVlEMkFmZjlvMEVteTJvY09nNHdndlE4OWdCc2J3cGU3TkZDaGpoTU84YWdpUEsyRWw5OXJaRUNYckMtV2lMbVVrUUZWLW4tNzQxMlZMb1NWbFg2QzBQ?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "title": "OpenAI Tells Researchers To Steer Clear Of Cryptography-Breaking Math - The Information",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVFZtWVhveFBNZjFQb212MGRlX3RqenczZXNhU0F2LVNtc3d2WmM4dWhqeXhNZU1Wdk93MjJ1MXRVNEVEMjFrYXNaWWk1T1Jrc0RQY0dUdlZHOWFNSGNZcHFMYm5Rbk83a3hkY1ZaVUdqZER4V2pENmNZM1psMlhEUHZydFdmWlZUbWdnazhidFNaT0RpX3hlUGNDWWJKcXEyaXlqQTllRW1qM0F5Q3FCTkV1OXI1c1BDQnVCY01vc3NqT2I4NnQyby1kTDhRODFDN1F6VlYtbTRkVUZoTUpleWNpbmJiOU81R1Vv?oc=5"
+    },
+    {
+     "source": "The Information",
+     "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B?oc=5"
+    },
+    {
+     "source": "https://www.thekeyword.co/",
+     "title": "ChatGPT Ads Has No Plans for Prompt-Level Reporting",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkSlVUVUpWdExLbDZtRG45bHR3THdlRHZqYXFzT0xRdWZVVnBmR01tWWVvcW1BUmgwQjhHMUJNbFpSTGJ4YkN5eFdnYUNNQTlQUjNEaC1TVExacXBkZHNRQThCVXNmakgwNEVOSWlzcUc?oc=5"
+    },
+    {
+     "source": "DesignRush",
+     "title": "OpenAI Retires One Agent Builder, Opens a New One in ChatGPT Ads",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNE9zaU4zMmF1VEVCWmM3bC1LcDEwNklnQ2R5TzJQM01HMXMyemVXMXVhdWNtSnFleUhWVXJLMzctTHA1cmlLcURHRUNSZjBtRFJuS0MxRm5KeUo5ZVBoTHZXRDVwZHlWd1RyVG1WMXJhVVRXNHJTcmtNX3NTRnA2djhQQjVPeTRvSjJzVGFJRQ?oc=5"
+    },
+    {
+     "source": "Nextgov/FCW",
+     "title": "OpenAI seeks to grow ChatGPT use among veterans",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGJuTWNIT3AzcjlwSUdEeTIxdjN6YnQzRHptQUt6RzJlYm9tSkEyZDg2WE5COTZIVXltdzI5Vm1EaTFVZHdIUnEzcmt1ZDZpV0tBeDl3ZmdoVUg4MzljV3BOejhCMlRFalMtVFM1dmFRc0pucnMwa1R3eXB4ZFdTamlzQTBlSXJ1RjJSWVNrYVBzZzlsRndLajdtSXN6Nng2akNhdWZUUENoejlo?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5"
+    },
+    {
+     "source": "PPC Land",
+     "title": "Startup with 18 users sues SpaceX over Grok Bot's two-eyed icon",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUQ5VUVvcklid0NtLW45eGNCdFB0NWFITHl4dC1xOWpMelZpM0IxeXd3dU5Ed0tRbXh5OWRQTllmLXRoeEllNXh3ZHAzLUh3bVp0c2lpZUlweF91VVlMbVJCWE1fY3UzdGQ4MER4UDRLMTVLSDY2R25hMHRsM3FrVFYxY2dCSjQ?oc=5"
+    },
+    {
+     "source": "조선일보",
+     "title": "SpaceX and Tesla Expected to Agree to Merger by Year-End",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1UxbXBpRXJzV3U4Y0hNQmFqckhrUkJucTdEUGw5LTFhbFFUTFBlMld4VUdqSTY0aUhsUy1GSjRlUkVKVHYtb0tTcTgyN3poV0RZQnhLMEpxcGxfUXNKTFp1SGJPblJpdllLTlVCS0tkQW54cXEzY3V3REVFbmgya3I2SHRSRVYw?oc=5"
+    },
+    {
+     "source": "The Corvallis Advocate",
+     "title": "Oregon AG Sues Elon Musk’s SpaceX Over AI Generated Explicit Deepfakes",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tXVDdpQTY4Q3Y0dnVnNWRKaEZNQUhqWVZhY25vSUpLejgtSW9ISW5fbFJrSzdCUzk0dWhIZ2stR1AwbGVSVEltWUZSX2lPRHliN2VTdGVpYzdnYnpvT3JzR0RWX0dMNm9LemRrTXZOU1pGckRkc1lSUUo4bGdiZGR5NjI2WWZOa2lNUzNHcXAzaGk1b0F6VEJyZVZMVmpyb0E?oc=5"
+    },
+    {
+     "source": "US News Money",
+     "title": "Elon Musk Wants You to Upload a Photo of Your Credit Card Into Grok While Visa Warns About AI Shopping Scams",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZnBMd21OWkp5NjljQzl6S1UxN3lmcGhLREk3WktpLVVkNEx5MEJhbktIQlV1dDlvcWdlaklMNldLRzFSR2MzSzZEQ2VxSWZIX2pGYTdlR1dIR0QxXzYyNkFtcU5YeE56ek9OWnNVdHVTczlLWWNKeEdJYTRWMVdfRzBCbmF1NGw3VW1pWG1nSkQzclF2VDlDR1JGTzZpaXdzNkt4OU4wNXdDdVRFYTFSWDJXbW1rbVVlcXU5Sm5Yd0dreEl5RGRJeVROVjhVSTNQVlZHYXNzcEd6NUIxY2Z5d0lIWWxUNFd5UHM4?oc=5"
+    },
+    {
+     "source": "Benzinga",
+     "title": "Elon Musk Hails SpaceX’s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faster: ‘W",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUTFPVUN6T2Y2aVBTZWxfVzZaakN4VFZYcE5PaGhYcnZZQXMtUElGRnBxMG02ajJURUhjWlJnR1ZwZ0dlamZMSnVoNEtaaW94TEpDRG02UEJTTnVKc1BrcmxsZEh3NEhXSk91UzZ2MjNjN0R4V2M5VFVzbE5ycUlyVWpuNzd2b3lVc3ZaMUM3bVRGbHFRV2t3QVQxUjNQeExpbkZ4MUFCZmMtV3dmcktCSlFYdmg4VThEckY4TXp5bDZMdmV0UjQwWXpVckNvV0JCZExNYmowdTZ0SFAwc24yZi1JY3ZRQTJSVHdoSk5qekZnaWVUUkltaWcxQ0xVRHlpUjM3TkpjMXVuNkNReHItWHVXS3g4dw?oc=5"
+    },
+    {
+     "source": "The Guardian",
+     "title": "‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ - and why she’s suing Elon Musk’s Grok",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXo5cTJXdFlicGVxaDRRMjFUb0YxUjZaRE1vTlEyV28tTTZ0MzUyTDZyelduSXBubnYybENTemlNQWRaREpTc2k2SG5BUFZ6RlYwUVNnNlhPcWVkb3dJMktNeUlNaGx4bWV5Xy1SS0E1ZndtRFNhNEg0RFpEeHRmS1ZXUmFtT2o1UUFuam5hbk5pX2dINUF4bkM5TUR1aTdRb0ZSTEs1dFRmYTY3bW9uQzZhcjZuYkY1LXhjRmRn?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Repeats and syndication",
+   "explanation": "These were more write-ups of two stories from yesterday's edition: DeepMind's self-improvement comments and OpenAI's countersuit against Apple. Several more pieces on the Google lockouts added nothing new.",
+   "items": [
+    {
+     "source": "The Information",
+     "title": "Anthropic Delays Model as Google Edges Forward",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHA3TndmbFBXZE0yNzU5alc4UkJVT0d6Ym9BcjdGS2gya21IVkpLcjRrVVNidGhrOG84b29hOGlMRzgzYy1YUEpxWG5QWTY1dV9Ba08xSzFhUldCajJwTlVBa1ctclY2SVI4MkFlV1J1aFhmWmVPcXp5TTdKZUVJWVM1TkFUd3k2MmwxaUVsZTk4a3JOcm8zcG9lQlhxeUhs?oc=5"
+    },
+    {
+     "source": "shattered.io",
+     "title": "Recursive Self-Improvement: DeepMind's 4 Gemini Releases",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnlpbno2bzhfbzNuZ2NtS3lzQmhoalZNUElDMXp0Q0NyUHhtMzhTcHBGZXg4bHhfMmZWTmxrc1M4bDNBYUx6bjJIUXY2LXRwRGZZandMUnRBcGgtLUc4UUxqSEs4RlBXdDBmbmRQUXpoMjRlcmRva25COVR0VldlUHl5dXJzR1J3LW93TmFXdlZqVWZ1OGVtMFpNenhGTXpwZVVuUjNNSEQ?oc=5"
+    },
+    {
+     "source": "Android Headlines",
+     "title": "Gemini AI Is Helping Design Its Own Upgrades, Google DeepMind’s Top Executive Says",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3VtSXBfbC0wbVZVRjlTcWFGUDdyQzE2NjMycEpXczFnMGluQUI3OVFkbENsb3dFTWxOMEdSSjVfU0RRblRFZVlvbDhMbk5WdXg2aFJVZjhJRGlmZzkxZFVvUkd1aDJqR3Q0X2htYVdLdG1PUE9HUTd3TDVBNU9MdmZfTk1ac2kzWWdQWWI1VGtSLVF6RlE?oc=5"
+    },
+    {
+     "source": "Finimize",
+     "title": "DeepMind Says Recursive Self-Improvement Is Speeding Up Gemini",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQThYNE5NSE5JLTRPVEJpNEFBY3ZKR18tY05jRXFXd3kyazc2Ym05Z2ZoQ1duN0xQZDd6VEhMazJWQ1otVTE2X2YyOUV3T2I0UGhtNVpmU2RrZDYyNHYxbVJYZ3d0Zk80Z1o1d2U4enp0bzA1M19TQjhVQUlLZ216cHBQbXJ6Wk1jbE1YLUJfbVRYWXp1Rnc?oc=5"
+    },
+    {
+     "source": "AI Magazine",
+     "title": "Google DeepMind: Are the Gemini 4 Models the Result of RSI?",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5"
+    },
+    {
+     "source": "Business Standard",
+     "title": "Google DeepMind chief says AI models are now helping build better AI",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5"
+    },
+    {
+     "source": "WinBuzzer",
+     "title": "RSI: DeepMind Chief Says Its AI Now Helps Build Better Gemini Models",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLU5nOVVfblRmc2lwZG5VeHUyd2NJamFCeFBLNnJSSWNYd1hwWE9lcEZCcUhqNEhSZ2RvSWRDcmE2dldOT05uVXhpeGJSbnNlSGJtbC13VVZWUG1iVTRnbVZzMXJjSGpPcnVhQUlXYU9CdlNzWU1GZ3BPbFZYN1psaG5XV0I3UXRZYVVodmlDUnF5UWFNcGlGOU12R2JPZw?oc=5"
+    },
+    {
+     "source": "Inshorts",
+     "title": "Google: AI self-improvement is accelerating Gemini's progress",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1NkMm1UQ2xBanVZYUtJT3J4Skk2MnRJbzZMX1ZVRUZXNEZkSnVBRnB1ajRPNkp0M203NGVDbFFVNnJyaXdUZVc1UktLT0pSMDJ5UHJYTm9pdkNaQjJzU29NUWlCZDQzOGpxZXZhb2dTTDdpRmkyVHlPQl9aVXhOaEQyeGJPNDZVb1MtQjJqRUdFeXZxTm81a216X2ZESkdKcFNrenpFVQ?oc=5"
+    },
+    {
+     "source": "NewsBytes",
+     "title": "Google says AI self-improvement is accelerating Gemini's progress",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjFkWG9vR0pqeU94NlFuYnBBZ1QtN09rYUE2NHZoQkRkUXJtSlV4X21Fd1haLUYwOVFZV0dXVkJNZHNRV2NXcmFLTnNlNy1NTnVhRG1ZR0NDVWlOZ1ZOUWJ1RUpsTGNHazRiLW4zNFJVUEFiWDdodHlyNzl4bkg5U0NhMy1DTVk1WDJuQmdPcjNkaGVWeFpyOXRGZU5uUm5fUUZqcTF6QjF5bFZjLWprRkktaw?oc=5"
+    },
+    {
+     "source": "Livemint",
+     "title": "Google AI models are improving themselves, says DeepMind chief as Gemini narrows gap with rivals",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRWNaOHR3TENCMHprVTBDZWhab3h2WEhpMzBHSEl0QzZaSkhKeHlPeGRUY0hCUE1WYkRZcDhIb0RjVUl4a2JfSjd3SEtYVDhyb1lQejRUcm9TR1hkSDFIbkpxSXk4dU5ZX3RrVmh4MnlWVXNORmFoRzk3T1ZRbTRWWTFuUGc0cU9IZkxJM2Y5YTlaOVd6Slp1cERSRHQ4U0VZd09vbC1BM2Q2U1BlRDZOYkpsbnZMcUt3N2Vkck5LR0M0T1hHakRhUUZqcWg4bTBFVjVxTENzWjUzcVnSAeABQVVfeXFMTU81d0x1ZnZWRW1EaEs2WTBOTTg0NjV5ZFc3YkkxeC1LSHU0TVJfOVptSVhLbEpRRnRkUkFGYUlZR1ZKNUVYWnVjdFhDZno5MjMxV0VfYlhkUnMxR1dKUWFLUkdnczB4VU9HYlY5UFFZcW1DZEF5RE83aV9maEZhZzVIQkxfMUd6bTlXcnNDSUFpamR3SE5MZjVwNkJZN0J1VS01c0xvX0hEQW90TVZxSjhVOVprNDZPeUd6cWpXLWZIcDNCSTNXYldUWmhwMEpLd0ZBNUNnNFdpNVZWUkRYcTc?oc=5"
+    },
+    {
+     "source": "Brief IA",
+     "title": "Gemini: Multiple Accounts Reported as Banned",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3VOMTV6SjRCbmQxZV9HVk4yYUhvNVpoX2RkNXB4ZElDSTZaS3RLSnJNX01GQnZnYnltUk11Ry13Z19TQ214eGFhaUwxM3E1MERLOEN3VUZ5cmhWWEZSUi1JUXp2d3g3ZmlLcDZNNGx4ckRTbkNodVI2bURvVUswLVllNA?oc=5"
+    },
+    {
+     "source": "The Hans India",
+     "title": "Google Account Lockouts Spark Outrage: Gemini 4 Neon Under Scanner",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclEwWDFyTGMwS29fT2dDTThhNF8zLWlHSWZRRGp2SlVKRGo5Ulpob3JqaFhpVVFFQURaQTN4dUZSeExvdHBDa2RxNDVxS09uNVF0X2ZrcU9RZ1hKOFJfNkk3aU13VllaQVN0MVkwbUtaQjN2YVhfMEsyTXBvcTJTc0ttYWZtQzFRaEI0SFk0bWlUdHM3NEhKeFlLRkhCV0hvVGFEdXlPdUFmZnVjVER5TdIBsAFBVV95cUxNclEwWDFyTGMwS29fT2dDTThhNF8zLWlHSWZRRGp2SlVKRGo5Ulpob3JqaFhpVVFFQURaQTN4dUZSeExvdHBDa2RxNDVxS09uNVF0X2ZrcU9RZ1hKOFJfNkk3aU13VllaQVN0MVkwbUtaQjN2YVhfMEsyTXBvcTJTc0ttYWZtQzFRaEI0SFk0bWlUdHM3NEhKeFlLRkhCV0hvVGFEdXlPdUFmZnVjVER5TQ?oc=5"
+    },
+    {
+     "source": "Law360",
+     "title": "OpenAI Says Apple Uses Suits To Curb Employee Movement",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2x6SjkxWUVvTHJRb0RFdkEyMHNJNUxiMWtrbnNEVEYwZUczMWMwV2JKb2JnbldKUzlRZ3B3NXZITTJfVmVscGh3ZnVtbEhIY2tCblM5RkdBVVBXM1RiUmhhMnd2UjBmZV9XT3pMOGtOWlVCaURjUTh1aTVqR1Jkdjl1ZXFRTHI4M3FCRXNUMk9hQncxN1Fwa2NpcnpUQXJ4dHlDNk5JMHFxSmx4XzlQWDlWTUR4WHo2Ukl4ZFN6VdIBVkFVX3lxTE1CeVI4d3VpV0JrZ0o3bjJ0bnktMHJBQm1JN2Fmd2dYUDNoYjBITjUyVkt4Zms1YmcyWHl4ako0eXlWY1NzWk1RazVDbngwTmpvNmhONkdR?oc=5"
+    },
+    {
+     "source": "MacRumors",
+     "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcUdRbVF0TUlzRlVGdWYwUW9SdFVuOE5yMWJlSHlwRFhtaWVWam5hY3oxaEpzWkpIUTR4MG5OR2RjdEdJdnNJTmp3N2JwdEFPcERhOGNYRWhSVTZLdzViM2dVMHozOUU0dDF1X0lPRHg?oc=5"
+    },
+    {
+     "source": "The Verge",
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFg3eUpFZldnVXl0XzRhbFRSWVFKYVp5VV8zRWw0U0ViZGxpUzROUS1Gc2gyS2ZzcGJETTlIVVlDUUZqV2FyNU9SU3VwdzJ5djRFX2hvcE5ZS0pQTjhKZ3M3VEljZTZYS0lZSHpTeDRrZ1daYk43eUloTUN5dHhTcUZnQUxkY3VLV1Y5UzJ0REtzX1A4MTZpVHVhSWxxbTQ?oc=5"
+    },
+    {
+     "source": "Gadget Review",
+     "title": "OpenAI Says Apple Is Trying to Sabotage Its Plans to Enter the Hardware Market",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUU5TGlXUW92VjYxRDBiZjRBdFBYclJFNU01V2VCSHEtSnh4T0tDNHRuaWN6MVZiQ1V0T3lJdnRJbTdsYmFPVmNRVFdxUWUwNHJRWEdyNjk3ZGxJWUVLamk3STFSUUE0a0JJR1FpMmxTeURoWkR4ZEYzbmlSTFZvRFR3TXo0NXViQk84RVB4dk0wU204Q2MzckVDUXVrNjVPY2taeXdDNjJuVWc?oc=5"
+    },
+    {
+     "source": "Computerworld",
+     "title": "OpenAI’s ‘cookie-jar’ defense against Apple takes an ironic new twist",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON1NzZU9VNVROUFI2cXBwZGpqREJnZjBGb0swMEl3MlQxT1FGcDVKcFZoVjIzamJrcEVsc2pUMktnYkdsM3NsVEJwZk1PVjV3ZFJZRWdWcXVHN29kaEluNENJM1B6UE13dlBtcG80MmJxMFFaNEZnRGFNX293VjIxd0NjT19yQnF4TGQ4NFdkUmQxNzMybmIxNmtIOXlQamVTb2ZKWFdzNmlnNUlBQlNuUmFjM3g5Z2Nm?oc=5"
+    },
+    {
+     "source": "TechRepublic",
+     "title": "OpenAI Countersues Apple Over Trade Secrets",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWVRcU5YeGRoY0FoMzM1NmxnQnllaVVobTR3VDZjV2hZdDdnRDFaQWtucFZHQUpGNTJtOEJiXzNGdHU5UmkyMHYzaFZaaWFvLXh5ckNNZEEwZ2lseUczNGhiSkJBTVozSVRyZmdiaW5mQk5sTlZCLVItZ0xoTUVvdl95aktjMl9N?oc=5"
+    },
+    {
+     "source": "NY Daily Record",
+     "title": "OpenAI countersues Apple for stealing trade secrets",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0wzMjcwU2dlUWhSdEZqVzVKZkVRQnlfdzV0LXJZeEpibU5rUDk2Y1B0c2NycnpzSVA1VFYtSlVkc3VRNzFUTlFaVDRpZjNycXR4TGN1aURMZnBNR0RKMXlTdlBNcFVGWEtqSExHb2ktX0NjTy1zTmN4NzhWRVNwZFotRkMyYlhYeUNoYjZKbjJiWXc?oc=5"
+    },
+    {
+     "source": "WSVN",
+     "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UMzNtTEs3QjJtb28ydkp2QW1qQUQ1N3R2cHo1UkVqVWFjaUx2R1pxeEE2V281UEx5SXpBYWdjZlg5REZwWHRqc1VDOXgzRnM1dHJqaWhFTHlBX2NZbEhfaVJaVzhfYkpRRzUw?oc=5"
+    }
+   ]
+  },
+  {
+   "reason": "Other",
+   "explanation": "Anthropic posted about fixing an 18-year-old server firmware flaw, but with no details or outside coverage we could not say what it changes. The rest were customer stories, event recaps, a brief ChatGPT outage, a model demo on a historical sketchbook, job postings, and GitHub retiring a Claude model in Copilot.",
+   "items": [
+    {
+     "source": "Anthropic",
+     "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5"
+    },
+    {
+     "source": "Meta",
+     "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+     "link": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/"
+    },
+    {
+     "source": "OpenAI",
+     "title": "Netomi unlocks the agentic web for the enterprise",
+     "link": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+     "source": "OpenAI",
+     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+     "link": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+     "source": "xAI",
+     "title": "Motion Graphics Editor · Grok Bot Marketplace",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TTkJOOGFFUEhuQXNTSUtON0owVVVUQVI0UXkyeXBXbFgwQzNBOENuRFlybjdKbzRBWmZfcmgtU1RWdFotNjJDNk9NdFVFZTQtbDN2WVhxNGstbnJ1RXZxRTlEclQyUk5RWmc?oc=5"
+    },
+    {
+     "source": "The GitHub Blog",
+     "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFFMbll1VmhxdFFieHYxeEpLTkNLc1QzNEcxNDhjNlotUWNfb0dkMVpUQUYzSWlvR3JwRkdhR1hCdm9sN1BFclF1NTBWUVZkOXcxeVlUVV9FVXZoOGRWUXY4OHZ0YXFFU2Z6bmQ2VGpSR2EzdWJrTU9nSFFYeEZ4YUM2SVZrS2VDWjFpQ21TS0FIb2pQS2NXcQ?oc=5"
+    },
+    {
+     "source": "Google Cloud",
+     "title": "Govern AI agents for GKE with Agent Gateway",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDBwY3BDNDk5UTZBd0o4QXRIa2FoTXpBb1pjUDlkN09uZ0t4bHdLYkd4WnczV3p3Q0hHcVI3Nkg5TDd1X29EcDRNcFVoQWJnVi16ZWphWUhHcG5hS0l5aUpzRzRHV2tmV29lMDRMWVFwVURtbkY3SmZSQzlRSzNYY2dwLXhvR2h3Tk5OM3NQTEZScXM3MXVjNw?oc=5"
+    },
+    {
+     "source": "Google Business Profile",
+     "title": "AI Max: Supercharge Search Ads with Advanced Target & Creative - Accelerate with Google UK",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmZ4YjZqM3JUT3R0OFBrcHdyTzJZdW9qN1cxQ3hSYTNOdHdxU3dyVG1sT2dINkZTeUMxNkF2QzNRZlY3WDRieGd6S0xGQjZnb0I1QXVzbHF4MDVrRjF5d3M4RERmRnhXeVBZOHJobWxqU1dNRGgzY3RrazFYa3NsMVpnaWdLbTdxMkpNVW5QZThwV2d3OVZIOENobmRQTkZodUlUR2FtTG5ZV0J1?oc=5"
+    },
+    {
+     "source": "CryptoSlate",
+     "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3VlempXbE9GOHRlRmJLVW84QUEtaDFLdzcyeEtiaUM4RzJib2hURGJ1ODNSSGFUSjJPS1ltY2NER0N5SWlMTW5QREUwVk1HcFhhY1dEcEsyc0xzSlp5MDVWRi1DaE1kZF9lT1dTanJ4NFhJaWhVX1pWc1MtSjZtcHlxT0JZZEppNkxWNlpwZUJSNFBSSmd1UnhaRHhtbnZ3bDNoZGFVUXk?oc=5"
+    },
+    {
+     "source": "Revista Merca2.0",
+     "title": "Is ChatGPT down right now? OpenAI provides information on the status and meaning of \"Unable to load conversation\"",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUFQZmdHaXdoeU5kMmMwR2VwVzBHNmViMWZnTURVMEgtNlpzQnQyMU16LTQwai1EZUQxdGhLcEc0Y19IXzBqanhkNnpZTHludnNESlh3SFcyYTE4SDBFY2phUXQwUmdtSHhvamY0MlVMZzRGYXE3djFwbXBxdjF6WEk0YmJTdFdiajFSZnBXdWpGU25vY2VxdHdpVEIxZmVKS1o1UGlOdHN1d2NtM1VoMlozekdlZFJhTjRRSlNyU0VXdWJGeVJ6dE9QUXNpRVhK?oc=5"
+    },
+    {
+     "source": "GV Wire",
+     "title": "ChatGPT Down for Thousands of Users Monday, Downdetector Shows",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0dsOV9aNXk1TWw5VmVXNWJTZzl3ZnlyOUZkYjRBcU9uT2VSbVNsTmZCUm13WVFrYkZscTFhNXBJbXV5OXAyYnJSeXBKVWh3MHI4Q19aTGIwMExYcEZ0X0ZfeTZZTXRzN05aMUVySktrSHlnLVpSQklJVjdaS3hRUjRnN3hQcklRYURCMnpLZ0hWdHc3Umpj?oc=5"
+    },
+    {
+     "source": "Mezha.net",
+     "title": "OpenAI’s ChatGPT 6.2 Astra identified the likely artist behind an 1808 sketchbook in 20 minutes",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUdVajhuZFdzUk54dUtRVjhVWWhOZ0ZfcU1vcWNJV0ptUjJzZWd2M2RJcWRpNi12Nkw1WVZWRkFzaHhvbllpNTRRZnNWLVdPcERWMG1iNVBCeVo4eGdYVVlyMVNxX29zWjZkVXljSTlOak9zSDVfWWxUVTNZUGdraGxYbzNhUQ?oc=5"
+    },
+    {
+     "source": "TechCrunch",
+     "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnhkSmhwVXVXc3N6SVM2ay0yY21oTmp6VDJyU0FRd0RMMVljbGtPUExYUXVxUFowNERNZkJvYVBYcXlmU0dKMjNaUU5UYzZxTEhhQTMwQ3liSVhUUEpmWDhHSkJOeklVa0h6Z2QxWDN5NU9JSVNGQmxrcWhpemtOdk1jQmZOQjlKSGU4bUFGMjZ3TXdBaGpLZjlhOU1QWkNyemtwZGJDQ2RLRUs3Tl9sekxaTmg1QQ?oc=5"
+    },
+    {
+     "source": "Business Insider",
+     "title": "Hot job alert: OpenAI wants lawyers",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3dxajNtQS1yR2kzWXR2aG5aWE5WOG5TV1ppZWpTU0ZRQXhmNjZ0R2xOUHZtSXBDTEpSVmFPNl9zUUZCQ3d3WHhWRVExN0Q0MW9XbW1DZXNDOG9uNUlhX1hBQUd2UXNpUzhUSVhjcFNnWURjaVBqa1VSbUE4Q29xR1NHR3BMbWFQRS1PbzBNZjNrcEtkSmdRSGcyTG50bUVBRnc?oc=5"
+    },
+    {
+     "source": "Business Insider",
+     "title": "OpenAI's legal hiring boss reveals what he's looking for in a new role that pays up to $315,000",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1huZUZ1QXBtSEd3M2xxRUxDWW90LUVyRzBibDNSSWxPWktSTVRoOVNGX203V3ZzUXVmN3NVc0JNUlp5WTRfNWZlUUlTaVhYbDNkdExHQnlDMnR3QWpKdFBTdmhQamVHSVo2QzRNWGhJU2Nna3EyVnNnaWZpVmJ1RDUwQjdieW5od2pHWkoxRzExNnBSZVFsSzRB?oc=5"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "items_read": 374,
+  "official_posts": 10,
+  "outlets_read": 253,
+  "feeds_failed": 0,
+  "reading_minutes": 3
+ },
+ "previous": "2026-11-29",
+ "checks": [
+  "Resolved 110 of 110 Google News links to their original sites."
+ ],
+ "usage": {
+  "model": "claude-opus-5-5",
+  "via": "claude-code",
+  "input_tokens": 29854,
+  "output_tokens": 25186
+ }
+}
